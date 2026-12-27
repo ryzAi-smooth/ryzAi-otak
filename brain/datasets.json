@@ -544,5 +544,31 @@
     "source": "val-node",
     "license": "unknown",
     "charCount": 147
+  },
+  {
+    "id": "dat_ea009dd30f70_my620tl1",
+    "createdAt": "2026-12-27T16:20:04.165Z",
+    "updatedAt": "2026-12-27T16:20:04.165Z",
+    "hash": "88f450595f1ed9879d37adee92a63f9e54cd2936efc31b68b7f1e0d2498464ec",
+    "text": "<|user|> Ringkasan dokumentasi MDN JavaScript Reference <|assistant|> Functions - JavaScript | MDN Skip to main content Skip to search MDN HTML HTML: Markup language HTML reference Elements Global attributes Attributes See all… HTML guides Responsive images HTML cheatsheet Date & time formats See all… Markup languages SVG MathML XML CSS CSS: Stylin <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "mdn-js",
+    "license": "CC-BY-SA 2.5",
+    "charCount": 358
+  },
+  {
+    "id": "dat_090da8044949_my620v24",
+    "createdAt": "2026-12-27T16:20:06.076Z",
+    "updatedAt": "2026-12-27T16:20:06.076Z",
+    "hash": "88f818687db5bcee7d718c2aa80e4cde8370f7d07173df117c769fe0d32d2608",
+    "text": "<|user|> Ringkasan dokumentasi Express.js Routing Guide <|assistant|> Routing · Express.js Skip to content Start typing... ⌘ K Switch to light mode Switch to dark mode English English Deutsch Español Français Italiano 日本語 한국어 Português 简体中文 繁體中文 Main menu Docs API Resources Blog Support v5.x v5.x v4.x Docs Getting started Installing Hello world Exp <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "express-guide",
+    "license": "MIT / OpenJS Foundation",
+    "charCount": 358
   }
 ]
