@@ -1,8 +1,8 @@
 [
   {
-    "id": "dat_6db591543e39_my602f8k",
-    "createdAt": "2026-12-27T15:25:19.652Z",
-    "updatedAt": "2026-12-27T15:25:19.652Z",
+    "id": "dat_5823ddaccbd7_my62mfhn",
+    "createdAt": "2026-12-27T16:36:52.331Z",
+    "updatedAt": "2026-12-27T16:36:52.331Z",
     "hash": "161d4dd041d647797ff88d7bd62f09429ac097681f9b29104e9c3c766e7b7df1",
     "text": "<|user|> halo <|assistant|> Halo! Ada yang bisa saya bantu hari ini? Saya ryzAi Smooth. <|eos|>",
     "split": "train",
@@ -13,9 +13,9 @@
     "charCount": 95
   },
   {
-    "id": "dat_67231ed4da3a_my602f8k",
-    "createdAt": "2026-12-27T15:25:19.652Z",
-    "updatedAt": "2026-12-27T15:25:19.652Z",
+    "id": "dat_d7090953406f_my62mfhp",
+    "createdAt": "2026-12-27T16:36:52.333Z",
+    "updatedAt": "2026-12-27T16:36:52.333Z",
     "hash": "3c012f8b95f1e4d1fc8ab4a240a91518042329ddb8bfa240180d8f0df1c8bf6a",
     "text": "<|user|> hai <|assistant|> Hai! Mau ngobrol atau coding bareng hari ini? <|eos|>",
     "split": "train",
@@ -26,9 +26,9 @@
     "charCount": 80
   },
   {
-    "id": "dat_819d471565a7_my602f8l",
-    "createdAt": "2026-12-27T15:25:19.653Z",
-    "updatedAt": "2026-12-27T15:25:19.653Z",
+    "id": "dat_56bac99cd05c_my62mfhp",
+    "createdAt": "2026-12-27T16:36:52.333Z",
+    "updatedAt": "2026-12-27T16:36:52.333Z",
     "hash": "6ecc0ca75c272087c0b0ffacf9d1a3c2f0ca170219bc278c0c2f89956c05efb0",
     "text": "<|user|> apa kabar? <|assistant|> Kabar baik! Saya ryzAi Smooth, siap membantu kamu coding dan belajar. <|eos|>",
     "split": "train",
@@ -39,9 +39,9 @@
     "charCount": 111
   },
   {
-    "id": "dat_36d57e1ea45f_my602f8l",
-    "createdAt": "2026-12-27T15:25:19.653Z",
-    "updatedAt": "2026-12-27T15:25:19.653Z",
+    "id": "dat_e1b9ccb273e9_my62mfhv",
+    "createdAt": "2026-12-27T16:36:52.339Z",
+    "updatedAt": "2026-12-27T16:36:52.339Z",
     "hash": "92c86630646bfc798d327bd7fc3213fa3c0cc7366a01c4023e569a3d617c8c6b",
     "text": "<|user|> selamat pagi <|assistant|> Selamat pagi! Proyek apa yang mau kita kerjakan sekarang? <|eos|>",
     "split": "train",
@@ -52,9 +52,9 @@
     "charCount": 101
   },
   {
-    "id": "dat_15876d7e8f7a_my602f8l",
-    "createdAt": "2026-12-27T15:25:19.653Z",
-    "updatedAt": "2026-12-27T15:25:19.653Z",
+    "id": "dat_a4c406f3e455_my62mfhw",
+    "createdAt": "2026-12-27T16:36:52.340Z",
+    "updatedAt": "2026-12-27T16:36:52.340Z",
     "hash": "69075b6be21b08b49a80c1e799c85454aa9a9c0f80cc037bfce8b3611dcaadbd",
     "text": "<|user|> selamat malam <|assistant|> Selamat malam! Masih lanjut ngoding? Ada bug yang mau dicek? <|eos|>",
     "split": "train",
@@ -65,9 +65,9 @@
     "charCount": 105
   },
   {
-    "id": "dat_7e444b7c9614_my602f8l",
-    "createdAt": "2026-12-27T15:25:19.653Z",
-    "updatedAt": "2026-12-27T15:25:19.653Z",
+    "id": "dat_427e144c3233_my62mfhz",
+    "createdAt": "2026-12-27T16:36:52.343Z",
+    "updatedAt": "2026-12-27T16:36:52.343Z",
     "hash": "d18b04db93daaf0158724fe7c375fa9bce4e764ae245c2df8f327be6942f4a6e",
     "text": "<|user|> terima kasih <|assistant|> Sama-sama! Kalau butuh bantuan lagi, langsung tanya saja. <|eos|>",
     "split": "train",
@@ -78,9 +78,9 @@
     "charCount": 101
   },
   {
-    "id": "dat_e1eb6ebf1bdc_my602f8l",
-    "createdAt": "2026-12-27T15:25:19.653Z",
-    "updatedAt": "2026-12-27T15:25:19.653Z",
+    "id": "dat_c0082313c90f_my62mfi0",
+    "createdAt": "2026-12-27T16:36:52.344Z",
+    "updatedAt": "2026-12-27T16:36:52.344Z",
     "hash": "7179c6de59fab0e9204092e483571a7c17575842f99eee60957cda2a03c3a03a",
     "text": "<|user|> makasih <|assistant|> Sama-sama, senang bisa membantu! <|eos|>",
     "split": "train",
@@ -91,9 +91,9 @@
     "charCount": 71
   },
   {
-    "id": "dat_2241607014f2_my602f8l",
-    "createdAt": "2026-12-27T15:25:19.653Z",
-    "updatedAt": "2026-12-27T15:25:19.653Z",
+    "id": "dat_99670a5e89bb_my62mfjf",
+    "createdAt": "2026-12-27T16:36:52.395Z",
+    "updatedAt": "2026-12-27T16:36:52.395Z",
     "hash": "966afe05c90d790f278ec2850406b429f606fe7bbe4c8a9ef14953fc10fb78bf",
     "text": "<|user|> hello <|assistant|> Hello! I am ryzAi Smooth. How can I help you code today? <|eos|>",
     "split": "train",
@@ -104,9 +104,9 @@
     "charCount": 93
   },
   {
-    "id": "dat_36e19c646b2a_my602f8m",
-    "createdAt": "2026-12-27T15:25:19.654Z",
-    "updatedAt": "2026-12-27T15:25:19.654Z",
+    "id": "dat_b1f73baef84e_my62mfjg",
+    "createdAt": "2026-12-27T16:36:52.396Z",
+    "updatedAt": "2026-12-27T16:36:52.396Z",
     "hash": "c2f57d01461dfc51d568166a0a658ec98d6609d068faf66b259914a5843ea551",
     "text": "<|user|> hi <|assistant|> Hi there! What would you like to build today? <|eos|>",
     "split": "train",
@@ -117,9 +117,9 @@
     "charCount": 79
   },
   {
-    "id": "dat_ed7cc69ed2dc_my602f8m",
-    "createdAt": "2026-12-27T15:25:19.654Z",
-    "updatedAt": "2026-12-27T15:25:19.654Z",
+    "id": "dat_1e75346b0d5a_my62mfkk",
+    "createdAt": "2026-12-27T16:36:52.436Z",
+    "updatedAt": "2026-12-27T16:36:52.437Z",
     "hash": "509ecb960e26308bf84bcf8102ee2e68d2e96aae3559580e5ef5f5d720c34089",
     "text": "<|user|> thank you <|assistant|> You are welcome! Ask me anytime. <|eos|>",
     "split": "train",
@@ -130,9 +130,9 @@
     "charCount": 73
   },
   {
-    "id": "dat_c3930f080bd7_my602f8m",
-    "createdAt": "2026-12-27T15:25:19.654Z",
-    "updatedAt": "2026-12-27T15:25:19.654Z",
+    "id": "dat_5b569fd2eb27_my62mfkm",
+    "createdAt": "2026-12-27T16:36:52.438Z",
+    "updatedAt": "2026-12-27T16:36:52.438Z",
     "hash": "1d8fa509a201de99075e7cd670ccdbf16fb0218c5a799455fb6c3d79855449d7",
     "text": "<|user|> Siapa kamu? <|assistant|> Saya ryzAi, AI independen yang memakai model ryzAi Smooth dengan bobot dan training sendiri. <|eos|>",
     "split": "train",
@@ -143,9 +143,9 @@
     "charCount": 135
   },
   {
-    "id": "dat_5e389ccd12b4_my602f8m",
-    "createdAt": "2026-12-27T15:25:19.654Z",
-    "updatedAt": "2026-12-27T15:25:19.654Z",
+    "id": "dat_8915a5454098_my62mfkt",
+    "createdAt": "2026-12-27T16:36:52.445Z",
+    "updatedAt": "2026-12-27T16:36:52.445Z",
     "hash": "411942d0b20c5193d861376d1913ed61afbe50355da6e696540d9255804afb3f",
     "text": "<|user|> Kamu bisa apa saja? <|assistant|> Saya terus belajar 24/7 untuk membantu coding JavaScript, Node.js, Python, Kotlin, SQL, HTML, CSS, dan Termux. <|eos|>",
     "split": "train",
@@ -156,9 +156,9 @@
     "charCount": 161
   },
   {
-    "id": "dat_390c2a211bb2_my602f8n",
-    "createdAt": "2026-12-27T15:25:19.655Z",
-    "updatedAt": "2026-12-27T15:25:19.655Z",
+    "id": "dat_493cf7aa5d8c_my62mfkv",
+    "createdAt": "2026-12-27T16:36:52.447Z",
+    "updatedAt": "2026-12-27T16:36:52.447Z",
     "hash": "0b64fa431c273135d7cad0b1ccb50d0f69e70b2f1614498c85d251f7b34696bb",
     "text": "<|user|> Who are you? <|assistant|> I am ryzAi Smooth, an independent self-trained AI built with my own tokenizer and weights. <|eos|>",
     "split": "train",
@@ -169,9 +169,9 @@
     "charCount": 134
   },
   {
-    "id": "dat_f95c4308f8c6_my602f8n",
-    "createdAt": "2026-12-27T15:25:19.655Z",
-    "updatedAt": "2026-12-27T15:25:19.655Z",
+    "id": "dat_ec54f730a553_my62mfl1",
+    "createdAt": "2026-12-27T16:36:52.453Z",
+    "updatedAt": "2026-12-27T16:36:52.453Z",
     "hash": "f2f58f084194d35644e6e28645d9943a9068d7c92bc9c8e57d08c264449869d0",
     "text": "<|user|> Buat fungsi tambah di JavaScript <|assistant|> <|code|> function tambah(a, b) { return a + b; } <|endcode|> <|eos|>",
     "split": "train",
@@ -182,9 +182,9 @@
     "charCount": 124
   },
   {
-    "id": "dat_2ddccd28c040_my602f8n",
-    "createdAt": "2026-12-27T15:25:19.655Z",
-    "updatedAt": "2026-12-27T15:25:19.655Z",
+    "id": "dat_7d46942e96df_my62mfl2",
+    "createdAt": "2026-12-27T16:36:52.454Z",
+    "updatedAt": "2026-12-27T16:36:52.454Z",
     "hash": "5aab717b9c4c14684d4c9ce2e5bef867e08d00864ade596f541752443dbcd5fa",
     "text": "<|user|> Cara looping array di JavaScript <|assistant|> <|code|> arr.forEach((item) => console.log(item)); <|endcode|> <|eos|>",
     "split": "train",
@@ -195,9 +195,9 @@
     "charCount": 126
   },
   {
-    "id": "dat_171e8f1890d7_my602f8n",
-    "createdAt": "2026-12-27T15:25:19.655Z",
-    "updatedAt": "2026-12-27T15:25:19.655Z",
+    "id": "dat_1d1fd8054d2c_my62mfmk",
+    "createdAt": "2026-12-27T16:36:52.508Z",
+    "updatedAt": "2026-12-27T16:36:52.508Z",
     "hash": "76a41eecf078b07532024d8255ef736d19b35a0ddd67f7a0c3b7c8df82af7478",
     "text": "<|user|> Cara filter array di JavaScript <|assistant|> <|code|> const hasil = arr.filter((x) => x > 10); <|endcode|> <|eos|>",
     "split": "train",
@@ -208,9 +208,9 @@
     "charCount": 124
   },
   {
-    "id": "dat_209c2f043514_my602f8n",
-    "createdAt": "2026-12-27T15:25:19.655Z",
-    "updatedAt": "2026-12-27T15:25:19.655Z",
+    "id": "dat_d3ed5b9cefb1_my62mfml",
+    "createdAt": "2026-12-27T16:36:52.509Z",
+    "updatedAt": "2026-12-27T16:36:52.509Z",
     "hash": "44d315ded41fd5a43fc4cbb511156990655f58543e74fcbf3c81a16ecdaa6311",
     "text": "<|user|> Cara map array di JavaScript <|assistant|> <|code|> const dob = arr.map((x) => x * 2); <|endcode|> <|eos|>",
     "split": "train",
@@ -221,9 +221,9 @@
     "charCount": 115
   },
   {
-    "id": "dat_f73c12d3d44d_my602f8n",
-    "createdAt": "2026-12-27T15:25:19.655Z",
-    "updatedAt": "2026-12-27T15:25:19.655Z",
+    "id": "dat_d9bd25f69140_my62mfmo",
+    "createdAt": "2026-12-27T16:36:52.512Z",
+    "updatedAt": "2026-12-27T16:36:52.512Z",
     "hash": "03d4913712dc19ae029d84f1077c18df6feb08abe4f3f1a41d6a6139028a3327",
     "text": "<|user|> How to reverse an array in JavaScript? <|assistant|> <|code|> const reversed = [...arr].reverse(); <|endcode|> <|eos|>",
     "split": "train",
@@ -234,9 +234,9 @@
     "charCount": 127
   },
   {
-    "id": "dat_6edd4cea6efe_my602f8n",
-    "createdAt": "2026-12-27T15:25:19.655Z",
-    "updatedAt": "2026-12-27T15:25:19.655Z",
+    "id": "dat_baf7c39bc2d1_my62mfmo",
+    "createdAt": "2026-12-27T16:36:52.512Z",
+    "updatedAt": "2026-12-27T16:36:52.512Z",
     "hash": "e1fce5cdd9ac2733f58e01471db95f67a550bae28ce36649992a297a7bb936d7",
     "text": "<|user|> Contoh async await fetch JavaScript <|assistant|> <|code|> const res = await fetch(url); const data = await res.json(); <|endcode|> <|eos|>",
     "split": "train",
@@ -247,9 +247,9 @@
     "charCount": 148
   },
   {
-    "id": "dat_bd8977351f1e_my602f8o",
-    "createdAt": "2026-12-27T15:25:19.656Z",
-    "updatedAt": "2026-12-27T15:25:19.656Z",
+    "id": "dat_0c6c11d5229e_my62mfn1",
+    "createdAt": "2026-12-27T16:36:52.525Z",
+    "updatedAt": "2026-12-27T16:36:52.525Z",
     "hash": "f37cc0c4f52ccf83de585710c5d62b416ddae0cd90224015a7f3d49d18ce662c",
     "text": "<|user|> Contoh server Express sederhana <|assistant|> <|code|> const express = require(\"express\"); const app = express(); app.get(\"/health\", (req, res) => res.json({ status: \"ok\" })); app.listen(process.env.PORT || 3000); <|endcode|> <|eos|>",
     "split": "train",
@@ -260,9 +260,9 @@
     "charCount": 242
   },
   {
-    "id": "dat_c6eb2b019c2c_my602f8o",
-    "createdAt": "2026-12-27T15:25:19.656Z",
-    "updatedAt": "2026-12-27T15:25:19.656Z",
+    "id": "dat_b7cd858a34d3_my62mfn2",
+    "createdAt": "2026-12-27T16:36:52.526Z",
+    "updatedAt": "2026-12-27T16:36:52.526Z",
     "hash": "01d83a56e441d3b442386747a94b2e83c7fe7fa71302bc4d47c3429489590a36",
     "text": "<|user|> Cara baca file JSON di Node.js <|assistant|> <|code|> const fs = require(\"fs\"); const data = JSON.parse(fs.readFileSync(\"config.json\", \"utf8\")); <|endcode|> <|eos|>",
     "split": "train",
@@ -273,9 +273,9 @@
     "charCount": 173
   },
   {
-    "id": "dat_2747095e97bc_my602f8o",
-    "createdAt": "2026-12-27T15:25:19.656Z",
-    "updatedAt": "2026-12-27T15:25:19.656Z",
+    "id": "dat_3adc4ee50011_my62mfn6",
+    "createdAt": "2026-12-27T16:36:52.530Z",
+    "updatedAt": "2026-12-27T16:36:52.530Z",
     "hash": "58cf70f6eb1de59da99355068ac974d30e7326c370443479f18be4d23aa36acd",
     "text": "<|user|> Cara tulis file di Node.js <|assistant|> <|code|> fs.writeFileSync(\"out.txt\", \"halo dunia\", \"utf8\"); <|endcode|> <|eos|>",
     "split": "train",
@@ -286,9 +286,9 @@
     "charCount": 129
   },
   {
-    "id": "dat_e5a0d0d15517_my602f8o",
-    "createdAt": "2026-12-27T15:25:19.656Z",
-    "updatedAt": "2026-12-27T15:25:19.656Z",
+    "id": "dat_e55102cfa718_my62mfna",
+    "createdAt": "2026-12-27T16:36:52.534Z",
+    "updatedAt": "2026-12-27T16:36:52.534Z",
     "hash": "b3ffa1cf48876853be23059b16915211f4fb9e1b2c6eba57b229a1195bad56fc",
     "text": "<|user|> Kenapa muncul Cannot find module? <|assistant|> Dependency belum terinstall atau path require salah. Jalankan npm install lalu cek nama file. <|eos|>",
     "split": "train",
@@ -299,9 +299,9 @@
     "charCount": 158
   },
   {
-    "id": "dat_0aec63e4e07b_my602f8o",
-    "createdAt": "2026-12-27T15:25:19.656Z",
-    "updatedAt": "2026-12-27T15:25:19.656Z",
+    "id": "dat_e9bbf2c1c499_my62mfnd",
+    "createdAt": "2026-12-27T16:36:52.537Z",
+    "updatedAt": "2026-12-27T16:36:52.537Z",
     "hash": "09d652ab4580b2d1475a202618454df997dc7bb09b0ad5c8899412e6e8ac1f7f",
     "text": "<|user|> Cara pakai dotenv di Node.js <|assistant|> <|code|> require(\"dotenv\").config(); const port = process.env.PORT || 3000; <|endcode|> <|eos|>",
     "split": "train",
@@ -312,9 +312,9 @@
     "charCount": 147
   },
   {
-    "id": "dat_81053abd1562_my602f8p",
-    "createdAt": "2026-12-27T15:25:19.657Z",
-    "updatedAt": "2026-12-27T15:25:19.657Z",
+    "id": "dat_c95fdcd5b109_my62mfnh",
+    "createdAt": "2026-12-27T16:36:52.541Z",
+    "updatedAt": "2026-12-27T16:36:52.541Z",
     "hash": "baccd7c6fb73df2bc9b3f3985eaa144a90cb52f07a4387a85e9da67ea63d4f2c",
     "text": "<|user|> Buat tombol modern HTML CSS <|assistant|> <|code|> <button class=\"btn\">Kirim</button> <style>.btn{padding:10px 18px;border-radius:8px;border:none;}</style> <|endcode|> <|eos|>",
     "split": "train",
@@ -325,9 +325,9 @@
     "charCount": 184
   },
   {
-    "id": "dat_d78586e44127_my602f8p",
-    "createdAt": "2026-12-27T15:25:19.657Z",
-    "updatedAt": "2026-12-27T15:25:19.657Z",
+    "id": "dat_b32446f535b8_my62mfnj",
+    "createdAt": "2026-12-27T16:36:52.543Z",
+    "updatedAt": "2026-12-27T16:36:52.543Z",
     "hash": "c50d14ff62701e1347a364b540576e4d5fd0e3b908b8eda3ad7ec563af9f24f9",
     "text": "<|user|> Cara center div dengan CSS flexbox <|assistant|> <|code|> .center { display: flex; justify-content: center; align-items: center; } <|endcode|> <|eos|>",
     "split": "train",
@@ -338,9 +338,9 @@
     "charCount": 159
   },
   {
-    "id": "dat_5cce61d6f47e_my602f8p",
-    "createdAt": "2026-12-27T15:25:19.657Z",
-    "updatedAt": "2026-12-27T15:25:19.657Z",
+    "id": "dat_b371f5aa511f_my62mfnm",
+    "createdAt": "2026-12-27T16:36:52.546Z",
+    "updatedAt": "2026-12-27T16:36:52.546Z",
     "hash": "23465cbd16c5df44cee0af7e220f266dd4883420035904c634c380da4486f3c9",
     "text": "<|user|> Python function to check even number <|assistant|> <|code|> def is_even(n): return n % 2 == 0 <|endcode|> <|eos|>",
     "split": "train",
@@ -351,9 +351,9 @@
     "charCount": 122
   },
   {
-    "id": "dat_2004c034d79b_my602f8p",
-    "createdAt": "2026-12-27T15:25:19.657Z",
-    "updatedAt": "2026-12-27T15:25:19.657Z",
+    "id": "dat_bbad82678112_my62mfnn",
+    "createdAt": "2026-12-27T16:36:52.547Z",
+    "updatedAt": "2026-12-27T16:36:52.547Z",
     "hash": "c36690bd5a72b4c9036e03baa8ae791dd6cc83b19407d25bdbed3c7e41be20b9",
     "text": "<|user|> Cara baca file di Python <|assistant|> <|code|> with open(\"data.txt\", \"r\") as f: text = f.read() <|endcode|> <|eos|>",
     "split": "train",
@@ -364,9 +364,9 @@
     "charCount": 125
   },
   {
-    "id": "dat_ec8b20a87d80_my602f8p",
-    "createdAt": "2026-12-27T15:25:19.657Z",
-    "updatedAt": "2026-12-27T15:25:19.657Z",
+    "id": "dat_6b29b3d2355f_my62mfnp",
+    "createdAt": "2026-12-27T16:36:52.549Z",
+    "updatedAt": "2026-12-27T16:36:52.549Z",
     "hash": "b874466591a6774ec8bd5c006d9fac7d6846df9b0215c49483a29ff2557247ca",
     "text": "<|user|> Contoh data class Kotlin untuk Android <|assistant|> <|code|> data class ChatMessage(val id: String, val role: String, val content: String) <|endcode|> <|eos|>",
     "split": "train",
@@ -377,9 +377,9 @@
     "charCount": 168
   },
   {
-    "id": "dat_16a317c60ab4_my602f8q",
-    "createdAt": "2026-12-27T15:25:19.658Z",
-    "updatedAt": "2026-12-27T15:25:19.658Z",
+    "id": "dat_10cf8f332d71_my62mfnp",
+    "createdAt": "2026-12-27T16:36:52.549Z",
+    "updatedAt": "2026-12-27T16:36:52.549Z",
     "hash": "3503804d9041c7fc3e2e6d4b40fe677d45005a1fa9817c2f3c026f10248e80cf",
     "text": "<|user|> Fungsi Kotlin sapa user <|assistant|> <|code|> fun halo(nama: String) = \"Halo $nama\" <|endcode|> <|eos|>",
     "split": "train",
@@ -390,9 +390,9 @@
     "charCount": 113
   },
   {
-    "id": "dat_e8502b197149_my602f8r",
-    "createdAt": "2026-12-27T15:25:19.659Z",
-    "updatedAt": "2026-12-27T15:25:19.659Z",
+    "id": "dat_0b7bcedf906f_my62mfnq",
+    "createdAt": "2026-12-27T16:36:52.550Z",
+    "updatedAt": "2026-12-27T16:36:52.550Z",
     "hash": "bae0c1d838426f46ee3b2ab5dbf81e0bc9d170cc1f0acb2713dd0deac37a9a4d",
     "text": "<|user|> Query SQL user aktif <|assistant|> <|code|> SELECT id, name FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 20; <|endcode|> <|eos|>",
     "split": "train",
@@ -403,9 +403,9 @@
     "charCount": 151
   },
   {
-    "id": "dat_8ef9bc849509_my602f8r",
-    "createdAt": "2026-12-27T15:25:19.659Z",
-    "updatedAt": "2026-12-27T15:25:19.659Z",
+    "id": "dat_d6e164370db0_my62mfnr",
+    "createdAt": "2026-12-27T16:36:52.551Z",
+    "updatedAt": "2026-12-27T16:36:52.551Z",
     "hash": "3c0b73475843f48ed4b94c8eefd272df519601213a609ce39cd68de5568d3c54",
     "text": "<|user|> Query SQL insert data <|assistant|> <|code|> INSERT INTO users (name, active) VALUES (\"ryzAi\", 1); <|endcode|> <|eos|>",
     "split": "train",
@@ -416,9 +416,9 @@
     "charCount": 127
   },
   {
-    "id": "dat_add8f2eef529_my602f8r",
-    "createdAt": "2026-12-27T15:25:19.659Z",
-    "updatedAt": "2026-12-27T15:25:19.659Z",
+    "id": "dat_9577f0107b19_my62mfnu",
+    "createdAt": "2026-12-27T16:36:52.554Z",
+    "updatedAt": "2026-12-27T16:36:52.554Z",
     "hash": "26be32481132fb981fa3707ade529ee28e78169349072a3e6c43a2c6ddb115ef",
     "text": "<|user|> Cara membuat folder dan zip di Termux <|assistant|> <|code|> OUT=\"/storage/emulated/0/AI PROVIDE AIII\" && mkdir -p \"$OUT\" && zip -r \"$OUT/project.zip\" . && unzip -t \"$OUT/project.zip\" <|endcode|> <|eos|>",
     "split": "train",
@@ -429,9 +429,9 @@
     "charCount": 212
   },
   {
-    "id": "dat_ec28a9a9f214_my602f8r",
-    "createdAt": "2026-12-27T15:25:19.659Z",
-    "updatedAt": "2026-12-27T15:25:19.659Z",
+    "id": "dat_a1d90ade8a51_my62mfq4",
+    "createdAt": "2026-12-27T16:36:52.636Z",
+    "updatedAt": "2026-12-27T16:36:52.636Z",
     "hash": "acc80b1c882d8e1717da8ceca0fcbe64f4d938395a06a01ff51a6ad0d75413c8",
     "text": "<|user|> Perintah Git branch baru dan push <|assistant|> <|code|> git checkout -b feat/new && git add . && git commit -m \"update\" && git push -u origin feat/new <|endcode|> <|eos|>",
     "split": "train",
@@ -442,9 +442,9 @@
     "charCount": 180
   },
   {
-    "id": "dat_0df633dbe78b_my602f8s",
-    "createdAt": "2026-12-27T15:25:19.660Z",
-    "updatedAt": "2026-12-27T15:25:19.660Z",
+    "id": "dat_c99012cb4eac_my62mfq9",
+    "createdAt": "2026-12-27T16:36:52.641Z",
+    "updatedAt": "2026-12-27T16:36:52.641Z",
     "hash": "90151430e06f92e86fe70fb66a4bddf17464bd9998adb55517eaa741f404e140",
     "text": "<|user|> Perintah cek RAM dan disk Linux <|assistant|> <|code|> free -h && df -h && node -v <|endcode|> <|eos|>",
     "split": "train",
@@ -455,9 +455,9 @@
     "charCount": 111
   },
   {
-    "id": "dat_27d6d9620822_my602f8s",
-    "createdAt": "2026-12-27T15:25:19.660Z",
-    "updatedAt": "2026-12-27T15:25:19.660Z",
+    "id": "dat_d5d9bd64f4d5_my62mfqa",
+    "createdAt": "2026-12-27T16:36:52.642Z",
+    "updatedAt": "2026-12-27T16:36:52.642Z",
     "hash": "ced8467fb053993810570a055f8cd46082308d68027f1054fb2c661a2162c74c",
     "text": "<|user|> Interface TypeScript response API <|assistant|> <|code|> interface ApiResponse<T> { ok: boolean; data?: T; error?: string; } <|endcode|> <|eos|>",
     "split": "train",
@@ -468,9 +468,9 @@
     "charCount": 153
   },
   {
-    "id": "dat_320283fb8457_my602f8s",
-    "createdAt": "2026-12-27T15:25:19.660Z",
-    "updatedAt": "2026-12-27T15:25:19.660Z",
+    "id": "dat_d5dc98e0278c_my62mfso",
+    "createdAt": "2026-12-27T16:36:52.728Z",
+    "updatedAt": "2026-12-27T16:36:52.728Z",
     "hash": "270df0103ccdd20c74b60ecfb0701049e77483ccf0d6e2a849af87e59a4ba202",
     "text": "<|user|> Explain HTTP status codes 200 401 404 500 <|assistant|> 200 OK, 401 Unauthorized, 404 Not Found, 500 Internal Server Error. <|eos|>",
     "split": "train",
@@ -481,9 +481,9 @@
     "charCount": 140
   },
   {
-    "id": "dat_72a5cac6fb49_my602f8s",
-    "createdAt": "2026-12-27T15:25:19.660Z",
-    "updatedAt": "2026-12-27T15:25:19.660Z",
+    "id": "dat_2ff3b875c65a_my62mfsp",
+    "createdAt": "2026-12-27T16:36:52.729Z",
+    "updatedAt": "2026-12-27T16:36:52.729Z",
     "hash": "e840288925cf43467cbf52fd6063757c519353ad9957d1ede1f1c2113ccfdc08",
     "text": "<|user|> halo ryzAi <|assistant|> Halo! Ada yang bisa saya bantu? <|eos|>",
     "split": "val",
@@ -494,9 +494,9 @@
     "charCount": 73
   },
   {
-    "id": "dat_a9d072ba753f_my602f8s",
-    "createdAt": "2026-12-27T15:25:19.660Z",
-    "updatedAt": "2026-12-27T15:25:19.660Z",
+    "id": "dat_ceaf6ba414f5_my62mfsw",
+    "createdAt": "2026-12-27T16:36:52.736Z",
+    "updatedAt": "2026-12-27T16:36:52.736Z",
     "hash": "078c16aaec13c45fd2f6d6781c414d50788f186e962a1629253f7421f593d54e",
     "text": "<|user|> Cara membuat arrow function JavaScript <|assistant|> <|code|> const multiply = (a, b) => a * b; <|endcode|> <|eos|>",
     "split": "val",
@@ -507,9 +507,9 @@
     "charCount": 124
   },
   {
-    "id": "dat_e3a15c2cb050_my602f8s",
-    "createdAt": "2026-12-27T15:25:19.660Z",
-    "updatedAt": "2026-12-27T15:25:19.660Z",
+    "id": "dat_bcc0d86e6e69_my62mfsx",
+    "createdAt": "2026-12-27T16:36:52.737Z",
+    "updatedAt": "2026-12-27T16:36:52.737Z",
     "hash": "29f4bcd94e4ae2aa6451aacd0c9786d18b7e2d8192b7828939308076bc7c9f35",
     "text": "<|user|> Model apa yang kamu pakai? <|assistant|> Saya memakai model ryzAi Smooth dari bobot sendiri. <|eos|>",
     "split": "val",
@@ -520,9 +520,9 @@
     "charCount": 109
   },
   {
-    "id": "dat_43dcaf5cf509_my602f8s",
-    "createdAt": "2026-12-27T15:25:19.660Z",
-    "updatedAt": "2026-12-27T15:25:19.660Z",
+    "id": "dat_f1530f8a00d6_my62mfsy",
+    "createdAt": "2026-12-27T16:36:52.738Z",
+    "updatedAt": "2026-12-27T16:36:52.738Z",
     "hash": "ed3b1ea0b55de9d0fbbbf80dd036b262c834d73ca233ed98a348b375b06854dd",
     "text": "<|user|> Function Kotlin return string <|assistant|> <|code|> fun greet(name: String): String = \"Halo, $name\" <|endcode|> <|eos|>",
     "split": "val",
@@ -533,9 +533,9 @@
     "charCount": 129
   },
   {
-    "id": "dat_e219c456829f_my602f8t",
-    "createdAt": "2026-12-27T15:25:19.661Z",
-    "updatedAt": "2026-12-27T15:25:19.661Z",
+    "id": "dat_2528753ac734_my62mft1",
+    "createdAt": "2026-12-27T16:36:52.741Z",
+    "updatedAt": "2026-12-27T16:36:52.741Z",
     "hash": "1bbecd110c8c87406e33382482360e11e524e155c90c792f217b57666e31b614",
     "text": "<|user|> Cara pakai process.env.PORT di Express <|assistant|> <|code|> const port = process.env.PORT || 3000; app.listen(port); <|endcode|> <|eos|>",
     "split": "val",
@@ -546,9 +546,22 @@
     "charCount": 147
   },
   {
-    "id": "dat_ea009dd30f70_my620tl1",
-    "createdAt": "2026-12-27T16:20:04.165Z",
-    "updatedAt": "2026-12-27T16:20:04.165Z",
+    "id": "dat_8c020c0ab0c1_my62mjqi",
+    "createdAt": "2026-12-27T16:36:57.834Z",
+    "updatedAt": "2026-12-27T16:36:57.834Z",
+    "hash": "748901eeef8785842fbe4aa8f8777140e1c46bfd375d8b558d0e2257dc839df1",
+    "text": "<|user|> Ringkasan dokumentasi Node.js Official Docs <|assistant|> HTTP | Node.js v26.15.1 Documentation Skip to content Node.js About this documentation Usage and example Assertion testing Asynchronous context tracking Async hooks Benchmark runner Buffer C++ addons C/C++ addons with Node-API C++ embedder API Child processes Cluster Command-line <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "nodejs-docs",
+    "license": "MIT / OpenJS Foundation",
+    "charCount": 355
+  },
+  {
+    "id": "dat_e628938a7d1c_my62mk4z",
+    "createdAt": "2026-12-27T16:36:58.355Z",
+    "updatedAt": "2026-12-27T16:36:58.355Z",
     "hash": "88f450595f1ed9879d37adee92a63f9e54cd2936efc31b68b7f1e0d2498464ec",
     "text": "<|user|> Ringkasan dokumentasi MDN JavaScript Reference <|assistant|> Functions - JavaScript | MDN Skip to main content Skip to search MDN HTML HTML: Markup language HTML reference Elements Global attributes Attributes See all… HTML guides Responsive images HTML cheatsheet Date & time formats See all… Markup languages SVG MathML XML CSS CSS: Stylin <|eos|>",
     "split": "train",
@@ -559,9 +572,9 @@
     "charCount": 358
   },
   {
-    "id": "dat_090da8044949_my620v24",
-    "createdAt": "2026-12-27T16:20:06.076Z",
-    "updatedAt": "2026-12-27T16:20:06.076Z",
+    "id": "dat_fe85638ca2bb_my62mkym",
+    "createdAt": "2026-12-27T16:36:59.422Z",
+    "updatedAt": "2026-12-27T16:36:59.422Z",
     "hash": "88f818687db5bcee7d718c2aa80e4cde8370f7d07173df117c769fe0d32d2608",
     "text": "<|user|> Ringkasan dokumentasi Express.js Routing Guide <|assistant|> Routing · Express.js Skip to content Start typing... ⌘ K Switch to light mode Switch to dark mode English English Deutsch Español Français Italiano 日本語 한국어 Português 简体中文 繁體中文 Main menu Docs API Resources Blog Support v5.x v5.x v4.x Docs Getting started Installing Hello world Exp <|eos|>",
     "split": "train",
@@ -570,18 +583,5 @@
     "source": "express-guide",
     "license": "MIT / OpenJS Foundation",
     "charCount": 358
-  },
-  {
-    "id": "dat_f4b16455baf4_my62732i",
-    "createdAt": "2026-12-27T16:24:56.394Z",
-    "updatedAt": "2026-12-27T16:24:56.394Z",
-    "hash": "748901eeef8785842fbe4aa8f8777140e1c46bfd375d8b558d0e2257dc839df1",
-    "text": "<|user|> Ringkasan dokumentasi Node.js Official Docs <|assistant|> HTTP | Node.js v26.15.1 Documentation Skip to content Node.js About this documentation Usage and example Assertion testing Asynchronous context tracking Async hooks Benchmark runner Buffer C++ addons C/C++ addons with Node-API C++ embedder API Child processes Cluster Command-line <|eos|>",
-    "split": "train",
-    "category": "nodejs",
-    "language": "en",
-    "source": "nodejs-docs",
-    "license": "MIT / OpenJS Foundation",
-    "charCount": 355
   }
 ]
