@@ -1272,5 +1272,83 @@
     "source": "chat-autolearn",
     "license": "ryzAi internal",
     "charCount": 181
+  },
+  {
+    "id": "dat_bea65cd063ef_my64jk47",
+    "createdAt": "2026-12-27T17:30:37.591Z",
+    "updatedAt": "2026-12-27T17:30:37.591Z",
+    "hash": "609d7b8ef152c5167f6fff9bc3f5c553647de682360484d469bfc40c703158c4",
+    "text": "<|user|> Jelaskan Python Official Tutorial <|assistant|> 4. More Control Flow Tools &#8212; Python 3.15.3 documentation Navigation index modules | next | previous | Python &#187; 3.15.3 documentation &#187; The Python Tutorial &#187; 4. More Control Flow Tools | Theme Auto Light Dark | 4. More Control Flow Tools ¶ <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "python-tutorial",
+    "license": "PSF License",
+    "charCount": 323
+  },
+  {
+    "id": "dat_7c0ac0439a3a_my64jk49",
+    "createdAt": "2026-12-27T17:30:37.593Z",
+    "updatedAt": "2026-12-27T17:30:37.593Z",
+    "hash": "5e61cb92fb775fe4efa41419c3821a4bdc0e317c312e92918e5501f18c6337f8",
+    "text": "<|user|> Jelaskan Python Official Tutorial <|assistant|> As well as the while statement just introduced, Python uses a few more that we will encounter in this chapter. 4.1. if Statements ¶ Perhaps the most well-known statement type is the if statement. For example: >>> x = int ( input ( \"Please enter an integer: \" <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "python-tutorial",
+    "license": "PSF License",
+    "charCount": 323
+  },
+  {
+    "id": "dat_d239a145fee3_my64jk4b",
+    "createdAt": "2026-12-27T17:30:37.595Z",
+    "updatedAt": "2026-12-27T17:30:37.595Z",
+    "hash": "981c8a980458ca5f0d38c43e2835fa46f8f8ea5d8e49bbd45141cbc08e8dfde3",
+    "text": "<|user|> Jelaskan Python Official Tutorial <|assistant|> )) Please enter an integer: 42 >>> if x < 0 : ... x = 0 ... print ( 'Negative changed to zero' ) ... elif x == 0 : ... print ( 'Zero' ) ... elif x == 1 : ... print ( 'Single' ) ... else : ... print ( 'More' ) ... More There can be zero or more elif parts, and <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "python-tutorial",
+    "license": "PSF License",
+    "charCount": 324
+  },
+  {
+    "id": "dat_d193c4ed90e6_my64jo0z",
+    "createdAt": "2026-12-27T17:30:42.659Z",
+    "updatedAt": "2026-12-27T17:30:42.659Z",
+    "hash": "9dc79d2590890d94c6798dfd4e1d526cffff092b522b4242159ee1927c239f50",
+    "text": "<|user|> Jelaskan MDN HTML Basics <|assistant|> HTML: Creating the content - Learn web development | MDN Skip to main content Skip to search HTML: Creating the content Previous Overview: Your first website Next HTML ( H yper T ext M arkup L anguage) is the code that is used to structure a web page and its <|eos|>",
+    "split": "train",
+    "category": "html_css",
+    "language": "en",
+    "source": "mdn-html",
+    "license": "CC-BY-SA 2.5",
+    "charCount": 314
+  },
+  {
+    "id": "dat_e6c4f3bd6b45_my64jo2a",
+    "createdAt": "2026-12-27T17:30:42.706Z",
+    "updatedAt": "2026-12-27T17:30:42.706Z",
+    "hash": "3852660df6a97ad86ab62674d81efbc35a5d9995bb8781dc86bf2f959233f3ea",
+    "text": "<|user|> Jelaskan MDN HTML Basics <|assistant|> content. This article provides a basic understanding of HTML and its functionality, and shows you how to create the basic content for your first website. Prerequisites: Basic familiarity with your computer operating system, the basic software you will use to <|eos|>",
+    "split": "train",
+    "category": "html_css",
+    "language": "en",
+    "source": "mdn-html",
+    "license": "CC-BY-SA 2.5",
+    "charCount": 314
+  },
+  {
+    "id": "dat_5e955960c5a7_my64jo2c",
+    "createdAt": "2026-12-27T17:30:42.708Z",
+    "updatedAt": "2026-12-27T17:30:42.708Z",
+    "hash": "25af7009638c9cdfa83954a7b67cb19a61969fd3cf5b28441d67493c874fd4d6",
+    "text": "<|user|> Jelaskan MDN HTML Basics <|assistant|> build a website, and file systems. Learning outcomes: The purpose and function of HTML. The basic parts of HTML syntax — opening and closing tags, elements, attributes, head, body. Common HTML elements including paragraphs, headings, images, lists, and links. <|eos|>",
+    "split": "train",
+    "category": "html_css",
+    "language": "en",
+    "source": "mdn-html",
+    "license": "CC-BY-SA 2.5",
+    "charCount": 315
   }
 ]
