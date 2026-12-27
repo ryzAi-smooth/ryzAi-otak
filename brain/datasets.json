@@ -1259,5 +1259,18 @@
     "source": "chat-autolearn",
     "license": "ryzAi internal",
     "charCount": 530
+  },
+  {
+    "id": "dat_08405eb79aa0_my64hnmi",
+    "createdAt": "2026-12-27T17:29:08.826Z",
+    "updatedAt": "2026-12-27T17:29:08.826Z",
+    "hash": "fcb79e47149d761766640dbbe15e8d273239ba656d5972d9860c8bde06bacd2a",
+    "text": "<|user|> buatkan zip koskng <|assistant|> ```\nOUT=\"/storage/emulated/0/AI PROVIDE AIII\" && mkdir -p \"$OUT\" && zip -r \"$OUT/project.zip\" . && unzip -t \"$OUT/project.zip\" \n``` <|eos|>",
+    "split": "train",
+    "category": "chat_learned",
+    "language": "id",
+    "source": "chat-autolearn",
+    "license": "ryzAi internal",
+    "charCount": 181
   }
 ]
