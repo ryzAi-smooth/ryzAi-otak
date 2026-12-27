@@ -570,5 +570,18 @@
     "source": "express-guide",
     "license": "MIT / OpenJS Foundation",
     "charCount": 358
+  },
+  {
+    "id": "dat_f4b16455baf4_my62732i",
+    "createdAt": "2026-12-27T16:24:56.394Z",
+    "updatedAt": "2026-12-27T16:24:56.394Z",
+    "hash": "748901eeef8785842fbe4aa8f8777140e1c46bfd375d8b558d0e2257dc839df1",
+    "text": "<|user|> Ringkasan dokumentasi Node.js Official Docs <|assistant|> HTTP | Node.js v26.15.1 Documentation Skip to content Node.js About this documentation Usage and example Assertion testing Asynchronous context tracking Async hooks Benchmark runner Buffer C++ addons C/C++ addons with Node-API C++ embedder API Child processes Cluster Command-line <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "nodejs-docs",
+    "license": "MIT / OpenJS Foundation",
+    "charCount": 355
   }
 ]
