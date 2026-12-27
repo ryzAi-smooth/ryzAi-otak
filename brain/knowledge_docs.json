@@ -1,8 +1,8 @@
 [
   {
-    "id": "kno_ac53b5ec3070_my64n6yz",
-    "createdAt": "2026-12-27T17:33:27.179Z",
-    "updatedAt": "2026-12-27T17:33:27.179Z",
+    "id": "kno_f8c78e30bd17_my64urvd",
+    "createdAt": "2026-12-27T17:39:20.857Z",
+    "updatedAt": "2026-12-27T17:39:20.857Z",
     "hash": "d78b3210521b786d29a9d1b46da68235df5d423fe96882d015efacf96e9c4dae",
     "title": "CHAT_ID reference",
     "content": "halo <|assistant|> Halo! Ada yang bisa saya bantu hari ini? Saya ryzAi Smooth. <|eos|>",
@@ -29,9 +29,9 @@
     "indexed": true
   },
   {
-    "id": "kno_cc76d9c80d9b_my64n6z3",
-    "createdAt": "2026-12-27T17:33:27.183Z",
-    "updatedAt": "2026-12-27T17:33:27.183Z",
+    "id": "kno_61d87da44b8b_my64urve",
+    "createdAt": "2026-12-27T17:39:20.858Z",
+    "updatedAt": "2026-12-27T17:39:20.858Z",
     "hash": "21eee89604c2f5432ecc4e50b2183bbc3877a1745541b3666e02628f534dae4d",
     "title": "CHAT_ID reference",
     "content": "hai <|assistant|> Hai! Mau ngobrol atau coding bareng hari ini? <|eos|>",
@@ -56,9 +56,9 @@
     "indexed": true
   },
   {
-    "id": "kno_9251110bba67_my64n6z4",
-    "createdAt": "2026-12-27T17:33:27.184Z",
-    "updatedAt": "2026-12-27T17:33:27.184Z",
+    "id": "kno_e8d0f1e46abc_my64urve",
+    "createdAt": "2026-12-27T17:39:20.858Z",
+    "updatedAt": "2026-12-27T17:39:20.858Z",
     "hash": "1a7a4225470229a67dc561ac9918b53cfad42a66dc11a8318d86a96d0af4c390",
     "title": "CHAT_ID reference",
     "content": "apa kabar? <|assistant|> Kabar baik! Saya ryzAi Smooth, siap membantu kamu coding dan belajar. <|eos|>",
@@ -87,9 +87,9 @@
     "indexed": true
   },
   {
-    "id": "kno_1741f6f2f175_my64n6z4",
-    "createdAt": "2026-12-27T17:33:27.184Z",
-    "updatedAt": "2026-12-27T17:33:27.184Z",
+    "id": "kno_aa5bc1a6c9ef_my64urvf",
+    "createdAt": "2026-12-27T17:39:20.859Z",
+    "updatedAt": "2026-12-27T17:39:20.859Z",
     "hash": "df4d0907163e52edac176c62bf2a6c82c25a6295709851587feee66ace999c7a",
     "title": "CHAT_ID reference",
     "content": "selamat pagi <|assistant|> Selamat pagi! Proyek apa yang mau kita kerjakan sekarang? <|eos|>",
@@ -115,9 +115,9 @@
     "indexed": true
   },
   {
-    "id": "kno_63dca6f32305_my64n6z5",
-    "createdAt": "2026-12-27T17:33:27.186Z",
-    "updatedAt": "2026-12-27T17:33:27.186Z",
+    "id": "kno_48960ba6e3c1_my64urvf",
+    "createdAt": "2026-12-27T17:39:20.859Z",
+    "updatedAt": "2026-12-27T17:39:20.859Z",
     "hash": "952a23342f489ad27902a856dfec06ce4495e5daaf88aa01b9ee2bfe3ed0e6f5",
     "title": "CHAT_ID reference",
     "content": "selamat malam <|assistant|> Selamat malam! Masih lanjut ngoding? Ada bug yang mau dicek? <|eos|>",
@@ -144,9 +144,9 @@
     "indexed": true
   },
   {
-    "id": "kno_2d2477f40d6c_my64n6z6",
-    "createdAt": "2026-12-27T17:33:27.186Z",
-    "updatedAt": "2026-12-27T17:33:27.186Z",
+    "id": "kno_7c32199dad7c_my64urvg",
+    "createdAt": "2026-12-27T17:39:20.860Z",
+    "updatedAt": "2026-12-27T17:39:20.860Z",
     "hash": "fd1ef113ff8357a2af2ab659517a2b0e5a95f547ccbd6584db1393f15c7f1f9d",
     "title": "CHAT_ID reference",
     "content": "terima kasih <|assistant|> Sama-sama! Kalau butuh bantuan lagi, langsung tanya saja. <|eos|>",
@@ -173,9 +173,9 @@
     "indexed": true
   },
   {
-    "id": "kno_a0754ea6f8b4_my64n6z7",
-    "createdAt": "2026-12-27T17:33:27.187Z",
-    "updatedAt": "2026-12-27T17:33:27.187Z",
+    "id": "kno_2cf8687ce97b_my64urvh",
+    "createdAt": "2026-12-27T17:39:20.861Z",
+    "updatedAt": "2026-12-27T17:39:20.861Z",
     "hash": "993d7a309cb17a9c628afdc745377571d18246ec1d723aa1b242bb22c08b9e2c",
     "title": "CHAT_ID reference",
     "content": "makasih <|assistant|> Sama-sama, senang bisa membantu! <|eos|>",
@@ -197,9 +197,9 @@
     "indexed": true
   },
   {
-    "id": "kno_0f85e93ea10b_my64n6z8",
-    "createdAt": "2026-12-27T17:33:27.188Z",
-    "updatedAt": "2026-12-27T17:33:27.188Z",
+    "id": "kno_9157bb39aac0_my64urvh",
+    "createdAt": "2026-12-27T17:39:20.861Z",
+    "updatedAt": "2026-12-27T17:39:20.861Z",
     "hash": "a2eae4c1dae0ecd48b0b3b2726ae2ba7fc3595411cd1cb2f851057c7c2cb3bb6",
     "title": "CHAT_EN reference",
     "content": "hello <|assistant|> Hello! I am ryzAi Smooth. How can I help you code today? <|eos|>",
@@ -226,9 +226,9 @@
     "indexed": true
   },
   {
-    "id": "kno_d34e17145ff2_my64n6z9",
-    "createdAt": "2026-12-27T17:33:27.189Z",
-    "updatedAt": "2026-12-27T17:33:27.189Z",
+    "id": "kno_61c0148f510f_my64urvi",
+    "createdAt": "2026-12-27T17:39:20.862Z",
+    "updatedAt": "2026-12-27T17:39:20.862Z",
     "hash": "b45fddeb993e02b7a2592ec2378e99dcd081580570c5e6fe475a01cc481a30b8",
     "title": "CHAT_EN reference",
     "content": "hi <|assistant|> Hi there! What would you like to build today? <|eos|>",
@@ -254,9 +254,9 @@
     "indexed": true
   },
   {
-    "id": "kno_d4835004b047_my64n6zc",
-    "createdAt": "2026-12-27T17:33:27.192Z",
-    "updatedAt": "2026-12-27T17:33:27.192Z",
+    "id": "kno_7622c5318747_my64urvj",
+    "createdAt": "2026-12-27T17:39:20.863Z",
+    "updatedAt": "2026-12-27T17:39:20.863Z",
     "hash": "bafb4a4fd450fe7264502290ef961cb311120f3e9cf31dda0f10597fe867d91f",
     "title": "CHAT_EN reference",
     "content": "thank you <|assistant|> You are welcome! Ask me anytime. <|eos|>",
@@ -280,9 +280,9 @@
     "indexed": true
   },
   {
-    "id": "kno_02fcd05fbf56_my64n6zd",
-    "createdAt": "2026-12-27T17:33:27.193Z",
-    "updatedAt": "2026-12-27T17:33:27.193Z",
+    "id": "kno_6c9e292bcd8b_my64urvk",
+    "createdAt": "2026-12-27T17:39:20.864Z",
+    "updatedAt": "2026-12-27T17:39:20.864Z",
     "hash": "a369f6fbf84da46d3c0f68ff4bbdeed7ee2cb81c2c0ae91426b2890bbf40262a",
     "title": "IDENTITY reference",
     "content": "Siapa kamu? <|assistant|> Saya ryzAi, AI independen yang memakai model ryzAi Smooth dengan bobot dan training sendiri. <|eos|>",
@@ -314,9 +314,9 @@
     "indexed": true
   },
   {
-    "id": "kno_7a1262d22444_my64n6ze",
-    "createdAt": "2026-12-27T17:33:27.194Z",
-    "updatedAt": "2026-12-27T17:33:27.194Z",
+    "id": "kno_7226fe20448b_my64urvl",
+    "createdAt": "2026-12-27T17:39:20.865Z",
+    "updatedAt": "2026-12-27T17:39:20.865Z",
     "hash": "b81c9698913e7de0a70199a50f5a963c6073bbef37723155883b5df0f380f860",
     "title": "IDENTITY reference",
     "content": "Kamu bisa apa saja? <|assistant|> Saya terus belajar 24/7 untuk membantu coding JavaScript, Node.js, Python, Kotlin, SQL, HTML, CSS, dan Termux. <|eos|>",
@@ -353,9 +353,9 @@
     "indexed": true
   },
   {
-    "id": "kno_6931ff7db754_my64n6ze",
-    "createdAt": "2026-12-27T17:33:27.194Z",
-    "updatedAt": "2026-12-27T17:33:27.194Z",
+    "id": "kno_27bdba4b54ff_my64urvm",
+    "createdAt": "2026-12-27T17:39:20.866Z",
+    "updatedAt": "2026-12-27T17:39:20.866Z",
     "hash": "77b0e3afd0bc9ff57052ee14e64216350e83fed4d6f54954f7ecbf32ef19acaf",
     "title": "IDENTITY reference",
     "content": "Who are you? <|assistant|> I am ryzAi Smooth, an independent self-trained AI built with my own tokenizer and weights. <|eos|>",
@@ -389,9 +389,9 @@
     "indexed": true
   },
   {
-    "id": "kno_76affec58726_my64n6zf",
-    "createdAt": "2026-12-27T17:33:27.195Z",
-    "updatedAt": "2026-12-27T17:33:27.195Z",
+    "id": "kno_8d6f04822dc9_my64urvm",
+    "createdAt": "2026-12-27T17:39:20.866Z",
+    "updatedAt": "2026-12-27T17:39:20.866Z",
     "hash": "a22538d573c2892e83ecacb9585d6701b8bf8c473b07815a10c67ccb7a5ee5be",
     "title": "JAVASCRIPT reference",
     "content": "Buat fungsi tambah di JavaScript <|assistant|> <|code|> function tambah(a, b) { return a + b; } <|endcode|> <|eos|>",
@@ -416,9 +416,9 @@
     "indexed": true
   },
   {
-    "id": "kno_c9311be458b5_my64n6zg",
-    "createdAt": "2026-12-27T17:33:27.196Z",
-    "updatedAt": "2026-12-27T17:33:27.196Z",
+    "id": "kno_02311f9cc0a9_my64urvn",
+    "createdAt": "2026-12-27T17:39:20.867Z",
+    "updatedAt": "2026-12-27T17:39:20.867Z",
     "hash": "cfcdf996306366757ad359b13b707f8af95f62d1aece9350ffd7a5d76cc6148e",
     "title": "JAVASCRIPT reference",
     "content": "Cara looping array di JavaScript <|assistant|> <|code|> arr.forEach((item) => console.log(item)); <|endcode|> <|eos|>",
@@ -444,9 +444,9 @@
     "indexed": true
   },
   {
-    "id": "kno_f331372ea503_my64n6zg",
-    "createdAt": "2026-12-27T17:33:27.196Z",
-    "updatedAt": "2026-12-27T17:33:27.196Z",
+    "id": "kno_f350e17a6ba8_my64urvo",
+    "createdAt": "2026-12-27T17:39:20.868Z",
+    "updatedAt": "2026-12-27T17:39:20.868Z",
     "hash": "c337b86c5ba30e220c5e4e8046e15b385fb02b8349b1fd14f4acb1ad9ff342c2",
     "title": "JAVASCRIPT reference",
     "content": "Cara filter array di JavaScript <|assistant|> <|code|> const hasil = arr.filter((x) => x > 10); <|endcode|> <|eos|>",
@@ -473,9 +473,9 @@
     "indexed": true
   },
   {
-    "id": "kno_af89e2969635_my64n6zm",
-    "createdAt": "2026-12-27T17:33:27.202Z",
-    "updatedAt": "2026-12-27T17:33:27.202Z",
+    "id": "kno_101c47204b3f_my64urvo",
+    "createdAt": "2026-12-27T17:39:20.868Z",
+    "updatedAt": "2026-12-27T17:39:20.868Z",
     "hash": "e301dfe01acf56cb27f844b96434636840cf0c6291b61f726c24d14dc6fe147b",
     "title": "JAVASCRIPT reference",
     "content": "Cara map array di JavaScript <|assistant|> <|code|> const dob = arr.map((x) => x * 2); <|endcode|> <|eos|>",
@@ -501,9 +501,9 @@
     "indexed": true
   },
   {
-    "id": "kno_fe4e0a82e158_my64n6zn",
-    "createdAt": "2026-12-27T17:33:27.203Z",
-    "updatedAt": "2026-12-27T17:33:27.203Z",
+    "id": "kno_dabef20d73fb_my64urvp",
+    "createdAt": "2026-12-27T17:39:20.869Z",
+    "updatedAt": "2026-12-27T17:39:20.869Z",
     "hash": "7f7b57310769b69963df41d85941859129d267f356b81d5a5013674c9acd34b3",
     "title": "JAVASCRIPT reference",
     "content": "How to reverse an array in JavaScript? <|assistant|> <|code|> const reversed = [...arr].reverse(); <|endcode|> <|eos|>",
@@ -531,9 +531,9 @@
     "indexed": true
   },
   {
-    "id": "kno_fe90ff4e7d6a_my64n6zo",
-    "createdAt": "2026-12-27T17:33:27.204Z",
-    "updatedAt": "2026-12-27T17:33:27.204Z",
+    "id": "kno_bd5b8a110dd9_my64urvu",
+    "createdAt": "2026-12-27T17:39:20.874Z",
+    "updatedAt": "2026-12-27T17:39:20.874Z",
     "hash": "f969797f73c77f9f91efd50cdbe418a9c12269f98661a233b201a49ddae7cbaf",
     "title": "JAVASCRIPT reference",
     "content": "Contoh async await fetch JavaScript <|assistant|> <|code|> const res = await fetch(url); const data = await res.json(); <|endcode|> <|eos|>",
@@ -561,9 +561,9 @@
     "indexed": true
   },
   {
-    "id": "kno_3453ffb4b291_my64n6zp",
-    "createdAt": "2026-12-27T17:33:27.205Z",
-    "updatedAt": "2026-12-27T17:33:27.205Z",
+    "id": "kno_3ef6577e2535_my64urvv",
+    "createdAt": "2026-12-27T17:39:20.875Z",
+    "updatedAt": "2026-12-27T17:39:20.875Z",
     "hash": "d736400bd996caac811bc021467721ebe342748b40f469c7929c0a47326c7575",
     "title": "NODEJS reference",
     "content": "Contoh server Express sederhana <|assistant|> <|code|> const express = require(\"express\"); const app = express(); app.get(\"/health\", (req, res) => res.json({ status: \"ok\" })); app.listen(process.env.PORT || 3000); <|endcode|> <|eos|>",
@@ -599,9 +599,9 @@
     "indexed": true
   },
   {
-    "id": "kno_fb9514099914_my64n6zq",
-    "createdAt": "2026-12-27T17:33:27.206Z",
-    "updatedAt": "2026-12-27T17:33:27.206Z",
+    "id": "kno_506b51369f24_my64urvw",
+    "createdAt": "2026-12-27T17:39:20.876Z",
+    "updatedAt": "2026-12-27T17:39:20.876Z",
     "hash": "02c8e4dce59cc93c5de614a379917352b21d7de72968d758e85681d0c91fa6a7",
     "title": "NODEJS reference",
     "content": "Cara baca file JSON di Node.js <|assistant|> <|code|> const fs = require(\"fs\"); const data = JSON.parse(fs.readFileSync(\"config.json\", \"utf8\")); <|endcode|> <|eos|>",
@@ -633,9 +633,9 @@
     "indexed": true
   },
   {
-    "id": "kno_4895946cc3ec_my64n6zr",
-    "createdAt": "2026-12-27T17:33:27.207Z",
-    "updatedAt": "2026-12-27T17:33:27.207Z",
+    "id": "kno_6f21e484baaf_my64urvx",
+    "createdAt": "2026-12-27T17:39:20.877Z",
+    "updatedAt": "2026-12-27T17:39:20.877Z",
     "hash": "14f400edb55ee2e5be3391a9b68b341b6e87e896b4cb68e7cb17dada705f4f8c",
     "title": "NODEJS reference",
     "content": "Cara tulis file di Node.js <|assistant|> <|code|> fs.writeFileSync(\"out.txt\", \"halo dunia\", \"utf8\"); <|endcode|> <|eos|>",
@@ -663,9 +663,9 @@
     "indexed": true
   },
   {
-    "id": "kno_9a12e7d0b741_my64n6zu",
-    "createdAt": "2026-12-27T17:33:27.210Z",
-    "updatedAt": "2026-12-27T17:33:27.210Z",
+    "id": "kno_f8bb92178385_my64urvy",
+    "createdAt": "2026-12-27T17:39:20.878Z",
+    "updatedAt": "2026-12-27T17:39:20.878Z",
     "hash": "0dbff1c82976dc4ee4d901bdceae9e18d2b3cd5cb5e41c0ccbf1c79e1ff39fb3",
     "title": "NODEJS reference",
     "content": "Kenapa muncul Cannot find module? <|assistant|> Dependency belum terinstall atau path require salah. Jalankan npm install lalu cek nama file. <|eos|>",
@@ -701,9 +701,9 @@
     "indexed": true
   },
   {
-    "id": "kno_152c745a92bf_my64n6zu",
-    "createdAt": "2026-12-27T17:33:27.210Z",
-    "updatedAt": "2026-12-27T17:33:27.210Z",
+    "id": "kno_c1bfe7211baf_my64urvz",
+    "createdAt": "2026-12-27T17:39:20.879Z",
+    "updatedAt": "2026-12-27T17:39:20.879Z",
     "hash": "880520e99cd972079a87ac5e482a88347993d2ed8e09bc3e719ee11d1608bc54",
     "title": "NODEJS reference",
     "content": "Cara pakai dotenv di Node.js <|assistant|> <|code|> require(\"dotenv\").config(); const port = process.env.PORT || 3000; <|endcode|> <|eos|>",
@@ -732,9 +732,9 @@
     "indexed": true
   },
   {
-    "id": "kno_8226a332e779_my64n6zv",
-    "createdAt": "2026-12-27T17:33:27.211Z",
-    "updatedAt": "2026-12-27T17:33:27.211Z",
+    "id": "kno_9436e9a2eb93_my64urw0",
+    "createdAt": "2026-12-27T17:39:20.880Z",
+    "updatedAt": "2026-12-27T17:39:20.880Z",
     "hash": "079d3993888e96eda19f2c6b3eadd9eb04db01a9a28e84833f76fd6a93107421",
     "title": "HTML_CSS reference",
     "content": "Buat tombol modern HTML CSS <|assistant|> <|code|> <button class=\"btn\">Kirim</button> <style>.btn{padding:10px 18px;border-radius:8px;border:none;}</style> <|endcode|> <|eos|>",
@@ -770,9 +770,9 @@
     "indexed": true
   },
   {
-    "id": "kno_d4f2004e92d3_my64n6zw",
-    "createdAt": "2026-12-27T17:33:27.212Z",
-    "updatedAt": "2026-12-27T17:33:27.212Z",
+    "id": "kno_151c72b5670a_my64urw1",
+    "createdAt": "2026-12-27T17:39:20.881Z",
+    "updatedAt": "2026-12-27T17:39:20.881Z",
     "hash": "5826c8a68af27455272cbab0425847cd433f8a03799bea4b7a8fbbd64ebd08ac",
     "title": "HTML_CSS reference",
     "content": "Cara center div dengan CSS flexbox <|assistant|> <|code|> .center { display: flex; justify-content: center; align-items: center; } <|endcode|> <|eos|>",
@@ -801,9 +801,9 @@
     "indexed": true
   },
   {
-    "id": "kno_0f9103534649_my64n6zw",
-    "createdAt": "2026-12-27T17:33:27.212Z",
-    "updatedAt": "2026-12-27T17:33:27.212Z",
+    "id": "kno_4cfcb7adb8d5_my64urw2",
+    "createdAt": "2026-12-27T17:39:20.882Z",
+    "updatedAt": "2026-12-27T17:39:20.882Z",
     "hash": "1d2576f57d5d65d56d70c6b64bcd2e8bbbfec771b9a70fa7a09e0844c8ba6092",
     "title": "PYTHON reference",
     "content": "Python function to check even number <|assistant|> <|code|> def is_even(n): return n % 2 == 0 <|endcode|> <|eos|>",
@@ -830,9 +830,9 @@
     "indexed": true
   },
   {
-    "id": "kno_511b271fb0cb_my64n6zx",
-    "createdAt": "2026-12-27T17:33:27.213Z",
-    "updatedAt": "2026-12-27T17:33:27.213Z",
+    "id": "kno_3c2c623b7d35_my64urw3",
+    "createdAt": "2026-12-27T17:39:20.883Z",
+    "updatedAt": "2026-12-27T17:39:20.883Z",
     "hash": "82da1d89cd9be85a48ff290a17d38e2cc5fc598812d22c3bca04c6d4f323a56a",
     "title": "PYTHON reference",
     "content": "Cara baca file di Python <|assistant|> <|code|> with open(\"data.txt\", \"r\") as f: text = f.read() <|endcode|> <|eos|>",
@@ -861,9 +861,9 @@
     "indexed": true
   },
   {
-    "id": "kno_be580c631515_my64n6zy",
-    "createdAt": "2026-12-27T17:33:27.214Z",
-    "updatedAt": "2026-12-27T17:33:27.214Z",
+    "id": "kno_a146213d25ab_my64urw5",
+    "createdAt": "2026-12-27T17:39:20.885Z",
+    "updatedAt": "2026-12-27T17:39:20.885Z",
     "hash": "c61df78a835d1f08d32dc2b499531a54c17c58af93df4a4ecc7488f9cdbc83d6",
     "title": "KOTLIN reference",
     "content": "Contoh data class Kotlin untuk Android <|assistant|> <|code|> data class ChatMessage(val id: String, val role: String, val content: String) <|endcode|> <|eos|>",
@@ -893,9 +893,9 @@
     "indexed": true
   },
   {
-    "id": "kno_b3545b0e1403_my64n700",
-    "createdAt": "2026-12-27T17:33:27.216Z",
-    "updatedAt": "2026-12-27T17:33:27.216Z",
+    "id": "kno_487f207c7818_my64urwa",
+    "createdAt": "2026-12-27T17:39:20.890Z",
+    "updatedAt": "2026-12-27T17:39:20.890Z",
     "hash": "df75e41fcc0e09d8105205271f1b193c3ec2c73c55bbc28fdee8bfe23c45e67b",
     "title": "KOTLIN reference",
     "content": "Fungsi Kotlin sapa user <|assistant|> <|code|> fun halo(nama: String) = \"Halo $nama\" <|endcode|> <|eos|>",
@@ -921,9 +921,9 @@
     "indexed": true
   },
   {
-    "id": "kno_3914e1892177_my64n701",
-    "createdAt": "2026-12-27T17:33:27.217Z",
-    "updatedAt": "2026-12-27T17:33:27.217Z",
+    "id": "kno_bd30f6409e47_my64urwb",
+    "createdAt": "2026-12-27T17:39:20.891Z",
+    "updatedAt": "2026-12-27T17:39:20.891Z",
     "hash": "2e7ea557d35185fc01b0129fa9563a6e901f6761cbf7f866a243cd5a631c743e",
     "title": "SQL reference",
     "content": "Query SQL user aktif <|assistant|> <|code|> SELECT id, name FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 20; <|endcode|> <|eos|>",
@@ -958,9 +958,9 @@
     "indexed": true
   },
   {
-    "id": "kno_31394da6de85_my64n701",
-    "createdAt": "2026-12-27T17:33:27.217Z",
-    "updatedAt": "2026-12-27T17:33:27.217Z",
+    "id": "kno_8c986e15efd8_my64urwc",
+    "createdAt": "2026-12-27T17:39:20.892Z",
+    "updatedAt": "2026-12-27T17:39:20.893Z",
     "hash": "b825a1fb565c9c3e6729eda8a9caddb49da331f72c9cb33b56b9cb4a29060804",
     "title": "SQL reference",
     "content": "Query SQL insert data <|assistant|> <|code|> INSERT INTO users (name, active) VALUES (\"ryzAi\", 1); <|endcode|> <|eos|>",
@@ -988,9 +988,9 @@
     "indexed": true
   },
   {
-    "id": "kno_d472f86ce7a7_my64n704",
-    "createdAt": "2026-12-27T17:33:27.220Z",
-    "updatedAt": "2026-12-27T17:33:27.220Z",
+    "id": "kno_8144ddab6657_my64urwe",
+    "createdAt": "2026-12-27T17:39:20.894Z",
+    "updatedAt": "2026-12-27T17:39:20.894Z",
     "hash": "0c3e07571a2c334471e9c8c107f2017da086c5a133079734f392050419e1256e",
     "title": "BASH_TERMUX reference",
     "content": "Cara membuat folder dan zip di Termux <|assistant|> <|code|> OUT=\"/storage/emulated/0/AI PROVIDE AIII\" && mkdir -p \"$OUT\" && zip -r \"$OUT/project.zip\" . && unzip -t \"$OUT/project.zip\" <|endcode|> <|eos|>",
@@ -1028,9 +1028,9 @@
     "indexed": true
   },
   {
-    "id": "kno_ef44fd13026d_my64n72d",
-    "createdAt": "2026-12-27T17:33:27.301Z",
-    "updatedAt": "2026-12-27T17:33:27.301Z",
+    "id": "kno_6744ef59548f_my64urwf",
+    "createdAt": "2026-12-27T17:39:20.895Z",
+    "updatedAt": "2026-12-27T17:39:20.895Z",
     "hash": "da8ed3793dbe391af57913bd35b69a1109284c5a84f72f2607ce87af223200ee",
     "title": "GIT reference",
     "content": "Perintah Git branch baru dan push <|assistant|> <|code|> git checkout -b feat/new && git add . && git commit -m \"update\" && git push -u origin feat/new <|endcode|> <|eos|>",
@@ -1064,9 +1064,9 @@
     "indexed": true
   },
   {
-    "id": "kno_987f8f249f9c_my64n72e",
-    "createdAt": "2026-12-27T17:33:27.302Z",
-    "updatedAt": "2026-12-27T17:33:27.302Z",
+    "id": "kno_6b6be11aa8ca_my64urwi",
+    "createdAt": "2026-12-27T17:39:20.898Z",
+    "updatedAt": "2026-12-27T17:39:20.898Z",
     "hash": "d08b55ddccedcea412273b068ee1ee1fc6568f58812cb526a1f824385a80914a",
     "title": "DOCKER reference",
     "content": "Perintah cek RAM dan disk Linux <|assistant|> <|code|> free -h && df -h && node -v <|endcode|> <|eos|>",
@@ -1096,9 +1096,9 @@
     "indexed": true
   },
   {
-    "id": "kno_ca28606b999e_my64n72g",
-    "createdAt": "2026-12-27T17:33:27.304Z",
-    "updatedAt": "2026-12-27T17:33:27.304Z",
+    "id": "kno_94155ef43737_my64urwj",
+    "createdAt": "2026-12-27T17:39:20.899Z",
+    "updatedAt": "2026-12-27T17:39:20.899Z",
     "hash": "9b7f03c7829900a4a1b1750169c883cf5a19fcec1b67845a552bc3de2b66a1d1",
     "title": "TYPESCRIPT reference",
     "content": "Interface TypeScript response API <|assistant|> <|code|> interface ApiResponse<T> { ok: boolean; data?: T; error?: string; } <|endcode|> <|eos|>",
@@ -1126,9 +1126,9 @@
     "indexed": true
   },
   {
-    "id": "kno_9b94cb0e88fb_my64n72h",
-    "createdAt": "2026-12-27T17:33:27.305Z",
-    "updatedAt": "2026-12-27T17:33:27.305Z",
+    "id": "kno_ec7d6fac55bf_my64urwl",
+    "createdAt": "2026-12-27T17:39:20.901Z",
+    "updatedAt": "2026-12-27T17:39:20.901Z",
     "hash": "f4be05ab7dce9735d952d55c7ff06f4c05b3ce7acd1a71ea8983c22e57aef7c6",
     "title": "API reference",
     "content": "Explain HTTP status codes 200 401 404 500 <|assistant|> 200 OK, 401 Unauthorized, 404 Not Found, 500 Internal Server Error. <|eos|>",
@@ -1160,9 +1160,9 @@
     "indexed": true
   },
   {
-    "id": "kno_aec4d7e2abb6_my64n72i",
-    "createdAt": "2026-12-27T17:33:27.306Z",
-    "updatedAt": "2026-12-27T17:33:27.306Z",
+    "id": "kno_538cc0f8251d_my64urwm",
+    "createdAt": "2026-12-27T17:39:20.902Z",
+    "updatedAt": "2026-12-27T17:39:20.902Z",
     "hash": "82bb8edabfb3400fead196126e6ec4a63abcea14749ce92841fd9eefd97b6e2c",
     "title": "HTML_CSS reference",
     "content": "buatkan html hello world halo word <|assistant|> <|code|> <!doctype html>\n<html lang=\"id\">\n<head><meta charset=\"utf-8\"><title>Halo Dunia</title></head>\n<body><h1>Halo Dunia!</h1><p>Halaman HTML dari ryzAi Smooth.</p></body>\n</html> <|endcode|> <|eos|>",
@@ -1201,9 +1201,9 @@
     "indexed": true
   },
   {
-    "id": "kno_3641f6b9db50_my64n72j",
-    "createdAt": "2026-12-27T17:33:27.307Z",
-    "updatedAt": "2026-12-27T17:33:27.307Z",
+    "id": "kno_2228a472ade0_my64urwn",
+    "createdAt": "2026-12-27T17:39:20.903Z",
+    "updatedAt": "2026-12-27T17:39:20.903Z",
     "hash": "4e0f1ff8df47ffefc76c9cd44c396012c7f27902ef67027770a47b616d921d4b",
     "title": "VIDEO_RENDER reference",
     "content": "cara render video mp4 ffmpeg <|assistant|> <|code|> ffmpeg -i input.mp4 -c:v libx264 -crf 23 -c:a aac output.mp4 <|endcode|> <|eos|>",
@@ -1235,9 +1235,9 @@
     "indexed": true
   },
   {
-    "id": "kno_9769cae90d7d_my64n72k",
-    "createdAt": "2026-12-27T17:33:27.308Z",
-    "updatedAt": "2026-12-27T17:33:27.308Z",
+    "id": "kno_52516a9163bd_my64urwo",
+    "createdAt": "2026-12-27T17:39:20.904Z",
+    "updatedAt": "2026-12-27T17:39:20.904Z",
     "hash": "2fe4c17b80eed103c277eea4943827dacec7256f3026875d303ef2ab81a4dac3",
     "title": "IMAGE_GRAPHICS reference",
     "content": "contoh bikin gambar svg lingkaran <|assistant|> <|code|> <svg width=\"200\" height=\"200\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"100\" cy=\"100\" r=\"80\" fill=\"#00e676\"/></svg> <|endcode|> <|eos|>",
@@ -1275,9 +1275,9 @@
     "indexed": true
   },
   {
-    "id": "kno_9722cddb547f_my64n72l",
-    "createdAt": "2026-12-27T17:33:27.309Z",
-    "updatedAt": "2026-12-27T17:33:27.309Z",
+    "id": "kno_db31832265b5_my64urwq",
+    "createdAt": "2026-12-27T17:39:20.906Z",
+    "updatedAt": "2026-12-27T17:39:20.906Z",
     "hash": "51caf5a906edb6bc06f307bf3d0bd9a0256df2e934619269124f779a5fce04e1",
     "title": "JAVASCRIPT reference",
     "content": "kode contoh javascript nodejs <|assistant|> <|code|> function halo(nama) { return `Halo, ${nama}!`; } console.log(halo(\"ryzAi\")); <|endcode|> <|eos|>",
@@ -1304,9 +1304,9 @@
     "indexed": true
   },
   {
-    "id": "kno_52d2d1a6a3f8_my64n7lb",
-    "createdAt": "2026-12-27T17:33:27.983Z",
-    "updatedAt": "2026-12-27T17:33:27.983Z",
+    "id": "kno_c8fc6bd962ba_my64usaw",
+    "createdAt": "2026-12-27T17:39:21.416Z",
+    "updatedAt": "2026-12-27T17:39:21.416Z",
     "hash": "92b51dc5b6f665d5bd0e80608944492e603040ab5eb1f0680c74238205921d1f",
     "title": "Node.js HTTP Docs",
     "content": "HTTP | Node.js v26.15.1 Documentation Skip to content Node.js About this documentation Usage and example Assertion testing Asynchronous context tracking Async hooks Benchmark runner Buffer C++ addons C/C++ addons with Node-API C++ embedder API Child processes Cluster Command-line options Console Crypto Debugger Deprecated APIs Diagnostics Channel DNS Domain Environment Variables Errors Events File system FFI Globals HTTP HTTP/2 HTTPS Inspector Internationalization Iterable Streams API Modules: CommonJS modules Modules: ECMAScript modules Modules: node:module API Modules: Packages Modules: TypeScript Net OS Path Performance hooks Permissions Process Punycode Query strings Readline REPL Report Single executable applications SQLite Stream String decoder Test runner Timers TLS/SSL Trace events TTY UDP/datagram URL Utilities V8 Virtual File System VM WASI Web Crypto API Web Streams API Worker threads Zlib Code repository and issue tracker Table of contents HTTP Class: http.Agent Response ordering with connection reuse new Agent([options]) agent.createConnection(options[, callback]) agent.keepSocketAlive(socket) agent.reuseSocket(socket, request) agent.destroy() agent.freeSockets agent.getName([options]) agent.maxFreeSockets agent.maxSockets agent.maxTotalSockets agent.requests agent.sockets Class: http.ClientRequest Event: 'abort' Event: 'close' Event: 'connect' Event: 'continue' Event: 'finish' Event: 'information' Event: 'response' Event: 'socket' Event: 'timeout' Event: 'upgrade' request.abort() request.aborted request.connection request.cork() request.end([data[, encoding]][, callback]) request.destroy([error]) request.destroyed request.finished request.flushHeaders() request.getHeader(name) request.getHeaderNames() request.getHeaders() request.getRawHeaderNames() request.hasHeader(name) request.maxHeadersCount request.path request.method request.host request.protocol request.removeHeader(name) request.reusedSocket request.setHeader(name, value) request.setNoDelay([noDelay]) request.setSocketKeepAlive([enable][, initialDelay]) request.setTimeout(timeout[, callback]) request.socket request.uncork() request.writableEnded request.writableFinished request.write(chunk[, encoding][, callback]) Class: http.Server Event: 'checkContinue' Event: 'checkExpectation' Event: 'clientError' Event: 'close' Event: 'connect' Event: 'connection' Event: 'dropRequest' Event: 'request' Event: 'upgrade' server.close([callback]) server.closeAllConnections() server.closeIdleConnections() server.headersTimeout server.listen() server.listening server.maxHeadersCount server.requestTimeout server.setTimeout([msecs][, callback]) server.maxRequestsPerSocket server.timeout server.keepAliveTimeout server.keepAliveTimeoutBuffer server[Symbol.asyncDispose]() Class: http.ServerResponse Event: 'close' Event: 'finish' response.addTrailers(headers) response.connection response.cork() response.end([data[, encoding]][, callback]) response.finished response.flushHeaders() response.getHeader(name) response.getHeaderNames() response.getHeaders() response.hasHeader(name) response.headersSent response.removeHeader(name) response.req response.sendDate response.setHeader(name, value) respons",
@@ -1439,9 +1439,9 @@
     "indexed": true
   },
   {
-    "id": "kno_2c5c569120f5_my64n81z",
-    "createdAt": "2026-12-27T17:33:28.583Z",
-    "updatedAt": "2026-12-27T17:33:28.583Z",
+    "id": "kno_db4f8fc945cf_my64uspa",
+    "createdAt": "2026-12-27T17:39:21.934Z",
+    "updatedAt": "2026-12-27T17:39:21.934Z",
     "hash": "a56ed3a7741992db22e38d7927754191397a8adc6a0171770b3bb3a9640580fa",
     "title": "Node.js File System Docs",
     "content": "File system | Node.js v26.15.1 Documentation Skip to content Node.js About this documentation Usage and example Assertion testing Asynchronous context tracking Async hooks Benchmark runner Buffer C++ addons C/C++ addons with Node-API C++ embedder API Child processes Cluster Command-line options Console Crypto Debugger Deprecated APIs Diagnostics Channel DNS Domain Environment Variables Errors Events File system FFI Globals HTTP HTTP/2 HTTPS Inspector Internationalization Iterable Streams API Modules: CommonJS modules Modules: ECMAScript modules Modules: node:module API Modules: Packages Modules: TypeScript Net OS Path Performance hooks Permissions Process Punycode Query strings Readline REPL Report Single executable applications SQLite Stream String decoder Test runner Timers TLS/SSL Trace events TTY UDP/datagram URL Utilities V8 Virtual File System VM WASI Web Crypto API Web Streams API Worker threads Zlib Code repository and issue tracker Table of contents File system Promise example Callback example Synchronous example Promises API Class: FileHandle Event: 'close' filehandle.appendFile(data[, options]) filehandle.chmod(mode) filehandle.chown(uid, gid) filehandle.close() filehandle.createReadStream([options]) filehandle.createWriteStream([options]) filehandle.datasync() filehandle.fd filehandle.pull([...transforms][, options]) filehandle.pullSync([...transforms][, options]) filehandle.read(buffer, offset, length, position) filehandle.read([options]) filehandle.read(buffer[, options]) filehandle.readableWebStream([options]) filehandle.readFile(options) filehandle.readLines([options]) filehandle.readv(buffers[, position]) filehandle.stat([options]) filehandle.sync() filehandle.truncate(len) filehandle.utimes(atime, mtime) filehandle.write(buffer, offset[, length[, position]]) filehandle.write(buffer[, options]) filehandle.write(string[, position[, encoding]]) filehandle.writeFile(data, options) filehandle.writev(buffers[, position]) filehandle.writer([options]) filehandle[Symbol.asyncDispose]() fsPromises.access(path[, mode]) fsPromises.appendFile(path, data[, options]) fsPromises.chmod(path, mode) fsPromises.chown(path, uid, gid) fsPromises.copyFile(src, dest[, mode]) fsPromises.cp(src, dest[, options]) fsPromises.glob(pattern[, options]) fsPromises.lchmod(path, mode) fsPromises.lchown(path, uid, gid) fsPromises.lutimes(path, atime, mtime) fsPromises.link(existingPath, newPath) fsPromises.lstat(path[, options]) fsPromises.mkdir(path[, options]) fsPromises.mkdtemp(prefix[, options]) fsPromises.mkdtempDisposable(prefix[, options]) fsPromises.mkstemp(prefix[, options]) fsPromises.open(path, flags[, mode]) fsPromises.opendir(path[, options]) fsPromises.readdir(path[, options]) fsPromises.readFile(path[, options]) fsPromises.readlink(path[, options]) fsPromises.realpath(path[, options]) fsPromises.rename(oldPath, newPath) fsPromises.rmdir(path[, options]) fsPromises.rm(path[, options]) fsPromises.stat(path[, options]) fsPromises.statfs(path[, options]) fsPromises.symlink(target, path[, type]) fsPromises.truncate(path[, len]) fsPromises.unlink(path) fsPromises.utimes(path, atime, mtime) fsPromises.watch(filename[, options]) fsPromises.writeFile(fi",
@@ -1574,9 +1574,9 @@
     "indexed": true
   },
   {
-    "id": "kno_061701fe14ec_my64n8cp",
-    "createdAt": "2026-12-27T17:33:28.969Z",
-    "updatedAt": "2026-12-27T17:33:28.969Z",
+    "id": "kno_7843c812e011_my64ut6e",
+    "createdAt": "2026-12-27T17:39:22.550Z",
+    "updatedAt": "2026-12-27T17:39:22.550Z",
     "hash": "658041c86a9b62d515e2a6f4a234c955cdb56311a8ea4ef160ef57d9082831e0",
     "title": "MDN HTML Basics",
     "content": "HTML: Creating the content - Learn web development | MDN Skip to main content Skip to search HTML: Creating the content Previous Overview: Your first website Next HTML ( H yper T ext M arkup L anguage) is the code that is used to structure a web page and its content. This article provides a basic understanding of HTML and its functionality, and shows you how to create the basic content for your first website. Prerequisites: Basic familiarity with your computer operating system, the basic software you will use to build a website, and file systems. Learning outcomes: The purpose and function of HTML. The basic parts of HTML syntax — opening and closing tags, elements, attributes, head, body. Common HTML elements including paragraphs, headings, images, lists, and links. So what is HTML? HTML is a markup language consisting of a series of elements used to wrap (or enclose) text content to define its structure and cause it to behave in a certain way. Let's look at an example — the following content will all be shown on the same line when displayed on a web page, as it is not structured in any way: Instructions for life: Eat Sleep Repeat If we wrap this content with the following HTML elements, we can turn that single line into a paragraph ( <p> ) and three bullet points ( <li> ): html <p>Instructions for life:</p> <ul> <li>Eat</li> <li>Sleep</li> <li>Repeat</li> </ul> This HTML will render as follows in a web browser: As well as structuring text, HTML has many other uses — making text or images link to other web pages, embedding images or videos, creating data tables, and so on. Note: Scrimba's HTML tags MDN learning partner is an interactive lesson providing practice with HTML basics, including headings. Creating your first HTML document Let's see how individual elements are combined to form an HTML page. In this section, you'll create a basic HTML file and take a look at what it's made up of. Inside your web-projects folder, create another new folder called first-website . Inside first-website , create a new file called index.html , and insert the following code into the file exactly as shown: html <!doctype html> <html lang=\"en-US\"> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"width=device-width\" /> <title>My test page</title> </head> <body> <img src=\"\" alt=\"My test image\" /> </body> </html> Here, we have the following: <!doctype html> : The doctype is a required preamble. In the mists of time, when HTML was young (around 1991/92), doctypes were meant to act as links to a set of rules that the HTML page had to follow to be considered good HTML, which could mean automatic error checking and other useful things. However, these days, they don't do much and are basically just needed to make sure your document behaves correctly. That's all you need to know for now. <html></html> : The <html> element wraps all the content on the entire page and is sometimes known as the root element . It also includes the lang attribute , which sets the primary language of the document. <head></head> : The <head> element acts as a container for all the stuff you want to include on the HTML page that isn't the content you are showing to your page's v",
@@ -1709,9 +1709,9 @@
     "indexed": true
   },
   {
-    "id": "kno_b4bdca8419e5_my64n8iv",
-    "createdAt": "2026-12-27T17:33:29.191Z",
-    "updatedAt": "2026-12-27T17:33:29.191Z",
+    "id": "kno_ff9f7c4fd9b2_my64utbm",
+    "createdAt": "2026-12-27T17:39:22.738Z",
+    "updatedAt": "2026-12-27T17:39:22.738Z",
     "hash": "92f417afd9a4395ffa4f591c3266318ecc43cdbdde0dca98c864456f50cde10e",
     "title": "MDN CSS Basics",
     "content": "What is CSS? - Learn web development | MDN Skip to main content Skip to search What is CSS? Overview: CSS styling basics Next CSS (Cascading Style Sheets) allows you to create great-looking web pages, but how does it work under the hood? This article explains what CSS is, what the basic syntax looks like, and how your browser applies CSS to HTML to style it. Prerequisites: Basic software installed , basic knowledge of working with files , and HTML familiarity (study the Structuring content with HTML module.) Learning outcomes: The purpose of CSS. That HTML has nothing to do with styling. The concept of default browser styles. What CSS code looks like. How CSS is applied to HTML. Browser default styles In the Structuring content with HTML module, we covered what HTML is and how it is used to mark up documents. These documents will be readable in a web browser. Headings will look larger than regular text, paragraphs break onto a new line and have space between them. Links are colored and underlined to distinguish them from the rest of the text. What you are seeing are the browser's default styles — very basic styling that the browser applies to HTML to make sure that the page will be readable even if no explicit styling is specified by the author of the page. These styles are defined in default CSS stylesheets contained within the browser — they have nothing to do with HTML. The web would be a boring place if all websites looked like that. This is why you need to learn about CSS. What is CSS for? Using CSS, you can control exactly how HTML elements look in the browser, presenting your documents to your users with whatever design and layout you like. A document is usually a text file structured using a markup language, most commonly HTML (these are termed HTML documents ). You may also come across documents written in other markup languages such as SVG or XML . An HTML document contains a web page's content and specifies its structure. Presenting a document to a user means converting it into a form usable by your audience. Browsers like Firefox , Chrome , Safari , and Edge are designed to present documents visually, for example, on a computer screen, projector, mobile device, or printer. In a web context, this is generally referred to as rendering ; we provided a simplified description of the process by which a web page is rendered in How browsers load websites . Note: A browser is sometimes called a user agent , which basically means a computer program that represents a person inside a computer system. CSS can be used for many purposes related to the look and feel of your web page, for example: Text styling, including changing the color and size of headings and links. Creating layouts, such as grid layouts or multiple-column layouts . Special effects such as animation . The CSS language is organized into modules that contain related functionality. For example, take a look at the MDN reference pages for the Backgrounds and Borders module to find out what its purpose is and the properties and features it contains. In our module pages, you will also find links to Specifications that define the technologies. CSS syntax basics CSS is a rule-based la",
@@ -1844,9 +1844,9 @@
     "indexed": true
   },
   {
-    "id": "kno_c599d63a4c85_my64spxc",
-    "createdAt": "2026-12-27T17:37:45.024Z",
-    "updatedAt": "2026-12-27T17:37:45.024Z",
+    "id": "kno_a8177592d032_my64zrl5",
+    "createdAt": "2026-12-27T17:43:13.769Z",
+    "updatedAt": "2026-12-27T17:43:13.769Z",
     "hash": "76c5c3a4043d55a0a98845faf948e4986922774b8350b24b29f271bc02eea88b",
     "title": "MDN JavaScript Functions",
     "content": "Functions - JavaScript | MDN Skip to main content Skip to search Functions Previous Next Functions are one of the fundamental building blocks in JavaScript. In JavaScript, functions are a set of statements that calculates a value and/or performs a task (which, in some languages, would be called a \"procedure\" instead). A function can take zero or more arguments and can return a value to its caller. See also the exhaustive reference chapter about JavaScript functions to get to know the details. Defining functions Function declarations A function declaration consists of the function keyword, followed by: The name of the function. A list of parameters to the function, enclosed in parentheses and separated by commas. The JavaScript statements that define the function, enclosed in curly braces, { /* … */ } . For example, the following code defines a function named square : js function square(number) { return number * number; } The function square takes one parameter, called number . The function consists of one statement that says to return the parameter of the function (that is, number ) multiplied by itself. The return statement specifies the value returned by the function, which is number * number . Parameters are essentially passed to functions by value — so if the code within the body of a function assigns a completely new value to a parameter that was passed to the function, the change is not reflected globally or in the code which called that function . When you pass an object as a parameter, if the function changes the object's properties, that change is visible outside the function, as shown in the following example: js function myFunc(theObject) { theObject.make = \"Toyota\"; } const myCar = { make: \"Honda\", model: \"Accord\", year: 1998, }; console.log(myCar.make); // \"Honda\" myFunc(myCar); console.log(myCar.make); // \"Toyota\" When you pass an array as a parameter, if the function changes any of the array's values, that change is visible outside the function, as shown in the following example: js function myFunc(theArr) { theArr[0] = 30; } const arr = [45]; console.log(arr[0]); // 45 myFunc(arr); console.log(arr[0]); // 30 Function declarations and expressions can be nested, which forms a scope chain . For example: js function addSquares(a, b) { function square(x) { return x * x; } return square(a) + square(b); } See function scopes and closures for more information. Function expressions You can also create a function with a function expression . Such a function can be anonymous ; it does not have to have a name. For example, the function square could have been defined as: js const square = function (number) { return number * number; }; console.log(square(4)); // 16 However, a name can be provided with a function expression. Providing a name allows the function to refer to itself, and also makes it easier to identify the function in a debugger's stack traces: js const factorial = function fac(n) { return n < 2 ? 1 : n * fac(n - 1); }; console.log(factorial(3)); // 6 Function expressions are convenient when passing a function as an argument to another function. The following example defines a map function that should receive a function as its",
@@ -1979,9 +1979,9 @@
     "indexed": true
   },
   {
-    "id": "kno_8146509165e9_my64sq9p",
-    "createdAt": "2026-12-27T17:37:45.469Z",
-    "updatedAt": "2026-12-27T17:37:45.469Z",
+    "id": "kno_bea53b73a746_my64zrw2",
+    "createdAt": "2026-12-27T17:43:14.162Z",
+    "updatedAt": "2026-12-27T17:43:14.162Z",
     "hash": "48d82b50681428eebd44b608145e5693934599aefe9ec9320a5255055a3a4709",
     "title": "MDN Canvas 2D Graphics",
     "content": "Basic usage of canvas - Web APIs | MDN Skip to main content Skip to search Basic usage of canvas Previous Next Let's start this tutorial by looking at the <canvas> HTML element itself. At the end of this page, you will know how to set up a canvas 2D context and have drawn a first example in your browser. The <canvas> element html <canvas id=\"canvas\" width=\"150\" height=\"150\"></canvas> At first sight a <canvas> looks like the <img> element, with the only clear difference being that it doesn't have the src and alt attributes. Indeed, the <canvas> element has only two attributes, width and height . These are both optional and can also be set using DOM properties . When no width and height attributes are specified, the canvas will initially be 300 pixels wide and 150 pixels high. The element can be sized arbitrarily by CSS , but during rendering the image is scaled to fit its layout size: if the CSS sizing doesn't respect the ratio of the initial canvas, it will appear distorted. Note: If your renderings seem distorted, try specifying your width and height attributes explicitly in the <canvas> attributes, and not using CSS. The id attribute isn't specific to the <canvas> element but is one of the global HTML attributes which can be applied to any HTML element (like class for instance). It is always a good idea to supply an id because this makes it much easier to identify it in a script. The <canvas> element can be styled just like any normal image ( margin , border , background …). These rules, however, don't affect the actual drawing on the canvas. We'll see how this is done in a dedicated chapter of this tutorial. When no styling rules are applied to the canvas it will initially be fully transparent. Accessible content The <canvas> element, like the <img> , <video> , <audio> , and <picture> elements, must be made accessible by providing fallback text to be displayed when the media doesn't load or the user is unable to experience it as intended. You should always provide fallback content, captions, and alternative text, as appropriate for the media type. Providing fallback content is very straightforward: just insert the alternate content inside the <canvas> element to be accessed by screen readers, spiders, and other automated bots. Browsers, by default, will ignore the content inside the container, rendering the canvas normally unless <canvas> isn't supported. For example, we could provide a text description of the canvas content or provide a static image of the dynamically rendered content. This can look something like this: html <canvas id=\"stockGraph\" width=\"150\" height=\"150\"> current stock price: $3.15 + 0.15 </canvas> <canvas id=\"clock\" width=\"150\" height=\"150\"> <img src=\"images/clock.png\" width=\"150\" height=\"150\" alt=\"A clock\" /> </canvas> Telling the user to use a different browser that supports canvas does not help users who can't read the canvas at all. Providing useful fallback text or sub DOM adds accessibility to an otherwise non-accessible element. Required </canvas> tag As a consequence of the way fallback is provided, unlike the <img> element, the <canvas> element requires the closing tag ( </canvas> ). If this tag is not present",
@@ -2114,9 +2114,9 @@
     "indexed": true
   },
   {
-    "id": "kno_796d0c934c1f_my64sqci",
-    "createdAt": "2026-12-27T17:37:45.570Z",
-    "updatedAt": "2026-12-27T17:37:45.570Z",
+    "id": "kno_7a40f2a50a60_my64zs09",
+    "createdAt": "2026-12-27T17:43:14.313Z",
+    "updatedAt": "2026-12-27T17:43:14.313Z",
     "hash": "f39e2072e10831311a8c9f64fc78af57e1f696b946b8ec86f11b9551ee9a6413",
     "title": "MDN SVG Graphics Tutorial",
     "content": "Basic shapes - SVG | MDN Skip to main content Skip to search Basic shapes Previous Next There are several basic shapes used for most SVG drawing. The purpose of these shapes is fairly obvious from their names. Some of the parameters that determine their position and size are given, but an element reference would probably contain more accurate and complete descriptions along with other properties that won't be covered in here. However, since they're used in most SVG documents, it's necessary to give them some sort of introduction. To insert a shape, you create an element in the document. Different elements correspond to different shapes and take different parameters to describe the size and position of those shapes. Some are slightly redundant in that they can be created by other shapes, but they're all there for your convenience and to keep your SVG documents as short and as readable as possible. All the basic shapes are shown in the following image. The code to generate that image looks something like this: xml <svg width=\"200\" height=\"250\" xmlns=\"http://www.w3.org/2000/svg\"> <rect x=\"10\" y=\"10\" width=\"30\" height=\"30\" stroke=\"black\" fill=\"none\" stroke-width=\"5\"/> <rect x=\"60\" y=\"10\" rx=\"10\" ry=\"10\" width=\"30\" height=\"30\" stroke=\"black\" fill=\"none\" stroke-width=\"5\"/> <circle cx=\"25\" cy=\"75\" r=\"20\" stroke=\"red\" fill=\"none\" stroke-width=\"5\"/> <ellipse cx=\"75\" cy=\"75\" rx=\"20\" ry=\"5\" stroke=\"red\" fill=\"none\" stroke-width=\"5\"/> <line x1=\"10\" x2=\"50\" y1=\"110\" y2=\"150\" stroke=\"orange\" stroke-width=\"5\"/> <polyline points=\"60 110 65 120 70 115 75 130 80 125 85 140 90 135 95 150 100 145\" stroke=\"orange\" fill=\"none\" stroke-width=\"5\"/> <polygon points=\"50 160 55 180 70 180 60 190 65 205 50 195 35 205 40 190 30 180 45 180\" stroke=\"green\" fill=\"none\" stroke-width=\"5\"/> <path d=\"M20,230 Q40,205 50,230 T90,230\" fill=\"none\" stroke=\"blue\" stroke-width=\"5\"/> </svg> Note: The stroke , stroke-width , and fill attributes are explained later in the tutorial. Rectangle The <rect> element draws a rectangle on the screen. There are six basic attributes that control the position and shape of the rectangles on screen. The one on the right has its rx and ry parameters set, giving it rounded corners. If they're not set, they default to 0 . xml <rect x=\"10\" y=\"10\" width=\"30\" height=\"30\"/> <rect x=\"60\" y=\"10\" rx=\"10\" ry=\"10\" width=\"30\" height=\"30\"/> x The x position of the top left corner of the rectangle. y The y position of the top left corner of the rectangle. width The width of the rectangle. height The height of the rectangle. rx The x radius of the corners of the rectangle. ry The y radius of the corners of the rectangle. Circle The <circle> element draws a circle on the screen. It takes three basic parameters to determine the shape and size of the element. xml <circle cx=\"25\" cy=\"75\" r=\"20\"/> r The radius of the circle. cx The x position of the center of the circle. cy The y position of the center of the circle. Ellipse An <ellipse> is a more general form of the <circle> element, where you can scale the x and y radius (commonly referred to as the semimajor and semiminor axes in math) of the circle separately. xml <ellipse cx=\"75\" cy=\"75\" rx=\"20\" ry=\"5\"/> rx The x rad",
@@ -2249,9 +2249,9 @@
     "indexed": true
   },
   {
-    "id": "kno_ae08eacddf82_my64sr98",
-    "createdAt": "2026-12-27T17:37:46.748Z",
-    "updatedAt": "2026-12-27T17:37:46.748Z",
+    "id": "kno_045f961ec1f4_my64zsjj",
+    "createdAt": "2026-12-27T17:43:15.007Z",
+    "updatedAt": "2026-12-27T17:43:15.007Z",
     "hash": "c95c45726d638afacdd96a5c2ea26ff12f2d91267da945f21e3a9a3c08466ea4",
     "title": "Express.js Routing Guide",
     "content": "Routing · Express.js Main menu v5.x v5.x v4.x v5.x v5.x v4.x v3.x (deprecated) Ad Edit on GitHub Routing Routing refers to how an application’s endpoints (URIs) respond to client requests. For an introduction to routing, see Basic routing . You define routing using methods of the Express app object that correspond to HTTP methods; for example, app.get() to handle GET requests and app.post to handle POST requests. For a full list, see app.METHOD . You can also use app.all() to handle all HTTP methods and app.use() to specify middleware as the callback function (See Using middleware for details). These routing methods specify a callback function (sometimes called a “handler function”) that Express automatically runs when the application receives a request matching the specified route (endpoint) and HTTP method. In other words, the application “listens” for requests that match the specified route(s) and method(s), and when it detects a match, it calls the specified callback function. In fact, the routing methods can have more than one callback function as arguments. With multiple callback functions, it is important to provide next as an argument to the callback function and then call next() within the body of the function to hand off control to the next callback. The following code is an example of a very basic route. CommonJS ESM TypeScript index.cjs const express = require ( &#39;express&#39; ); const app = express (); // respond with &quot;hello world&quot; when a GET request is made to the homepage app. get ( &#39;/&#39; , ( req , res ) => { res. send ( &#39;hello world&#39; ); }); { res.send('hello world');});\"> index.mjs import express from &#39;express&#39; ; const app = express (); // respond with &quot;hello world&quot; when a GET request is made to the homepage app. get ( &#39;/&#39; , ( req , res ) => { res. send ( &#39;hello world&#39; ); }); { res.send('hello world');});\"> index.ts import express, { type Express, type Request, type Response } from &#39;express&#39; ; const app : Express = express (); // respond with &quot;hello world&quot; when a GET request is made to the homepage app. get ( &#39;/&#39; , ( req : Request , res : Response ) => { res. send ( &#39;hello world&#39; ); }); { res.send('hello world');});\"> Route methods A route method is derived from one of the HTTP methods, and is attached to an instance of the express class. The following code is an example of routes that are defined for the GET and the POST methods to the root of the app. JavaScript TypeScript // GET method route app. get ( &#39;/&#39; , ( req , res ) => { res. send ( &#39;GET request to the homepage&#39; ); }); // POST method route app. post ( &#39;/&#39; , ( req , res ) => { res. send ( &#39;POST request to the homepage&#39; ); }); { res.send('GET request to the homepage');});// POST method routeapp.post('/', (req, res) => { res.send('POST request to the homepage');});\"> import { type Request, type Response } from &#39;express&#39; ; // GET method route app. get ( &#39;/&#39; , ( req : Request , res : Response ) => { res. send ( &#39;GET request to the homepage&#39; ); }); // POST method route app. post ( &#39;/&#39; , ( req : Request ,",
@@ -2384,9 +2384,9 @@
     "indexed": true
   },
   {
-    "id": "kno_f57b3c3833a4_my650cxf",
-    "createdAt": "2026-12-27T17:43:41.427Z",
-    "updatedAt": "2026-12-27T17:43:41.427Z",
+    "id": "kno_bf62adb19a04_my655sce",
+    "createdAt": "2026-12-27T17:47:54.686Z",
+    "updatedAt": "2026-12-27T17:47:54.686Z",
     "hash": "f08fc2c76f72cb1a3feaa0337bb3163257d784f3a30dbb2dc35ecc501324ed81",
     "title": "Kotlin Basic Syntax",
     "content": "Basic syntax overview | Kotlin Documentation Basic syntax overview This is a collection of basic syntax elements with examples. At the end of every section, you'll find a link to a detailed description of the related topic. You can also learn all the Kotlin essentials with the free Kotlin Core track by JetBrains Academy. Package definition and imports Package specification should be at the top of the source file: package my.demo import kotlin.text.* // ... It is not required to match directories and packages: source files can be placed arbitrarily in the file system. See Packages . Program entry point An entry point of a Kotlin application is the main function: fun main() { println(&quot;Hello world!&quot;) } Another form of main accepts a variable number of String arguments: fun main(args: Array<String>) { println(args.contentToString()) } Print to the standard output print prints its argument to the standard output: fun main() { //sampleStart print(&quot;Hello &quot;) print(&quot;world!&quot;) //sampleEnd } println prints its arguments and adds a line break, so that the next thing you print appears on the next line: fun main() { //sampleStart println(&quot;Hello world!&quot;) println(42) //sampleEnd } Read from the standard input The readln() function reads from the standard input. This function reads the entire line the user enters as a string. You can use the println() , readln() , and print() functions together to print messages requesting and showing user input: // Prints a message to request input println(&quot;Enter any word: &quot;) // Reads and stores the user input. For example: Happiness val yourWord = readln() // Prints a message with the input print(&quot;You entered the word: &quot;) print(yourWord) // You entered the word: Happiness For more information, see Read standard input . Functions A function with two Int parameters and Int return type: //sampleStart fun sum(a: Int, b: Int): Int { return a + b } //sampleEnd fun main() { print(&quot;sum of 3 and 5 is &quot;) println(sum(3, 5)) } A function body can be an expression. Its return type is inferred: //sampleStart fun sum(a: Int, b: Int) = a + b //sampleEnd fun main() { println(&quot;sum of 19 and 23 is ${sum(19, 23)}&quot;) } A function that returns no meaningful value: //sampleStart fun printSum(a: Int, b: Int): Unit { println(&quot;sum of $a and $b is ${a + b}&quot;) } //sampleEnd fun main() { printSum(-1, 8) } Unit return type can be omitted: //sampleStart fun printSum(a: Int, b: Int) { println(&quot;sum of $a and $b is ${a + b}&quot;) } //sampleEnd fun main() { printSum(-1, 8) } See Functions . Variables In Kotlin, you declare a variable starting with a keyword, val or var , followed by the name of the variable. Use the val keyword to declare variables that are assigned a value only once. These are immutable, read-only local variables that can't be reassigned a different value after initialization: fun main() { //sampleStart // Declares the variable x and initializes it with the value of 5 val x: Int = 5 // 5 //sampleEnd println(x) } Use the var keyword to declare variables that can be reassigned. These are mutable variables, and you can change their values after initial",
@@ -2519,9 +2519,9 @@
     "indexed": true
   },
   {
-    "id": "kno_99135bd35d36_my650dg6",
-    "createdAt": "2026-12-27T17:43:42.102Z",
-    "updatedAt": "2026-12-27T17:43:42.102Z",
+    "id": "kno_7c8d655a35a0_my655snn",
+    "createdAt": "2026-12-27T17:47:55.092Z",
+    "updatedAt": "2026-12-27T17:47:55.092Z",
     "hash": "5bc5cf601e78d15a5d73fec45c89d06948f825a8f9b7c8eff057ecfef6622ef6",
     "title": "Python Control Flow Tutorial",
     "content": "4. More Control Flow Tools &#8212; Python 3.15.3 documentation Navigation index modules | next | previous | Python &#187; 3.15.3 documentation &#187; The Python Tutorial &#187; 4. More Control Flow Tools | Theme Auto Light Dark | 4. More Control Flow Tools ¶ As well as the while statement just introduced, Python uses a few more that we will encounter in this chapter. 4.1. if Statements ¶ Perhaps the most well-known statement type is the if statement. For example: >>> x = int ( input ( \"Please enter an integer: \" )) Please enter an integer: 42 >>> if x < 0 : ... x = 0 ... print ( 'Negative changed to zero' ) ... elif x == 0 : ... print ( 'Zero' ) ... elif x == 1 : ... print ( 'Single' ) ... else : ... print ( 'More' ) ... More There can be zero or more elif parts, and the else part is optional. The keyword ‘ elif ’ is short for ‘else if’, and is useful to avoid excessive indentation. An if … elif … elif … sequence is a substitute for the switch or case statements found in other languages. If you’re comparing the same value to several constants, or checking for specific types or attributes, you may also find the match statement useful. For more details see match Statements . 4.2. for Statements ¶ The for statement in Python differs a bit from what you may be used to in C or Pascal. Rather than always iterating over an arithmetic progression of numbers (like in Pascal), or giving the user the ability to define both the iteration step and halting condition (as C), Python’s for statement iterates over the items of any sequence (a list or a string), in the order that they appear in the sequence. For example (no pun intended): >>> # Measure some strings: >>> words = [ 'cat' , 'window' , 'defenestrate' ] >>> for w in words : ... print ( w , len ( w )) ... cat 3 window 6 defenestrate 12 Code that modifies a collection while iterating over that same collection can be tricky to get right. Instead, it is usually more straight-forward to loop over a copy of the collection or to create a new collection: # Create a sample collection users = { 'Hans' : 'active' , 'Éléonore' : 'inactive' , '景太郎' : 'active' } # Strategy: Iterate over a copy for user , status in users . copy () . items (): if status == 'inactive' : del users [ user ] # Strategy: Create a new collection active_users = {} for user , status in users . items (): if status == 'active' : active_users [ user ] = status 4.3. The range() Function ¶ If you do need to iterate over a sequence of numbers, the built-in function range() comes in handy. It generates arithmetic progressions: >>> for i in range ( 5 ): ... print ( i ) ... 0 1 2 3 4 The given end point is never part of the generated sequence; range(10) generates 10 values, the legal indices for items of a sequence of length 10. It is possible to let the range start at another number, or to specify a different increment (even negative; sometimes this is called the ‘step’): >>> list ( range ( 5 , 10 )) [5, 6, 7, 8, 9] >>> list ( range ( 0 , 10 , 3 )) [0, 3, 6, 9] >>> list ( range ( - 10 , - 100 , - 30 )) [-10, -40, -70] To iterate over the indices of a sequence, you can combine range() and len() as follows: >>> a = [ 'Mary' , 'had' , 'a' , 'little'",
@@ -2654,9 +2654,9 @@
     "indexed": true
   },
   {
-    "id": "kno_92ca4f40a4ef_my650doh",
-    "createdAt": "2026-12-27T17:43:42.401Z",
-    "updatedAt": "2026-12-27T17:43:42.401Z",
+    "id": "kno_308cd917d5d8_my655stw",
+    "createdAt": "2026-12-27T17:47:55.316Z",
+    "updatedAt": "2026-12-27T17:47:55.316Z",
     "hash": "cbffdf61646f80f6a9faa46bc06b6017ef5b552786b9fc5501a5987b75f38b1b",
     "title": "Python Strings & Intro",
     "content": "3. An Informal Introduction to Python &#8212; Python 3.15.3 documentation Navigation index modules | next | previous | Python &#187; 3.15.3 documentation &#187; The Python Tutorial &#187; 3. An Informal Introduction to Python | Theme Auto Light Dark | 3. An Informal Introduction to Python ¶ In the following examples, input and output are distinguished by the presence or absence of prompts ( >>> and … ): to repeat the example, you must type everything after the prompt, when the prompt appears; lines that do not begin with a prompt are output from the interpreter. Note that a secondary prompt on a line by itself in an example means you must type a blank line; this is used to end a multi-line command. You can use the “Copy” button (it appears in the upper-right corner when hovering over or tapping a code example), which strips prompts and omits output, to copy and paste the input lines into your interpreter. Many of the examples in this manual, even those entered at the interactive prompt, include comments. Comments in Python start with the hash character, # , and extend to the end of the physical line. A comment may appear at the start of a line or following whitespace or code, but not within a string literal. A hash character within a string literal is just a hash character. Since comments are to clarify code and are not interpreted by Python, they may be omitted when typing in examples. Some examples: # this is the first comment spam = 1 # and this is the second comment # ... and now a third! text = \"# This is not a comment because it's inside quotes.\" 3.1. Using Python as a Calculator ¶ Let’s try some simple Python commands. Start the interpreter and wait for the primary prompt, >>> . (It shouldn’t take long.) 3.1.1. Numbers ¶ The interpreter acts as a simple calculator: you can type an expression into it and it will write the value. Expression syntax is straightforward: the operators + , - , * and / can be used to perform arithmetic; parentheses ( () ) can be used for grouping. For example: >>> 2 + 2 4 >>> 50 - 5 * 6 20 >>> ( 50 - 5 * 6 ) / 4 5.0 >>> 8 / 5 # division always returns a floating-point number 1.6 The integer numbers (e.g. 2 , 4 , 20 ) have type int , the ones with a fractional part (e.g. 5.0 , 1.6 ) have type float . We will see more about numeric types later in the tutorial. Division ( / ) always returns a float. To do floor division and get an integer result you can use the // operator; to calculate the remainder you can use % : >>> 17 / 3 # classic division returns a float 5.666666666666667 >>> >>> 17 // 3 # floor division discards the fractional part 5 >>> 17 % 3 # the % operator returns the remainder of the division 2 >>> 5 * 3 + 2 # floored quotient * divisor + remainder 17 With Python, it is possible to use the ** operator to calculate powers [ 1 ] : >>> 5 ** 2 # 5 squared 25 >>> 2 ** 7 # 2 to the power of 7 128 The equal sign ( = ) is used to assign a value to a variable. Afterwards, no result is displayed before the next interactive prompt: >>> width = 20 >>> height = 5 * 9 >>> width * height 900 If a variable is not “defined” (assigned a value), trying to use it will give you an error: >>> n # try to access an undefin",
@@ -2789,9 +2789,9 @@
     "indexed": true
   },
   {
-    "id": "kno_dc27b96cf860_my650go6",
-    "createdAt": "2026-12-27T17:43:46.278Z",
-    "updatedAt": "2026-12-27T17:43:46.278Z",
+    "id": "kno_01ff3c194e02_my655v8a",
+    "createdAt": "2026-12-27T17:47:58.426Z",
+    "updatedAt": "2026-12-27T17:47:58.426Z",
     "hash": "8aa60c5e5422149ddf32d30d4303cdb3b6efa1b60935122153822ff889002592",
     "title": "FFmpeg Video Rendering Guide",
     "content": "ffmpeg Documentation Table of Contents 1 Synopsis 2 Description 3 Detailed description 3.1 Streamcopy 3.2 Transcoding 3.3 Filtering 3.3.1 Simple filtergraphs 3.3.2 Complex filtergraphs 3.4 Loopback decoders 4 Stream selection 4.1 Description 4.1.1 Automatic stream selection 4.1.2 Manual stream selection 4.1.3 Complex filtergraphs 4.1.4 Stream handling 4.2 Examples 5 Options 5.1 Stream specifiers 5.2 Generic options 5.3 AVOptions 5.4 Main options 5.5 Video Options 5.6 Advanced Video options 5.7 Audio Options 5.8 Advanced Audio options 5.9 Subtitle options 5.10 Advanced Subtitle options 5.11 Advanced options 5.12 Preset files 5.12.1 ffpreset files 5.12.2 avpreset files 5.13 vstats file format 6 Examples 6.1 Video and Audio grabbing 6.2 X11 grabbing 6.3 Video and Audio file format conversion 7 See Also 8 Authors 1 Synopsis # TOC ffmpeg [ global_options ] {[ input_file_options ] -i input_url } ... {[ output_file_options ] output_url } ... 2 Description # TOC ffmpeg is a universal media converter. It can read a wide variety of inputs - including live grabbing/recording devices - filter, and transcode them into a plethora of output formats. ffmpeg reads from an arbitrary number of inputs (which can be regular files, pipes, network streams, grabbing devices, etc.), specified by the -i option, and writes to an arbitrary number of outputs, which are specified by a plain output url. Anything found on the command line which cannot be interpreted as an option is considered to be an output url. Each input or output can, in principle, contain any number of elementary streams of different types (video/audio/subtitle/attachment/data), though the allowed stream counts and/or types may be limited by the container format. Selecting which streams from which inputs will go into which output is either done automatically or with the -map option (see the Stream selection chapter). To refer to inputs/outputs in options, you must use their indices (0-based). E.g. the first input is 0 , the second is 1 , etc. Similarly, streams within an input/output are referred to by their indices. E.g. 2:3 refers to the fourth stream in the third input or output. Also see the Stream specifiers chapter. As a general rule, options are applied to the next specified file. Therefore, order is important, and you can have the same option on the command line multiple times. Each occurrence is then applied to the next input or output file. Exceptions from this rule are the global options (e.g. verbosity level), which should be specified first. Do not mix input and output files &ndash; first specify all input files, then all output files. Also do not mix options which belong to different files. All options apply ONLY to the next input or output file and are reset between files. Some simple examples follow. Convert an input media file to a different format, by re-encoding media streams: ffmpeg -i input.avi output.mp4 Set the video bitrate of the output file to 64 kbit/s: ffmpeg -i input.avi -b:v 64k -bufsize 64k output.mp4 Force the frame rate of the output file to 24 fps: ffmpeg -i input.avi -r 24 output.mp4 Force the frame rate of the input file (valid for raw formats only) to 1 fps and the",
@@ -2920,141 +2920,6 @@
       "etc",
       "specified",
       "by"
-    ],
-    "indexed": true
-  },
-  {
-    "id": "kno_0e0b2d7e8eba_my6578v1",
-    "createdAt": "2026-12-27T17:49:02.749Z",
-    "updatedAt": "2026-12-27T17:49:02.749Z",
-    "hash": "0e2e583dcde165b2cc38720de9f12122ed75d7b02d57aa76b497d23916ebc93f",
-    "title": "Pro Git Branching Basics",
-    "content": "Git - Branches in a Nutshell Chapters ▾ 1. Getting Started 1.1 About Version Control 1.2 A Short History of Git 1.3 What is Git? 1.4 The Command Line 1.5 Installing Git 1.6 First-Time Git Setup 1.7 Getting Help 1.8 Summary 2. Git Basics 2.1 Getting a Git Repository 2.2 Recording Changes to the Repository 2.3 Viewing the Commit History 2.4 Undoing Things 2.5 Working with Remotes 2.6 Tagging 2.7 Git Aliases 2.8 Summary 3. Git Branching 3.1 Branches in a Nutshell 3.2 Basic Branching and Merging 3.3 Branch Management 3.4 Branching Workflows 3.5 Remote Branches 3.6 Rebasing 3.7 Summary 4. Git on the Server 4.1 The Protocols 4.2 Getting Git on a Server 4.3 Generating Your SSH Public Key 4.4 Setting Up the Server 4.5 Git Daemon 4.6 Smart HTTP 4.7 GitWeb 4.8 GitLab 4.9 Third Party Hosted Options 4.10 Summary 5. Distributed Git 5.1 Distributed Workflows 5.2 Contributing to a Project 5.3 Maintaining a Project 5.4 Summary 6. GitHub 6.1 Account Setup and Configuration 6.2 Contributing to a Project 6.3 Maintaining a Project 6.4 Managing an organization 6.5 Scripting GitHub 6.6 Summary 7. Git Tools 7.1 Revision Selection 7.2 Interactive Staging 7.3 Stashing and Cleaning 7.4 Signing Your Work 7.5 Searching 7.6 Rewriting History 7.7 Reset Demystified 7.8 Advanced Merging 7.9 Rerere 7.10 Debugging with Git 7.11 Submodules 7.12 Bundling 7.13 Replace 7.14 Credential Storage 7.15 Summary 8. Customizing Git 8.1 Git Configuration 8.2 Git Attributes 8.3 Git Hooks 8.4 An Example Git-Enforced Policy 8.5 Summary 9. Git and Other Systems 9.1 Git as a Client 9.2 Migrating to Git 9.3 Summary 10. Git Internals 10.1 Plumbing and Porcelain 10.2 Git Objects 10.3 Git References 10.4 Packfiles 10.5 The Refspec 10.6 Transfer Protocols 10.7 Maintenance and Data Recovery 10.8 Environment Variables 10.9 Summary A1. Appendix A: Git in Other Environments A1.1 Graphical Interfaces A1.2 Git in Visual Studio A1.3 Git in Visual Studio Code A1.4 Git in IntelliJ / PyCharm / WebStorm / PhpStorm / RubyMine A1.5 Git in Sublime Text A1.6 Git in Bash A1.7 Git in Zsh A1.8 Git in PowerShell A1.9 Summary A2. Appendix B: Embedding Git in your Applications A2.1 Command-line Git A2.2 Libgit2 A2.3 JGit A2.4 go-git A2.5 Dulwich A3. Appendix C: Git Commands A3.1 Setup and Config A3.2 Getting and Creating Projects A3.3 Basic Snapshotting A3.4 Branching and Merging A3.5 Sharing and Updating Projects A3.6 Inspection and Comparison A3.7 Debugging A3.8 Patching A3.9 Email A3.10 External Systems A3.11 Administration A3.12 Plumbing Commands 2nd Edition 3.1 Git Branching - Branches in a Nutshell Nearly every VCS has some form of branching support. Branching means you diverge from the main line of development and continue to do work without messing with that main line. In many VCS tools, this is a somewhat expensive process, often requiring you to create a new copy of your source code directory, which can take a long time for large projects. Some people refer to Git’s branching model as its “killer feature,” and it certainly sets Git apart in the VCS community. Why is it so special? The way Git branches is incredibly lightweight, making branching operations nearly instantaneous, and switching back and forth bet",
-    "category": "git",
-    "sourceUrl": "https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell",
-    "sourceName": "Pro Git Branching Basics",
-    "license": "CC-BY-NC-SA",
-    "terms": [
-      "pro",
-      "git",
-      "branching",
-      "basics",
-      "branches",
-      "in",
-      "nutshell",
-      "chapters",
-      "1",
-      "getting",
-      "started",
-      "11",
-      "about",
-      "version",
-      "control",
-      "12",
-      "short",
-      "history",
-      "of",
-      "13",
-      "what",
-      "is",
-      "14",
-      "the",
-      "command",
-      "line",
-      "15",
-      "installing",
-      "16",
-      "firsttime",
-      "setup",
-      "17",
-      "help",
-      "18",
-      "summary",
-      "2",
-      "21",
-      "repository",
-      "22",
-      "recording",
-      "changes",
-      "to",
-      "23",
-      "viewing",
-      "commit",
-      "24",
-      "undoing",
-      "things",
-      "25",
-      "working",
-      "with",
-      "remotes",
-      "26",
-      "tagging",
-      "27",
-      "aliases",
-      "28",
-      "3",
-      "31",
-      "32",
-      "basic",
-      "and",
-      "merging",
-      "33",
-      "branch",
-      "management",
-      "34",
-      "workflows",
-      "35",
-      "remote",
-      "36",
-      "rebasing",
-      "37",
-      "4",
-      "on",
-      "server",
-      "41",
-      "protocols",
-      "42",
-      "43",
-      "generating",
-      "your",
-      "ssh",
-      "public",
-      "key",
-      "44",
-      "setting",
-      "up",
-      "45",
-      "daemon",
-      "46",
-      "smart",
-      "http",
-      "47",
-      "gitweb",
-      "48",
-      "gitlab",
-      "49",
-      "third",
-      "party",
-      "hosted",
-      "options",
-      "410",
-      "5",
-      "distributed",
-      "51",
-      "52",
-      "contributing",
-      "project",
-      "53",
-      "maintaining",
-      "54",
-      "6",
-      "github",
-      "61",
-      "account",
-      "configuration",
-      "62",
-      "63",
-      "64"
     ],
     "indexed": true
   }
