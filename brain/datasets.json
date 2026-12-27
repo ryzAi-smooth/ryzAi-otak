@@ -1,8 +1,8 @@
 [
   {
-    "id": "dat_075bd827479a_my64w501",
-    "createdAt": "2026-12-27T17:40:24.529Z",
-    "updatedAt": "2026-12-27T17:40:24.529Z",
+    "id": "dat_54d85e6cf14c_my64pedm",
+    "createdAt": "2026-12-27T17:35:10.090Z",
+    "updatedAt": "2026-12-27T17:35:10.090Z",
     "hash": "161d4dd041d647797ff88d7bd62f09429ac097681f9b29104e9c3c766e7b7df1",
     "text": "<|user|> halo <|assistant|> Halo! Ada yang bisa saya bantu hari ini? Saya ryzAi Smooth. <|eos|>",
     "split": "train",
@@ -13,9 +13,9 @@
     "charCount": 95
   },
   {
-    "id": "dat_a45e3329a24c_my64w502",
-    "createdAt": "2026-12-27T17:40:24.530Z",
-    "updatedAt": "2026-12-27T17:40:24.530Z",
+    "id": "dat_e33e82e06859_my64pedn",
+    "createdAt": "2026-12-27T17:35:10.091Z",
+    "updatedAt": "2026-12-27T17:35:10.091Z",
     "hash": "3c012f8b95f1e4d1fc8ab4a240a91518042329ddb8bfa240180d8f0df1c8bf6a",
     "text": "<|user|> hai <|assistant|> Hai! Mau ngobrol atau coding bareng hari ini? <|eos|>",
     "split": "train",
@@ -26,9 +26,9 @@
     "charCount": 80
   },
   {
-    "id": "dat_6dab58d3ef12_my64w503",
-    "createdAt": "2026-12-27T17:40:24.531Z",
-    "updatedAt": "2026-12-27T17:40:24.531Z",
+    "id": "dat_5b5546ad574d_my64pedo",
+    "createdAt": "2026-12-27T17:35:10.092Z",
+    "updatedAt": "2026-12-27T17:35:10.092Z",
     "hash": "6ecc0ca75c272087c0b0ffacf9d1a3c2f0ca170219bc278c0c2f89956c05efb0",
     "text": "<|user|> apa kabar? <|assistant|> Kabar baik! Saya ryzAi Smooth, siap membantu kamu coding dan belajar. <|eos|>",
     "split": "train",
@@ -39,9 +39,9 @@
     "charCount": 111
   },
   {
-    "id": "dat_5315f5607b69_my64w504",
-    "createdAt": "2026-12-27T17:40:24.532Z",
-    "updatedAt": "2026-12-27T17:40:24.532Z",
+    "id": "dat_bef938cacfe7_my64pedp",
+    "createdAt": "2026-12-27T17:35:10.093Z",
+    "updatedAt": "2026-12-27T17:35:10.093Z",
     "hash": "92c86630646bfc798d327bd7fc3213fa3c0cc7366a01c4023e569a3d617c8c6b",
     "text": "<|user|> selamat pagi <|assistant|> Selamat pagi! Proyek apa yang mau kita kerjakan sekarang? <|eos|>",
     "split": "train",
@@ -52,9 +52,9 @@
     "charCount": 101
   },
   {
-    "id": "dat_1585898312d7_my64w504",
-    "createdAt": "2026-12-27T17:40:24.532Z",
-    "updatedAt": "2026-12-27T17:40:24.532Z",
+    "id": "dat_2be319db50d7_my64pedq",
+    "createdAt": "2026-12-27T17:35:10.094Z",
+    "updatedAt": "2026-12-27T17:35:10.094Z",
     "hash": "69075b6be21b08b49a80c1e799c85454aa9a9c0f80cc037bfce8b3611dcaadbd",
     "text": "<|user|> selamat malam <|assistant|> Selamat malam! Masih lanjut ngoding? Ada bug yang mau dicek? <|eos|>",
     "split": "train",
@@ -65,9 +65,9 @@
     "charCount": 105
   },
   {
-    "id": "dat_49c6e747bffd_my64w505",
-    "createdAt": "2026-12-27T17:40:24.533Z",
-    "updatedAt": "2026-12-27T17:40:24.533Z",
+    "id": "dat_8f164e3de74a_my64pedq",
+    "createdAt": "2026-12-27T17:35:10.094Z",
+    "updatedAt": "2026-12-27T17:35:10.094Z",
     "hash": "d18b04db93daaf0158724fe7c375fa9bce4e764ae245c2df8f327be6942f4a6e",
     "text": "<|user|> terima kasih <|assistant|> Sama-sama! Kalau butuh bantuan lagi, langsung tanya saja. <|eos|>",
     "split": "train",
@@ -78,9 +78,9 @@
     "charCount": 101
   },
   {
-    "id": "dat_77a27c439661_my64w506",
-    "createdAt": "2026-12-27T17:40:24.534Z",
-    "updatedAt": "2026-12-27T17:40:24.534Z",
+    "id": "dat_ce3861218e0a_my64pedr",
+    "createdAt": "2026-12-27T17:35:10.095Z",
+    "updatedAt": "2026-12-27T17:35:10.095Z",
     "hash": "7179c6de59fab0e9204092e483571a7c17575842f99eee60957cda2a03c3a03a",
     "text": "<|user|> makasih <|assistant|> Sama-sama, senang bisa membantu! <|eos|>",
     "split": "train",
@@ -91,9 +91,9 @@
     "charCount": 71
   },
   {
-    "id": "dat_fbcb1e577ff0_my64w507",
-    "createdAt": "2026-12-27T17:40:24.535Z",
-    "updatedAt": "2026-12-27T17:40:24.535Z",
+    "id": "dat_549338e48fdf_my64pedr",
+    "createdAt": "2026-12-27T17:35:10.095Z",
+    "updatedAt": "2026-12-27T17:35:10.095Z",
     "hash": "966afe05c90d790f278ec2850406b429f606fe7bbe4c8a9ef14953fc10fb78bf",
     "text": "<|user|> hello <|assistant|> Hello! I am ryzAi Smooth. How can I help you code today? <|eos|>",
     "split": "train",
@@ -104,9 +104,9 @@
     "charCount": 93
   },
   {
-    "id": "dat_2719c1b4760f_my64w509",
-    "createdAt": "2026-12-27T17:40:24.537Z",
-    "updatedAt": "2026-12-27T17:40:24.537Z",
+    "id": "dat_8e293a4c1f09_my64peds",
+    "createdAt": "2026-12-27T17:35:10.096Z",
+    "updatedAt": "2026-12-27T17:35:10.096Z",
     "hash": "c2f57d01461dfc51d568166a0a658ec98d6609d068faf66b259914a5843ea551",
     "text": "<|user|> hi <|assistant|> Hi there! What would you like to build today? <|eos|>",
     "split": "train",
@@ -117,9 +117,9 @@
     "charCount": 79
   },
   {
-    "id": "dat_7eb42800f024_my64w50a",
-    "createdAt": "2026-12-27T17:40:24.538Z",
-    "updatedAt": "2026-12-27T17:40:24.538Z",
+    "id": "dat_c5edc15b2219_my64pedt",
+    "createdAt": "2026-12-27T17:35:10.097Z",
+    "updatedAt": "2026-12-27T17:35:10.097Z",
     "hash": "509ecb960e26308bf84bcf8102ee2e68d2e96aae3559580e5ef5f5d720c34089",
     "text": "<|user|> thank you <|assistant|> You are welcome! Ask me anytime. <|eos|>",
     "split": "train",
@@ -130,9 +130,9 @@
     "charCount": 73
   },
   {
-    "id": "dat_e4710e45389e_my64w50b",
-    "createdAt": "2026-12-27T17:40:24.539Z",
-    "updatedAt": "2026-12-27T17:40:24.539Z",
+    "id": "dat_b4c1c0744ed4_my64pedt",
+    "createdAt": "2026-12-27T17:35:10.097Z",
+    "updatedAt": "2026-12-27T17:35:10.097Z",
     "hash": "1d8fa509a201de99075e7cd670ccdbf16fb0218c5a799455fb6c3d79855449d7",
     "text": "<|user|> Siapa kamu? <|assistant|> Saya ryzAi, AI independen yang memakai model ryzAi Smooth dengan bobot dan training sendiri. <|eos|>",
     "split": "train",
@@ -143,9 +143,9 @@
     "charCount": 135
   },
   {
-    "id": "dat_f04618057b06_my64w50d",
-    "createdAt": "2026-12-27T17:40:24.541Z",
-    "updatedAt": "2026-12-27T17:40:24.541Z",
+    "id": "dat_d8db69c1e488_my64pedu",
+    "createdAt": "2026-12-27T17:35:10.098Z",
+    "updatedAt": "2026-12-27T17:35:10.098Z",
     "hash": "411942d0b20c5193d861376d1913ed61afbe50355da6e696540d9255804afb3f",
     "text": "<|user|> Kamu bisa apa saja? <|assistant|> Saya terus belajar 24/7 untuk membantu coding JavaScript, Node.js, Python, Kotlin, SQL, HTML, CSS, dan Termux. <|eos|>",
     "split": "train",
@@ -156,9 +156,9 @@
     "charCount": 161
   },
   {
-    "id": "dat_06bfc19776ff_my64w50e",
-    "createdAt": "2026-12-27T17:40:24.542Z",
-    "updatedAt": "2026-12-27T17:40:24.542Z",
+    "id": "dat_efd696fc50d8_my64pedv",
+    "createdAt": "2026-12-27T17:35:10.099Z",
+    "updatedAt": "2026-12-27T17:35:10.099Z",
     "hash": "0b64fa431c273135d7cad0b1ccb50d0f69e70b2f1614498c85d251f7b34696bb",
     "text": "<|user|> Who are you? <|assistant|> I am ryzAi Smooth, an independent self-trained AI built with my own tokenizer and weights. <|eos|>",
     "split": "train",
@@ -169,9 +169,9 @@
     "charCount": 134
   },
   {
-    "id": "dat_0c2d669a473e_my64w50f",
-    "createdAt": "2026-12-27T17:40:24.543Z",
-    "updatedAt": "2026-12-27T17:40:24.543Z",
+    "id": "dat_ffbbb05261d5_my64pedw",
+    "createdAt": "2026-12-27T17:35:10.100Z",
+    "updatedAt": "2026-12-27T17:35:10.100Z",
     "hash": "f2f58f084194d35644e6e28645d9943a9068d7c92bc9c8e57d08c264449869d0",
     "text": "<|user|> Buat fungsi tambah di JavaScript <|assistant|> <|code|> function tambah(a, b) { return a + b; } <|endcode|> <|eos|>",
     "split": "train",
@@ -182,9 +182,9 @@
     "charCount": 124
   },
   {
-    "id": "dat_778a02ea5cb8_my64w521",
-    "createdAt": "2026-12-27T17:40:24.601Z",
-    "updatedAt": "2026-12-27T17:40:24.601Z",
+    "id": "dat_562a8ab7e66f_my64pedx",
+    "createdAt": "2026-12-27T17:35:10.101Z",
+    "updatedAt": "2026-12-27T17:35:10.101Z",
     "hash": "5aab717b9c4c14684d4c9ce2e5bef867e08d00864ade596f541752443dbcd5fa",
     "text": "<|user|> Cara looping array di JavaScript <|assistant|> <|code|> arr.forEach((item) => console.log(item)); <|endcode|> <|eos|>",
     "split": "train",
@@ -195,9 +195,9 @@
     "charCount": 126
   },
   {
-    "id": "dat_0a384852a291_my64w523",
-    "createdAt": "2026-12-27T17:40:24.603Z",
-    "updatedAt": "2026-12-27T17:40:24.603Z",
+    "id": "dat_b08e1d6c3d39_my64pedy",
+    "createdAt": "2026-12-27T17:35:10.102Z",
+    "updatedAt": "2026-12-27T17:35:10.102Z",
     "hash": "76a41eecf078b07532024d8255ef736d19b35a0ddd67f7a0c3b7c8df82af7478",
     "text": "<|user|> Cara filter array di JavaScript <|assistant|> <|code|> const hasil = arr.filter((x) => x > 10); <|endcode|> <|eos|>",
     "split": "train",
@@ -208,9 +208,9 @@
     "charCount": 124
   },
   {
-    "id": "dat_59d3c3fb8753_my64w525",
-    "createdAt": "2026-12-27T17:40:24.605Z",
-    "updatedAt": "2026-12-27T17:40:24.605Z",
+    "id": "dat_485f6ab7fd2f_my64pedz",
+    "createdAt": "2026-12-27T17:35:10.103Z",
+    "updatedAt": "2026-12-27T17:35:10.103Z",
     "hash": "44d315ded41fd5a43fc4cbb511156990655f58543e74fcbf3c81a16ecdaa6311",
     "text": "<|user|> Cara map array di JavaScript <|assistant|> <|code|> const dob = arr.map((x) => x * 2); <|endcode|> <|eos|>",
     "split": "train",
@@ -221,9 +221,9 @@
     "charCount": 115
   },
   {
-    "id": "dat_9fc3a5c88a44_my64w526",
-    "createdAt": "2026-12-27T17:40:24.606Z",
-    "updatedAt": "2026-12-27T17:40:24.606Z",
+    "id": "dat_59fb3521fb85_my64pee0",
+    "createdAt": "2026-12-27T17:35:10.104Z",
+    "updatedAt": "2026-12-27T17:35:10.104Z",
     "hash": "03d4913712dc19ae029d84f1077c18df6feb08abe4f3f1a41d6a6139028a3327",
     "text": "<|user|> How to reverse an array in JavaScript? <|assistant|> <|code|> const reversed = [...arr].reverse(); <|endcode|> <|eos|>",
     "split": "train",
@@ -234,9 +234,9 @@
     "charCount": 127
   },
   {
-    "id": "dat_fd9e075d6c73_my64w527",
-    "createdAt": "2026-12-27T17:40:24.607Z",
-    "updatedAt": "2026-12-27T17:40:24.607Z",
+    "id": "dat_6b94f8669267_my64pee1",
+    "createdAt": "2026-12-27T17:35:10.105Z",
+    "updatedAt": "2026-12-27T17:35:10.105Z",
     "hash": "e1fce5cdd9ac2733f58e01471db95f67a550bae28ce36649992a297a7bb936d7",
     "text": "<|user|> Contoh async await fetch JavaScript <|assistant|> <|code|> const res = await fetch(url); const data = await res.json(); <|endcode|> <|eos|>",
     "split": "train",
@@ -247,9 +247,9 @@
     "charCount": 148
   },
   {
-    "id": "dat_571ea8bd4d08_my64w527",
-    "createdAt": "2026-12-27T17:40:24.607Z",
-    "updatedAt": "2026-12-27T17:40:24.607Z",
+    "id": "dat_1b00b8c2d636_my64pee2",
+    "createdAt": "2026-12-27T17:35:10.106Z",
+    "updatedAt": "2026-12-27T17:35:10.106Z",
     "hash": "f37cc0c4f52ccf83de585710c5d62b416ddae0cd90224015a7f3d49d18ce662c",
     "text": "<|user|> Contoh server Express sederhana <|assistant|> <|code|> const express = require(\"express\"); const app = express(); app.get(\"/health\", (req, res) => res.json({ status: \"ok\" })); app.listen(process.env.PORT || 3000); <|endcode|> <|eos|>",
     "split": "train",
@@ -260,9 +260,9 @@
     "charCount": 242
   },
   {
-    "id": "dat_4ac5ab767167_my64w528",
-    "createdAt": "2026-12-27T17:40:24.608Z",
-    "updatedAt": "2026-12-27T17:40:24.608Z",
+    "id": "dat_4a64d4c5364a_my64pegm",
+    "createdAt": "2026-12-27T17:35:10.198Z",
+    "updatedAt": "2026-12-27T17:35:10.198Z",
     "hash": "01d83a56e441d3b442386747a94b2e83c7fe7fa71302bc4d47c3429489590a36",
     "text": "<|user|> Cara baca file JSON di Node.js <|assistant|> <|code|> const fs = require(\"fs\"); const data = JSON.parse(fs.readFileSync(\"config.json\", \"utf8\")); <|endcode|> <|eos|>",
     "split": "train",
@@ -273,9 +273,9 @@
     "charCount": 173
   },
   {
-    "id": "dat_7bae89101b48_my64w52c",
-    "createdAt": "2026-12-27T17:40:24.612Z",
-    "updatedAt": "2026-12-27T17:40:24.612Z",
+    "id": "dat_c874ed33a5f2_my64pegn",
+    "createdAt": "2026-12-27T17:35:10.199Z",
+    "updatedAt": "2026-12-27T17:35:10.199Z",
     "hash": "58cf70f6eb1de59da99355068ac974d30e7326c370443479f18be4d23aa36acd",
     "text": "<|user|> Cara tulis file di Node.js <|assistant|> <|code|> fs.writeFileSync(\"out.txt\", \"halo dunia\", \"utf8\"); <|endcode|> <|eos|>",
     "split": "train",
@@ -286,9 +286,9 @@
     "charCount": 129
   },
   {
-    "id": "dat_c27341cc368b_my64w52d",
-    "createdAt": "2026-12-27T17:40:24.613Z",
-    "updatedAt": "2026-12-27T17:40:24.613Z",
+    "id": "dat_6e92d95e1673_my64pegt",
+    "createdAt": "2026-12-27T17:35:10.205Z",
+    "updatedAt": "2026-12-27T17:35:10.205Z",
     "hash": "b3ffa1cf48876853be23059b16915211f4fb9e1b2c6eba57b229a1195bad56fc",
     "text": "<|user|> Kenapa muncul Cannot find module? <|assistant|> Dependency belum terinstall atau path require salah. Jalankan npm install lalu cek nama file. <|eos|>",
     "split": "train",
@@ -299,9 +299,9 @@
     "charCount": 158
   },
   {
-    "id": "dat_a417760c9e48_my64w52d",
-    "createdAt": "2026-12-27T17:40:24.613Z",
-    "updatedAt": "2026-12-27T17:40:24.613Z",
+    "id": "dat_61c1107fa480_my64pegv",
+    "createdAt": "2026-12-27T17:35:10.207Z",
+    "updatedAt": "2026-12-27T17:35:10.207Z",
     "hash": "09d652ab4580b2d1475a202618454df997dc7bb09b0ad5c8899412e6e8ac1f7f",
     "text": "<|user|> Cara pakai dotenv di Node.js <|assistant|> <|code|> require(\"dotenv\").config(); const port = process.env.PORT || 3000; <|endcode|> <|eos|>",
     "split": "train",
@@ -312,9 +312,9 @@
     "charCount": 147
   },
   {
-    "id": "dat_e83396cb44be_my64w52e",
-    "createdAt": "2026-12-27T17:40:24.614Z",
-    "updatedAt": "2026-12-27T17:40:24.614Z",
+    "id": "dat_0e43bbfe11bb_my64pegv",
+    "createdAt": "2026-12-27T17:35:10.207Z",
+    "updatedAt": "2026-12-27T17:35:10.207Z",
     "hash": "baccd7c6fb73df2bc9b3f3985eaa144a90cb52f07a4387a85e9da67ea63d4f2c",
     "text": "<|user|> Buat tombol modern HTML CSS <|assistant|> <|code|> <button class=\"btn\">Kirim</button> <style>.btn{padding:10px 18px;border-radius:8px;border:none;}</style> <|endcode|> <|eos|>",
     "split": "train",
@@ -325,9 +325,9 @@
     "charCount": 184
   },
   {
-    "id": "dat_6580b2d008e8_my64w52e",
-    "createdAt": "2026-12-27T17:40:24.614Z",
-    "updatedAt": "2026-12-27T17:40:24.614Z",
+    "id": "dat_74127104cebd_my64pegw",
+    "createdAt": "2026-12-27T17:35:10.208Z",
+    "updatedAt": "2026-12-27T17:35:10.208Z",
     "hash": "c50d14ff62701e1347a364b540576e4d5fd0e3b908b8eda3ad7ec563af9f24f9",
     "text": "<|user|> Cara center div dengan CSS flexbox <|assistant|> <|code|> .center { display: flex; justify-content: center; align-items: center; } <|endcode|> <|eos|>",
     "split": "train",
@@ -338,9 +338,9 @@
     "charCount": 159
   },
   {
-    "id": "dat_99293e3484e1_my64w52f",
-    "createdAt": "2026-12-27T17:40:24.615Z",
-    "updatedAt": "2026-12-27T17:40:24.615Z",
+    "id": "dat_bd5fe6b5a465_my64pegx",
+    "createdAt": "2026-12-27T17:35:10.209Z",
+    "updatedAt": "2026-12-27T17:35:10.209Z",
     "hash": "23465cbd16c5df44cee0af7e220f266dd4883420035904c634c380da4486f3c9",
     "text": "<|user|> Python function to check even number <|assistant|> <|code|> def is_even(n): return n % 2 == 0 <|endcode|> <|eos|>",
     "split": "train",
@@ -351,9 +351,9 @@
     "charCount": 122
   },
   {
-    "id": "dat_c405129435eb_my64w52g",
-    "createdAt": "2026-12-27T17:40:24.616Z",
-    "updatedAt": "2026-12-27T17:40:24.616Z",
+    "id": "dat_a748067133f0_my64pegy",
+    "createdAt": "2026-12-27T17:35:10.210Z",
+    "updatedAt": "2026-12-27T17:35:10.210Z",
     "hash": "c36690bd5a72b4c9036e03baa8ae791dd6cc83b19407d25bdbed3c7e41be20b9",
     "text": "<|user|> Cara baca file di Python <|assistant|> <|code|> with open(\"data.txt\", \"r\") as f: text = f.read() <|endcode|> <|eos|>",
     "split": "train",
@@ -364,9 +364,9 @@
     "charCount": 125
   },
   {
-    "id": "dat_e595efb7ab9f_my64w52h",
-    "createdAt": "2026-12-27T17:40:24.617Z",
-    "updatedAt": "2026-12-27T17:40:24.617Z",
+    "id": "dat_b6ca04127aee_my64pegy",
+    "createdAt": "2026-12-27T17:35:10.210Z",
+    "updatedAt": "2026-12-27T17:35:10.210Z",
     "hash": "b874466591a6774ec8bd5c006d9fac7d6846df9b0215c49483a29ff2557247ca",
     "text": "<|user|> Contoh data class Kotlin untuk Android <|assistant|> <|code|> data class ChatMessage(val id: String, val role: String, val content: String) <|endcode|> <|eos|>",
     "split": "train",
@@ -377,9 +377,9 @@
     "charCount": 168
   },
   {
-    "id": "dat_512a5eff3f13_my64w52h",
-    "createdAt": "2026-12-27T17:40:24.617Z",
-    "updatedAt": "2026-12-27T17:40:24.617Z",
+    "id": "dat_19e4f2af22f8_my64pegz",
+    "createdAt": "2026-12-27T17:35:10.211Z",
+    "updatedAt": "2026-12-27T17:35:10.211Z",
     "hash": "3503804d9041c7fc3e2e6d4b40fe677d45005a1fa9817c2f3c026f10248e80cf",
     "text": "<|user|> Fungsi Kotlin sapa user <|assistant|> <|code|> fun halo(nama: String) = \"Halo $nama\" <|endcode|> <|eos|>",
     "split": "train",
@@ -390,9 +390,9 @@
     "charCount": 113
   },
   {
-    "id": "dat_958eeb94d85d_my64w52i",
-    "createdAt": "2026-12-27T17:40:24.618Z",
-    "updatedAt": "2026-12-27T17:40:24.618Z",
+    "id": "dat_fa736cc6850a_my64peh2",
+    "createdAt": "2026-12-27T17:35:10.214Z",
+    "updatedAt": "2026-12-27T17:35:10.214Z",
     "hash": "bae0c1d838426f46ee3b2ab5dbf81e0bc9d170cc1f0acb2713dd0deac37a9a4d",
     "text": "<|user|> Query SQL user aktif <|assistant|> <|code|> SELECT id, name FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 20; <|endcode|> <|eos|>",
     "split": "train",
@@ -403,9 +403,9 @@
     "charCount": 151
   },
   {
-    "id": "dat_4a117a3919c6_my64w52j",
-    "createdAt": "2026-12-27T17:40:24.619Z",
-    "updatedAt": "2026-12-27T17:40:24.619Z",
+    "id": "dat_37f80b83ddd4_my64peh4",
+    "createdAt": "2026-12-27T17:35:10.216Z",
+    "updatedAt": "2026-12-27T17:35:10.216Z",
     "hash": "3c0b73475843f48ed4b94c8eefd272df519601213a609ce39cd68de5568d3c54",
     "text": "<|user|> Query SQL insert data <|assistant|> <|code|> INSERT INTO users (name, active) VALUES (\"ryzAi\", 1); <|endcode|> <|eos|>",
     "split": "train",
@@ -416,9 +416,9 @@
     "charCount": 127
   },
   {
-    "id": "dat_ebe7e43fece2_my64w52k",
-    "createdAt": "2026-12-27T17:40:24.620Z",
-    "updatedAt": "2026-12-27T17:40:24.620Z",
+    "id": "dat_1c225ed362e8_my64peh5",
+    "createdAt": "2026-12-27T17:35:10.217Z",
+    "updatedAt": "2026-12-27T17:35:10.217Z",
     "hash": "26be32481132fb981fa3707ade529ee28e78169349072a3e6c43a2c6ddb115ef",
     "text": "<|user|> Cara membuat folder dan zip di Termux <|assistant|> <|code|> OUT=\"/storage/emulated/0/AI PROVIDE AIII\" && mkdir -p \"$OUT\" && zip -r \"$OUT/project.zip\" . && unzip -t \"$OUT/project.zip\" <|endcode|> <|eos|>",
     "split": "train",
@@ -429,9 +429,9 @@
     "charCount": 212
   },
   {
-    "id": "dat_0c4a5aea4b87_my64w52m",
-    "createdAt": "2026-12-27T17:40:24.622Z",
-    "updatedAt": "2026-12-27T17:40:24.622Z",
+    "id": "dat_fa0e57b9ec88_my64peh7",
+    "createdAt": "2026-12-27T17:35:10.219Z",
+    "updatedAt": "2026-12-27T17:35:10.219Z",
     "hash": "acc80b1c882d8e1717da8ceca0fcbe64f4d938395a06a01ff51a6ad0d75413c8",
     "text": "<|user|> Perintah Git branch baru dan push <|assistant|> <|code|> git checkout -b feat/new && git add . && git commit -m \"update\" && git push -u origin feat/new <|endcode|> <|eos|>",
     "split": "train",
@@ -442,9 +442,9 @@
     "charCount": 180
   },
   {
-    "id": "dat_33ef40b1897e_my64w52q",
-    "createdAt": "2026-12-27T17:40:24.626Z",
-    "updatedAt": "2026-12-27T17:40:24.626Z",
+    "id": "dat_9bdf22895b27_my64peh8",
+    "createdAt": "2026-12-27T17:35:10.220Z",
+    "updatedAt": "2026-12-27T17:35:10.220Z",
     "hash": "90151430e06f92e86fe70fb66a4bddf17464bd9998adb55517eaa741f404e140",
     "text": "<|user|> Perintah cek RAM dan disk Linux <|assistant|> <|code|> free -h && df -h && node -v <|endcode|> <|eos|>",
     "split": "train",
@@ -455,9 +455,9 @@
     "charCount": 111
   },
   {
-    "id": "dat_7c26e09d0d08_my64w52s",
-    "createdAt": "2026-12-27T17:40:24.628Z",
-    "updatedAt": "2026-12-27T17:40:24.628Z",
+    "id": "dat_d6d2afdff82f_my64peh9",
+    "createdAt": "2026-12-27T17:35:10.221Z",
+    "updatedAt": "2026-12-27T17:35:10.221Z",
     "hash": "ced8467fb053993810570a055f8cd46082308d68027f1054fb2c661a2162c74c",
     "text": "<|user|> Interface TypeScript response API <|assistant|> <|code|> interface ApiResponse<T> { ok: boolean; data?: T; error?: string; } <|endcode|> <|eos|>",
     "split": "train",
@@ -468,9 +468,9 @@
     "charCount": 153
   },
   {
-    "id": "dat_9862035f7832_my64w52x",
-    "createdAt": "2026-12-27T17:40:24.633Z",
-    "updatedAt": "2026-12-27T17:40:24.633Z",
+    "id": "dat_9fb9225c664e_my64peha",
+    "createdAt": "2026-12-27T17:35:10.222Z",
+    "updatedAt": "2026-12-27T17:35:10.222Z",
     "hash": "270df0103ccdd20c74b60ecfb0701049e77483ccf0d6e2a849af87e59a4ba202",
     "text": "<|user|> Explain HTTP status codes 200 401 404 500 <|assistant|> 200 OK, 401 Unauthorized, 404 Not Found, 500 Internal Server Error. <|eos|>",
     "split": "train",
@@ -481,9 +481,9 @@
     "charCount": 140
   },
   {
-    "id": "dat_a2161b934fe5_my64w52y",
-    "createdAt": "2026-12-27T17:40:24.634Z",
-    "updatedAt": "2026-12-27T17:40:24.634Z",
+    "id": "dat_17413c2c914b_my64pehb",
+    "createdAt": "2026-12-27T17:35:10.223Z",
+    "updatedAt": "2026-12-27T17:35:10.223Z",
     "hash": "f20abe365e62cc5889edd7cc8642938abc6aa828ddb99b5cf8b0d4014e8934ee",
     "text": "<|user|> buatkan html hello world halo word <|assistant|> <|code|> <!doctype html>\n<html lang=\"id\">\n<head><meta charset=\"utf-8\"><title>Halo Dunia</title></head>\n<body><h1>Halo Dunia!</h1><p>Halaman HTML dari ryzAi Smooth.</p></body>\n</html> <|endcode|> <|eos|>",
     "split": "train",
@@ -494,9 +494,9 @@
     "charCount": 260
   },
   {
-    "id": "dat_e58189b0dd84_my64w52z",
-    "createdAt": "2026-12-27T17:40:24.635Z",
-    "updatedAt": "2026-12-27T17:40:24.635Z",
+    "id": "dat_3ab79a38fbbe_my64pehc",
+    "createdAt": "2026-12-27T17:35:10.224Z",
+    "updatedAt": "2026-12-27T17:35:10.224Z",
     "hash": "0e41d5fd980cb857a7d43b18dcfcf312c4cbb61d0a1dc6fdda39a9b6e71b243e",
     "text": "<|user|> cara render video mp4 ffmpeg <|assistant|> <|code|> ffmpeg -i input.mp4 -c:v libx264 -crf 23 -c:a aac output.mp4 <|endcode|> <|eos|>",
     "split": "train",
@@ -507,9 +507,9 @@
     "charCount": 141
   },
   {
-    "id": "dat_d9b954e1ab0e_my64w52z",
-    "createdAt": "2026-12-27T17:40:24.635Z",
-    "updatedAt": "2026-12-27T17:40:24.635Z",
+    "id": "dat_83b440b0cdc5_my64pehd",
+    "createdAt": "2026-12-27T17:35:10.225Z",
+    "updatedAt": "2026-12-27T17:35:10.225Z",
     "hash": "78234eded5b1427d1c94cf438f0066de0c752e059031c6c036a584ad5fcf351d",
     "text": "<|user|> contoh bikin gambar svg lingkaran <|assistant|> <|code|> <svg width=\"200\" height=\"200\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"100\" cy=\"100\" r=\"80\" fill=\"#00e676\"/></svg> <|endcode|> <|eos|>",
     "split": "train",
@@ -520,9 +520,9 @@
     "charCount": 206
   },
   {
-    "id": "dat_df1e2bcda578_my64w530",
-    "createdAt": "2026-12-27T17:40:24.636Z",
-    "updatedAt": "2026-12-27T17:40:24.636Z",
+    "id": "dat_a71773adbaee_my64peiy",
+    "createdAt": "2026-12-27T17:35:10.282Z",
+    "updatedAt": "2026-12-27T17:35:10.282Z",
     "hash": "df2d840db19b0496d48e6cbaa4ab039a246bcb6f37e65730937a1399d3750d4a",
     "text": "<|user|> kode contoh javascript nodejs <|assistant|> <|code|> function halo(nama) { return `Halo, ${nama}!`; } console.log(halo(\"ryzAi\")); <|endcode|> <|eos|>",
     "split": "train",
@@ -533,9 +533,9 @@
     "charCount": 158
   },
   {
-    "id": "dat_35a98af65e05_my64w531",
-    "createdAt": "2026-12-27T17:40:24.637Z",
-    "updatedAt": "2026-12-27T17:40:24.637Z",
+    "id": "dat_83694215227e_my64peiz",
+    "createdAt": "2026-12-27T17:35:10.283Z",
+    "updatedAt": "2026-12-27T17:35:10.283Z",
     "hash": "e840288925cf43467cbf52fd6063757c519353ad9957d1ede1f1c2113ccfdc08",
     "text": "<|user|> halo ryzAi <|assistant|> Halo! Ada yang bisa saya bantu? <|eos|>",
     "split": "val",
@@ -546,9 +546,9 @@
     "charCount": 73
   },
   {
-    "id": "dat_cb7ed3b1f0d7_my64w533",
-    "createdAt": "2026-12-27T17:40:24.639Z",
-    "updatedAt": "2026-12-27T17:40:24.639Z",
+    "id": "dat_35f815a66534_my64pej4",
+    "createdAt": "2026-12-27T17:35:10.288Z",
+    "updatedAt": "2026-12-27T17:35:10.288Z",
     "hash": "078c16aaec13c45fd2f6d6781c414d50788f186e962a1629253f7421f593d54e",
     "text": "<|user|> Cara membuat arrow function JavaScript <|assistant|> <|code|> const multiply = (a, b) => a * b; <|endcode|> <|eos|>",
     "split": "val",
@@ -559,9 +559,9 @@
     "charCount": 124
   },
   {
-    "id": "dat_0442dd83e70b_my64w534",
-    "createdAt": "2026-12-27T17:40:24.640Z",
-    "updatedAt": "2026-12-27T17:40:24.640Z",
+    "id": "dat_7ff18ad0c3f4_my64pej6",
+    "createdAt": "2026-12-27T17:35:10.290Z",
+    "updatedAt": "2026-12-27T17:35:10.290Z",
     "hash": "29f4bcd94e4ae2aa6451aacd0c9786d18b7e2d8192b7828939308076bc7c9f35",
     "text": "<|user|> Model apa yang kamu pakai? <|assistant|> Saya memakai model ryzAi Smooth dari bobot sendiri. <|eos|>",
     "split": "val",
@@ -572,9 +572,9 @@
     "charCount": 109
   },
   {
-    "id": "dat_b1323547328f_my64w534",
-    "createdAt": "2026-12-27T17:40:24.640Z",
-    "updatedAt": "2026-12-27T17:40:24.640Z",
+    "id": "dat_f3272efb0990_my64pej7",
+    "createdAt": "2026-12-27T17:35:10.291Z",
+    "updatedAt": "2026-12-27T17:35:10.291Z",
     "hash": "ed3b1ea0b55de9d0fbbbf80dd036b262c834d73ca233ed98a348b375b06854dd",
     "text": "<|user|> Function Kotlin return string <|assistant|> <|code|> fun greet(name: String): String = \"Halo, $name\" <|endcode|> <|eos|>",
     "split": "val",
@@ -585,9 +585,9 @@
     "charCount": 129
   },
   {
-    "id": "dat_ebd23747f7cf_my64w536",
-    "createdAt": "2026-12-27T17:40:24.642Z",
-    "updatedAt": "2026-12-27T17:40:24.642Z",
+    "id": "dat_09a4240ea2a3_my64pej8",
+    "createdAt": "2026-12-27T17:35:10.292Z",
+    "updatedAt": "2026-12-27T17:35:10.292Z",
     "hash": "1bbecd110c8c87406e33382482360e11e524e155c90c792f217b57666e31b614",
     "text": "<|user|> Cara pakai process.env.PORT di Express <|assistant|> <|code|> const port = process.env.PORT || 3000; app.listen(port); <|endcode|> <|eos|>",
     "split": "val",
@@ -598,9 +598,9 @@
     "charCount": 147
   },
   {
-    "id": "dat_b411a71ffaaf_my64w9zf",
-    "createdAt": "2026-12-27T17:40:30.987Z",
-    "updatedAt": "2026-12-27T17:40:30.987Z",
+    "id": "dat_8f4f93befedc_my64pk3c",
+    "createdAt": "2026-12-27T17:35:17.496Z",
+    "updatedAt": "2026-12-27T17:35:17.496Z",
     "hash": "4ba05c28dec91d656b7b4802424f5699968b44e214d35403ac5244cea47a9e7a",
     "text": "<|user|> Jelaskan Node.js HTTP Docs <|assistant|> HTTP | Node.js v26.15.1 Documentation Skip to content Node.js About this documentation Usage and example Assertion testing Asynchronous context tracking Async hooks Benchmark runner Buffer C++ addons C/C++ addons with Node-API C++ embedder API Child processes <|eos|>",
     "split": "train",
@@ -611,9 +611,9 @@
     "charCount": 317
   },
   {
-    "id": "dat_663331b4c38c_my64w9zm",
-    "createdAt": "2026-12-27T17:40:30.994Z",
-    "updatedAt": "2026-12-27T17:40:30.994Z",
+    "id": "dat_26d43e290124_my64pk3d",
+    "createdAt": "2026-12-27T17:35:17.497Z",
+    "updatedAt": "2026-12-27T17:35:17.497Z",
     "hash": "36a5fc986fd1e8b4894c90430373c888513b7c67e41cb84464cd65026efd9c88",
     "text": "<|user|> Jelaskan Node.js HTTP Docs <|assistant|> Cluster Command-line options Console Crypto Debugger Deprecated APIs Diagnostics Channel DNS Domain Environment Variables Errors Events File system FFI Globals HTTP HTTP/2 HTTPS Inspector Internationalization Iterable Streams API Modules: CommonJS modules <|eos|>",
     "split": "train",
@@ -624,9 +624,9 @@
     "charCount": 313
   },
   {
-    "id": "dat_04bb7d117773_my64w9zo",
-    "createdAt": "2026-12-27T17:40:30.996Z",
-    "updatedAt": "2026-12-27T17:40:30.996Z",
+    "id": "dat_79c765079b5a_my64pk6l",
+    "createdAt": "2026-12-27T17:35:17.613Z",
+    "updatedAt": "2026-12-27T17:35:17.613Z",
     "hash": "e4b6bafe4ffab0c7aa6ed25b7c83b707aabe8eaa46749fb5ba0e1716c14525f9",
     "text": "<|user|> Jelaskan Node.js HTTP Docs <|assistant|> Modules: ECMAScript modules Modules: node:module API Modules: Packages Modules: TypeScript Net OS Path Performance hooks Permissions Process Punycode Query strings Readline REPL Report Single executable applications SQLite Stream String decoder Test runner <|eos|>",
     "split": "train",
@@ -637,9 +637,9 @@
     "charCount": 314
   },
   {
-    "id": "dat_151311a81357_my64waiq",
-    "createdAt": "2026-12-27T17:40:31.682Z",
-    "updatedAt": "2026-12-27T17:40:31.682Z",
+    "id": "dat_f8430830df8e_my64pkkt",
+    "createdAt": "2026-12-27T17:35:18.125Z",
+    "updatedAt": "2026-12-27T17:35:18.125Z",
     "hash": "cec490a179c31f43d552b11c07352f16764a9a7075f28ff6f4449a577e9c193b",
     "text": "<|user|> Jelaskan Node.js File System Docs <|assistant|> File system | Node.js v26.15.1 Documentation Skip to content Node.js About this documentation Usage and example Assertion testing Asynchronous context tracking Async hooks Benchmark runner Buffer C++ addons C/C++ addons with Node-API C++ embedder API Child <|eos|>",
     "split": "train",
@@ -650,9 +650,9 @@
     "charCount": 321
   },
   {
-    "id": "dat_08608939907e_my64wair",
-    "createdAt": "2026-12-27T17:40:31.683Z",
-    "updatedAt": "2026-12-27T17:40:31.683Z",
+    "id": "dat_c5e0ac5ff54a_my64pkku",
+    "createdAt": "2026-12-27T17:35:18.126Z",
+    "updatedAt": "2026-12-27T17:35:18.126Z",
     "hash": "52fd1b716c9a847aa2ea1bd801ede395663c724e8d638b0aafdb04e97008bbf9",
     "text": "<|user|> Jelaskan Node.js File System Docs <|assistant|> processes Cluster Command-line options Console Crypto Debugger Deprecated APIs Diagnostics Channel DNS Domain Environment Variables Errors Events File system FFI Globals HTTP HTTP/2 HTTPS Inspector Internationalization Iterable Streams API Modules: CommonJS <|eos|>",
     "split": "train",
@@ -663,9 +663,9 @@
     "charCount": 322
   },
   {
-    "id": "dat_6f894b174407_my64wait",
-    "createdAt": "2026-12-27T17:40:31.685Z",
-    "updatedAt": "2026-12-27T17:40:31.685Z",
+    "id": "dat_dac54938906a_my64pkmo",
+    "createdAt": "2026-12-27T17:35:18.192Z",
+    "updatedAt": "2026-12-27T17:35:18.192Z",
     "hash": "8af2d38d2984beb7be824191ce5a8b2df8d3b669d06b22892e8bdbbd27416112",
     "text": "<|user|> Jelaskan Node.js File System Docs <|assistant|> modules Modules: ECMAScript modules Modules: node:module API Modules: Packages Modules: TypeScript Net OS Path Performance hooks Permissions Process Punycode Query strings Readline REPL Report Single executable applications SQLite Stream String decoder Test <|eos|>",
     "split": "train",
@@ -676,9 +676,9 @@
     "charCount": 322
   },
   {
-    "id": "dat_3ad9321e400f_my64wasz",
-    "createdAt": "2026-12-27T17:40:32.051Z",
-    "updatedAt": "2026-12-27T17:40:32.051Z",
+    "id": "dat_5f818e671a7e_my64pl59",
+    "createdAt": "2026-12-27T17:35:18.861Z",
+    "updatedAt": "2026-12-27T17:35:18.861Z",
     "hash": "9dc79d2590890d94c6798dfd4e1d526cffff092b522b4242159ee1927c239f50",
     "text": "<|user|> Jelaskan MDN HTML Basics <|assistant|> HTML: Creating the content - Learn web development | MDN Skip to main content Skip to search HTML: Creating the content Previous Overview: Your first website Next HTML ( H yper T ext M arkup L anguage) is the code that is used to structure a web page and its <|eos|>",
     "split": "train",
@@ -689,9 +689,9 @@
     "charCount": 314
   },
   {
-    "id": "dat_14300ce7ff5c_my64wat0",
-    "createdAt": "2026-12-27T17:40:32.052Z",
-    "updatedAt": "2026-12-27T17:40:32.052Z",
+    "id": "dat_28ba5b09df12_my64pl5b",
+    "createdAt": "2026-12-27T17:35:18.863Z",
+    "updatedAt": "2026-12-27T17:35:18.863Z",
     "hash": "3852660df6a97ad86ab62674d81efbc35a5d9995bb8781dc86bf2f959233f3ea",
     "text": "<|user|> Jelaskan MDN HTML Basics <|assistant|> content. This article provides a basic understanding of HTML and its functionality, and shows you how to create the basic content for your first website. Prerequisites: Basic familiarity with your computer operating system, the basic software you will use to <|eos|>",
     "split": "train",
@@ -702,9 +702,9 @@
     "charCount": 314
   },
   {
-    "id": "dat_1a0f0a57131f_my64wato",
-    "createdAt": "2026-12-27T17:40:32.076Z",
-    "updatedAt": "2026-12-27T17:40:32.076Z",
+    "id": "dat_0c8f656e4628_my64pl5d",
+    "createdAt": "2026-12-27T17:35:18.865Z",
+    "updatedAt": "2026-12-27T17:35:18.865Z",
     "hash": "25af7009638c9cdfa83954a7b67cb19a61969fd3cf5b28441d67493c874fd4d6",
     "text": "<|user|> Jelaskan MDN HTML Basics <|assistant|> build a website, and file systems. Learning outcomes: The purpose and function of HTML. The basic parts of HTML syntax — opening and closing tags, elements, attributes, head, body. Common HTML elements including paragraphs, headings, images, lists, and links. <|eos|>",
     "split": "train",
@@ -715,9 +715,9 @@
     "charCount": 315
   },
   {
-    "id": "dat_06286e3b3638_my64wb4z",
-    "createdAt": "2026-12-27T17:40:32.483Z",
-    "updatedAt": "2026-12-27T17:40:32.483Z",
+    "id": "dat_c714606584ae_my64plai",
+    "createdAt": "2026-12-27T17:35:19.050Z",
+    "updatedAt": "2026-12-27T17:35:19.050Z",
     "hash": "fc474f28274e04a691ed84c21353bf184f1150d70c79f1a19e0fef80e17b6afa",
     "text": "<|user|> Jelaskan MDN CSS Basics <|assistant|> What is CSS? - Learn web development | MDN Skip to main content Skip to search What is CSS? Overview: CSS styling basics Next CSS (Cascading Style Sheets) allows you to create great-looking web pages, but how does it work under the hood? This article explains <|eos|>",
     "split": "train",
@@ -728,9 +728,9 @@
     "charCount": 314
   },
   {
-    "id": "dat_3635959e1890_my64wb77",
-    "createdAt": "2026-12-27T17:40:32.563Z",
-    "updatedAt": "2026-12-27T17:40:32.563Z",
+    "id": "dat_20e36da55577_my64plaj",
+    "createdAt": "2026-12-27T17:35:19.051Z",
+    "updatedAt": "2026-12-27T17:35:19.051Z",
     "hash": "029a3f97c01bd85aefa64c3555e6f99255fc009901ea33e66e8d8d2515d89ec8",
     "text": "<|user|> Jelaskan MDN CSS Basics <|assistant|> what CSS is, what the basic syntax looks like, and how your browser applies CSS to HTML to style it. Prerequisites: Basic software installed , basic knowledge of working with files , and HTML familiarity (study the Structuring content with HTML module.) <|eos|>",
     "split": "train",
@@ -741,9 +741,9 @@
     "charCount": 308
   },
   {
-    "id": "dat_67dee3ebe297_my64wb7a",
-    "createdAt": "2026-12-27T17:40:32.566Z",
-    "updatedAt": "2026-12-27T17:40:32.566Z",
+    "id": "dat_37856e9e243b_my64plak",
+    "createdAt": "2026-12-27T17:35:19.052Z",
+    "updatedAt": "2026-12-27T17:35:19.052Z",
     "hash": "0f89c1a671a17713aeb7745477c79ca911b3484f6398e69535ab402a8e482ca9",
     "text": "<|user|> Jelaskan MDN CSS Basics <|assistant|> Learning outcomes: The purpose of CSS. That HTML has nothing to do with styling. The concept of default browser styles. What CSS code looks like. How CSS is applied to HTML. Browser default styles In the Structuring content with HTML module, we covered what <|eos|>",
     "split": "train",
@@ -754,9 +754,9 @@
     "charCount": 312
   },
   {
-    "id": "dat_ba6aceca8266_my651sar",
-    "createdAt": "2026-12-27T17:44:48.003Z",
-    "updatedAt": "2026-12-27T17:44:48.003Z",
+    "id": "dat_f67abc21c1f3_my64v43q",
+    "createdAt": "2026-12-27T17:39:36.710Z",
+    "updatedAt": "2026-12-27T17:39:36.710Z",
     "hash": "ec2556a11d51286250b474318d6b144f400705cbec00a075467ced87d38f442f",
     "text": "<|user|> Jelaskan MDN JavaScript Functions <|assistant|> Functions - JavaScript | MDN Skip to main content Skip to search Functions Previous Next Functions are one of the fundamental building blocks in JavaScript. In JavaScript, functions are a set of statements that calculates a value and/or performs a task (which, <|eos|>",
     "split": "train",
@@ -767,9 +767,9 @@
     "charCount": 325
   },
   {
-    "id": "dat_3ad1502aa927_my651sat",
-    "createdAt": "2026-12-27T17:44:48.005Z",
-    "updatedAt": "2026-12-27T17:44:48.005Z",
+    "id": "dat_1da3023a22bc_my64v43r",
+    "createdAt": "2026-12-27T17:39:36.711Z",
+    "updatedAt": "2026-12-27T17:39:36.711Z",
     "hash": "c91745ea1fa072d822d2f50987701af8bb6b62df4c18a287834e0a84731f369a",
     "text": "<|user|> Jelaskan MDN JavaScript Functions <|assistant|> in some languages, would be called a \"procedure\" instead). A function can take zero or more arguments and can return a value to its caller. See also the exhaustive reference chapter about JavaScript functions to get to know the details. Defining functions <|eos|>",
     "split": "train",
@@ -780,9 +780,9 @@
     "charCount": 320
   },
   {
-    "id": "dat_731a4a144a3b_my651sav",
-    "createdAt": "2026-12-27T17:44:48.007Z",
-    "updatedAt": "2026-12-27T17:44:48.007Z",
+    "id": "dat_07ec1e00f22e_my64v442",
+    "createdAt": "2026-12-27T17:39:36.722Z",
+    "updatedAt": "2026-12-27T17:39:36.722Z",
     "hash": "4d176eb2463a048bd4458de9c88b0eb3081f8ee201262438d74bbdd028147ea5",
     "text": "<|user|> Jelaskan MDN JavaScript Functions <|assistant|> Function declarations A function declaration consists of the function keyword, followed by: The name of the function. A list of parameters to the function, enclosed in parentheses and separated by commas. The JavaScript statements that define the function, <|eos|>",
     "split": "train",
@@ -793,9 +793,9 @@
     "charCount": 321
   },
   {
-    "id": "dat_9ac2d2cd50c8_my651sff",
-    "createdAt": "2026-12-27T17:44:48.171Z",
-    "updatedAt": "2026-12-27T17:44:48.171Z",
+    "id": "dat_1b18c73992c2_my64v482",
+    "createdAt": "2026-12-27T17:39:36.866Z",
+    "updatedAt": "2026-12-27T17:39:36.866Z",
     "hash": "86b7bbb76c453712e08125fd3b9767e7313a4ff4524aa14fee85cbdfc9eb788e",
     "text": "<|user|> Jelaskan MDN Canvas 2D Graphics <|assistant|> Basic usage of canvas - Web APIs | MDN Skip to main content Skip to search Basic usage of canvas Previous Next Let's start this tutorial by looking at the <canvas> HTML element itself. At the end of this page, you will know how to set up a canvas 2D context <|eos|>",
     "split": "train",
@@ -806,9 +806,9 @@
     "charCount": 320
   },
   {
-    "id": "dat_f198fd0de4de_my651sfk",
-    "createdAt": "2026-12-27T17:44:48.176Z",
-    "updatedAt": "2026-12-27T17:44:48.176Z",
+    "id": "dat_6a2abc06ae6c_my64v483",
+    "createdAt": "2026-12-27T17:39:36.867Z",
+    "updatedAt": "2026-12-27T17:39:36.867Z",
     "hash": "704e02ae03c46dccaa169205ab6ec3967b16a51f9da73d4142fa25105506eea3",
     "text": "<|user|> Jelaskan MDN Canvas 2D Graphics <|assistant|> and have drawn a first example in your browser. The <canvas> element html <canvas id=\"canvas\" width=\"150\" height=\"150\"></canvas> At first sight a <canvas> looks like the <img> element, with the only clear difference being that it doesn't have the src and alt <|eos|>",
     "split": "train",
@@ -819,9 +819,9 @@
     "charCount": 321
   },
   {
-    "id": "dat_a81ad9b1571e_my651sfn",
-    "createdAt": "2026-12-27T17:44:48.179Z",
-    "updatedAt": "2026-12-27T17:44:48.179Z",
+    "id": "dat_dae223eaac84_my64v485",
+    "createdAt": "2026-12-27T17:39:36.869Z",
+    "updatedAt": "2026-12-27T17:39:36.869Z",
     "hash": "01abd3e193f8cb6cdffedc0080ec603d4f2c8e2d60a1bf62c13ea31ee38d0a06",
     "text": "<|user|> Jelaskan MDN Canvas 2D Graphics <|assistant|> attributes. Indeed, the <canvas> element has only two attributes, width and height . These are both optional and can also be set using DOM properties . When no width and height attributes are specified, the canvas will initially be 300 pixels wide and 150 <|eos|>",
     "split": "train",
@@ -832,9 +832,9 @@
     "charCount": 318
   },
   {
-    "id": "dat_c146d94ef2e8_my651snr",
-    "createdAt": "2026-12-27T17:44:48.471Z",
-    "updatedAt": "2026-12-27T17:44:48.471Z",
+    "id": "dat_fbbcd416a68d_my64v4dz",
+    "createdAt": "2026-12-27T17:39:37.079Z",
+    "updatedAt": "2026-12-27T17:39:37.079Z",
     "hash": "4ceac47ab2a3cbb42545420e8c119985805e1d3a8cd7231e1e55d5bbea2ddeb0",
     "text": "<|user|> Jelaskan MDN SVG Graphics Tutorial <|assistant|> Basic shapes - SVG | MDN Skip to main content Skip to search Basic shapes Previous Next There are several basic shapes used for most SVG drawing. The purpose of these shapes is fairly obvious from their names. Some of the parameters that determine their <|eos|>",
     "split": "train",
@@ -845,9 +845,9 @@
     "charCount": 319
   },
   {
-    "id": "dat_9f3bd316bc3b_my651snt",
-    "createdAt": "2026-12-27T17:44:48.473Z",
-    "updatedAt": "2026-12-27T17:44:48.473Z",
+    "id": "dat_a2cde320961a_my64v4e0",
+    "createdAt": "2026-12-27T17:39:37.080Z",
+    "updatedAt": "2026-12-27T17:39:37.080Z",
     "hash": "c6e01d4e266af9a45ddeb4e6386b5c2c1f06474ca3231322a6bc21d8341dba49",
     "text": "<|user|> Jelaskan MDN SVG Graphics Tutorial <|assistant|> position and size are given, but an element reference would probably contain more accurate and complete descriptions along with other properties that won't be covered in here. However, since they're used in most SVG documents, it's necessary to give them some <|eos|>",
     "split": "train",
@@ -858,9 +858,9 @@
     "charCount": 325
   },
   {
-    "id": "dat_bb5c6db602fc_my651snu",
-    "createdAt": "2026-12-27T17:44:48.474Z",
-    "updatedAt": "2026-12-27T17:44:48.474Z",
+    "id": "dat_838b404e8089_my64v4ee",
+    "createdAt": "2026-12-27T17:39:37.094Z",
+    "updatedAt": "2026-12-27T17:39:37.094Z",
     "hash": "63aa6e6bd8844dbe5667d52933ea7538389027bb3bb42bece7246dd3a7eccc7f",
     "text": "<|user|> Jelaskan MDN SVG Graphics Tutorial <|assistant|> sort of introduction. To insert a shape, you create an element in the document. Different elements correspond to different shapes and take different parameters to describe the size and position of those shapes. Some are slightly redundant in that they can be <|eos|>",
     "split": "train",
@@ -871,9 +871,9 @@
     "charCount": 324
   },
   {
-    "id": "dat_06a403c7097e_my651t1z",
-    "createdAt": "2026-12-27T17:44:48.983Z",
-    "updatedAt": "2026-12-27T17:44:48.983Z",
+    "id": "dat_713afba070cd_my64v5h0",
+    "createdAt": "2026-12-27T17:39:38.484Z",
+    "updatedAt": "2026-12-27T17:39:38.484Z",
     "hash": "16828fc9c1b6446402334230b18a325a1db8e08ed4316178c0867424338f8016",
     "text": "<|user|> Jelaskan Express.js Routing Guide <|assistant|> Routing · Express.js Main menu v5.x v5.x v4.x v5.x v5.x v4.x v3.x (deprecated) Ad Edit on GitHub Routing Routing refers to how an application’s endpoints (URIs) respond to client requests. For an introduction to routing, see Basic routing . You define routing <|eos|>",
     "split": "train",
@@ -884,9 +884,9 @@
     "charCount": 324
   },
   {
-    "id": "dat_313c24ec44a3_my651t21",
-    "createdAt": "2026-12-27T17:44:48.985Z",
-    "updatedAt": "2026-12-27T17:44:48.985Z",
+    "id": "dat_ae86ba375ae1_my64v5h1",
+    "createdAt": "2026-12-27T17:39:38.485Z",
+    "updatedAt": "2026-12-27T17:39:38.485Z",
     "hash": "be5b3b1f6126f611ead3fbac8ca4e2a7d2f245b297c5098d98554e28e0246296",
     "text": "<|user|> Jelaskan Express.js Routing Guide <|assistant|> using methods of the Express app object that correspond to HTTP methods; for example, app.get() to handle GET requests and app.post to handle POST requests. For a full list, see app.METHOD . You can also use app.all() to handle all HTTP methods and app.use() <|eos|>",
     "split": "train",
@@ -897,9 +897,9 @@
     "charCount": 323
   },
   {
-    "id": "dat_1e1534976b34_my651t23",
-    "createdAt": "2026-12-27T17:44:48.987Z",
-    "updatedAt": "2026-12-27T17:44:48.987Z",
+    "id": "dat_d14df443dcae_my64v5h3",
+    "createdAt": "2026-12-27T17:39:38.487Z",
+    "updatedAt": "2026-12-27T17:39:38.487Z",
     "hash": "ee30f19c7a71ad8c808c863a6f94cfe41c17706ff69aa4a2c61dbec4ec57c437",
     "text": "<|user|> Jelaskan Express.js Routing Guide <|assistant|> to specify middleware as the callback function (See Using middleware for details). These routing methods specify a callback function (sometimes called a “handler function”) that Express automatically runs when the application receives a request matching the <|eos|>",
     "split": "train",
@@ -910,9 +910,9 @@
     "charCount": 322
   },
   {
-    "id": "dat_c3d1014a044c_my658hkk",
-    "createdAt": "2026-12-27T17:50:00.692Z",
-    "updatedAt": "2026-12-27T17:50:00.692Z",
+    "id": "dat_85d4d23d91ed_my652pe3",
+    "createdAt": "2026-12-27T17:45:30.891Z",
+    "updatedAt": "2026-12-27T17:45:30.891Z",
     "hash": "76540f7991da258c7c6e6e77ac3132bb9ad6bc9b81c5392bae670146b40aba2e",
     "text": "<|user|> Jelaskan Kotlin Basic Syntax <|assistant|> Basic syntax overview | Kotlin Documentation Basic syntax overview This is a collection of basic syntax elements with examples. At the end of every section, you'll find a link to a detailed description of the related topic. You can also learn all the Kotlin <|eos|>",
     "split": "train",
@@ -923,9 +923,9 @@
     "charCount": 317
   },
   {
-    "id": "dat_5938831dc8d1_my658hkm",
-    "createdAt": "2026-12-27T17:50:00.694Z",
-    "updatedAt": "2026-12-27T17:50:00.694Z",
+    "id": "dat_ae428dc79c92_my652pe6",
+    "createdAt": "2026-12-27T17:45:30.894Z",
+    "updatedAt": "2026-12-27T17:45:30.894Z",
     "hash": "13e319a6d9073ba311c8711798923f7c4ca19878afb0745c01dbb6410235517d",
     "text": "<|user|> Jelaskan Kotlin Basic Syntax <|assistant|> essentials with the free Kotlin Core track by JetBrains Academy. Package definition and imports Package specification should be at the top of the source file: package my.demo import kotlin.text.* // ... It is not required to match directories and packages: <|eos|>",
     "split": "train",
@@ -936,9 +936,9 @@
     "charCount": 316
   },
   {
-    "id": "dat_587fff21b1bb_my658hko",
-    "createdAt": "2026-12-27T17:50:00.696Z",
-    "updatedAt": "2026-12-27T17:50:00.696Z",
+    "id": "dat_8e5f29995ffc_my652peb",
+    "createdAt": "2026-12-27T17:45:30.899Z",
+    "updatedAt": "2026-12-27T17:45:30.899Z",
     "hash": "fe078b9d68b4ed3b876b3ce3942daa2011ca37aa0a2f72ed06e217f2ed08a397",
     "text": "<|user|> Jelaskan Kotlin Basic Syntax <|assistant|> source files can be placed arbitrarily in the file system. See Packages . Program entry point An entry point of a Kotlin application is the main function: fun main() { println(&quot;Hello world!&quot;) } Another form of main accepts a variable number of String <|eos|>",
     "split": "train",
@@ -949,9 +949,9 @@
     "charCount": 320
   },
   {
-    "id": "dat_faf01cec1c81_my658i4w",
-    "createdAt": "2026-12-27T17:50:01.424Z",
-    "updatedAt": "2026-12-27T17:50:01.424Z",
+    "id": "dat_bf6615228b51_my652pwr",
+    "createdAt": "2026-12-27T17:45:31.563Z",
+    "updatedAt": "2026-12-27T17:45:31.563Z",
     "hash": "b69a21e2749870d80aaa62868988186f7fec91aa85cebb002114c60b62d7cac4",
     "text": "<|user|> Jelaskan Python Control Flow Tutorial <|assistant|> 4. More Control Flow Tools &#8212; Python 3.15.3 documentation Navigation index modules | next | previous | Python &#187; 3.15.3 documentation &#187; The Python Tutorial &#187; 4. More Control Flow Tools | Theme Auto Light Dark | 4. More Control Flow Tools ¶ <|eos|>",
     "split": "train",
@@ -962,9 +962,9 @@
     "charCount": 327
   },
   {
-    "id": "dat_42f7bfe2caa1_my658i51",
-    "createdAt": "2026-12-27T17:50:01.429Z",
-    "updatedAt": "2026-12-27T17:50:01.429Z",
+    "id": "dat_550570fad301_my652pwt",
+    "createdAt": "2026-12-27T17:45:31.565Z",
+    "updatedAt": "2026-12-27T17:45:31.565Z",
     "hash": "0d4fdf472387ce83f901aa544b7b2d29fd3b8ae799857cafc2ad9d95785d6962",
     "text": "<|user|> Jelaskan Python Control Flow Tutorial <|assistant|> As well as the while statement just introduced, Python uses a few more that we will encounter in this chapter. 4.1. if Statements ¶ Perhaps the most well-known statement type is the if statement. For example: >>> x = int ( input ( \"Please enter an integer: \" <|eos|>",
     "split": "train",
@@ -975,9 +975,9 @@
     "charCount": 327
   },
   {
-    "id": "dat_fd398079ea20_my658i55",
-    "createdAt": "2026-12-27T17:50:01.433Z",
-    "updatedAt": "2026-12-27T17:50:01.433Z",
+    "id": "dat_26675abb0b7f_my652pwu",
+    "createdAt": "2026-12-27T17:45:31.566Z",
+    "updatedAt": "2026-12-27T17:45:31.566Z",
     "hash": "afd5fb41b3fe267102eb928545b862e5b8038a98a1a93e6d93b7f8b40a9a9d0f",
     "text": "<|user|> Jelaskan Python Control Flow Tutorial <|assistant|> )) Please enter an integer: 42 >>> if x < 0 : ... x = 0 ... print ( 'Negative changed to zero' ) ... elif x == 0 : ... print ( 'Zero' ) ... elif x == 1 : ... print ( 'Single' ) ... else : ... print ( 'More' ) ... More There can be zero or more elif parts, and <|eos|>",
     "split": "train",
@@ -988,9 +988,9 @@
     "charCount": 328
   },
   {
-    "id": "dat_f6cffa360234_my658ico",
-    "createdAt": "2026-12-27T17:50:01.704Z",
-    "updatedAt": "2026-12-27T17:50:01.704Z",
+    "id": "dat_4adf1798c9fb_my652pz9",
+    "createdAt": "2026-12-27T17:45:31.653Z",
+    "updatedAt": "2026-12-27T17:45:31.653Z",
     "hash": "3f41c916c667ab1b65f6437529bd0797b8d961a2c7f0b2a27dda66bb2ed05bcf",
     "text": "<|user|> Jelaskan Python Strings & Intro <|assistant|> 3. An Informal Introduction to Python &#8212; Python 3.15.3 documentation Navigation index modules | next | previous | Python &#187; 3.15.3 documentation &#187; The Python Tutorial &#187; 3. An Informal Introduction to Python | Theme Auto Light Dark | 3. An <|eos|>",
     "split": "train",
@@ -1001,9 +1001,9 @@
     "charCount": 320
   },
   {
-    "id": "dat_66594b5899d0_my658icr",
-    "createdAt": "2026-12-27T17:50:01.707Z",
-    "updatedAt": "2026-12-27T17:50:01.707Z",
+    "id": "dat_d528200fbc55_my652pzc",
+    "createdAt": "2026-12-27T17:45:31.656Z",
+    "updatedAt": "2026-12-27T17:45:31.656Z",
     "hash": "7758a529d2b657ff89b679310db76b58a80e36c9aaa99797d5a6bb8bd4c22549",
     "text": "<|user|> Jelaskan Python Strings & Intro <|assistant|> Informal Introduction to Python ¶ In the following examples, input and output are distinguished by the presence or absence of prompts ( >>> and … ): to repeat the example, you must type everything after the prompt, when the prompt appears; lines that do not <|eos|>",
     "split": "train",
@@ -1014,9 +1014,9 @@
     "charCount": 320
   },
   {
-    "id": "dat_baf68a247e55_my658icu",
-    "createdAt": "2026-12-27T17:50:01.710Z",
-    "updatedAt": "2026-12-27T17:50:01.710Z",
+    "id": "dat_6d0e412f29f8_my652pzg",
+    "createdAt": "2026-12-27T17:45:31.660Z",
+    "updatedAt": "2026-12-27T17:45:31.660Z",
     "hash": "b847f468cb1be8e5d6c37c824dceeb197048f630722270411cdd80cea257a23e",
     "text": "<|user|> Jelaskan Python Strings & Intro <|assistant|> begin with a prompt are output from the interpreter. Note that a secondary prompt on a line by itself in an example means you must type a blank line; this is used to end a multi-line command. You can use the “Copy” button (it appears in the upper-right corner <|eos|>",
     "split": "train",
@@ -1027,9 +1027,9 @@
     "charCount": 322
   },
   {
-    "id": "dat_3c6076bf16d5_my658lmu",
-    "createdAt": "2026-12-27T17:50:05.958Z",
-    "updatedAt": "2026-12-27T17:50:05.958Z",
+    "id": "dat_5266faed1081_my652rtn",
+    "createdAt": "2026-12-27T17:45:34.043Z",
+    "updatedAt": "2026-12-27T17:45:34.043Z",
     "hash": "12115af303472a5cc938c63b7030a7a3aa1ecdd73a0ecb43ab6511e713cbe0fa",
     "text": "<|user|> Jelaskan FFmpeg Video Rendering Guide <|assistant|> ffmpeg Documentation Table of Contents 1 Synopsis 2 Description 3 Detailed description 3.1 Streamcopy 3.2 Transcoding 3.3 Filtering 3.3.1 Simple filtergraphs 3.3.2 Complex filtergraphs 3.4 Loopback decoders 4 Stream selection 4.1 Description 4.1.1 Automatic <|eos|>",
     "split": "train",
@@ -1040,9 +1040,9 @@
     "charCount": 326
   },
   {
-    "id": "dat_17cab70bdb59_my658lmv",
-    "createdAt": "2026-12-27T17:50:05.959Z",
-    "updatedAt": "2026-12-27T17:50:05.959Z",
+    "id": "dat_01fd30790386_my652rtp",
+    "createdAt": "2026-12-27T17:45:34.045Z",
+    "updatedAt": "2026-12-27T17:45:34.045Z",
     "hash": "cbb51ae4df24868dd8ff06b7eae98c251e3cc706502defe27e2a1f925780b783",
     "text": "<|user|> Jelaskan FFmpeg Video Rendering Guide <|assistant|> stream selection 4.1.2 Manual stream selection 4.1.3 Complex filtergraphs 4.1.4 Stream handling 4.2 Examples 5 Options 5.1 Stream specifiers 5.2 Generic options 5.3 AVOptions 5.4 Main options 5.5 Video Options 5.6 Advanced Video options 5.7 Audio Options 5.8 <|eos|>",
     "split": "train",
@@ -1053,9 +1053,9 @@
     "charCount": 327
   },
   {
-    "id": "dat_0b25e9e07b56_my658lmz",
-    "createdAt": "2026-12-27T17:50:05.963Z",
-    "updatedAt": "2026-12-27T17:50:05.963Z",
+    "id": "dat_242292df7580_my652rtq",
+    "createdAt": "2026-12-27T17:45:34.046Z",
+    "updatedAt": "2026-12-27T17:45:34.046Z",
     "hash": "ed9c71354e8019f86b798470cecb9f37970ba94eedef606b1a2526cef3960413",
     "text": "<|user|> Jelaskan FFmpeg Video Rendering Guide <|assistant|> Advanced Audio options 5.9 Subtitle options 5.10 Advanced Subtitle options 5.11 Advanced options 5.12 Preset files 5.12.1 ffpreset files 5.12.2 avpreset files 5.13 vstats file format 6 Examples 6.1 Video and Audio grabbing 6.2 X11 grabbing 6.3 Video and Audio <|eos|>",
     "split": "train",
@@ -1066,9 +1066,9 @@
     "charCount": 328
   },
   {
-    "id": "dat_32c4757a9153_my65g5pa",
-    "createdAt": "2026-12-27T17:55:58.558Z",
-    "updatedAt": "2026-12-27T17:55:58.558Z",
+    "id": "dat_b94d65d324fe_my659jj0",
+    "createdAt": "2026-12-27T17:50:49.884Z",
+    "updatedAt": "2026-12-27T17:50:49.884Z",
     "hash": "2375b509bbf71b8f44241faf4174024a5b6e529304860fb6d4df4fb8a19086dc",
     "text": "<|user|> Jelaskan Pro Git Branching Basics <|assistant|> Git - Branches in a Nutshell Chapters ▾ 1. Getting Started 1.1 About Version Control 1.2 A Short History of Git 1.3 What is Git? 1.4 The Command Line 1.5 Installing Git 1.6 First-Time Git Setup 1.7 Getting Help 1.8 Summary 2. Git Basics 2.1 Getting a Git <|eos|>",
     "split": "train",
@@ -1079,9 +1079,9 @@
     "charCount": 319
   },
   {
-    "id": "dat_75f2b9ca5b72_my65g5qx",
-    "createdAt": "2026-12-27T17:55:58.617Z",
-    "updatedAt": "2026-12-27T17:55:58.617Z",
+    "id": "dat_61dd78efdc0b_my659jj5",
+    "createdAt": "2026-12-27T17:50:49.889Z",
+    "updatedAt": "2026-12-27T17:50:49.889Z",
     "hash": "c00f47876bec7978fbac1e3e0db3b48a9341a999ad55380fb4abba015ea6d609",
     "text": "<|user|> Jelaskan Pro Git Branching Basics <|assistant|> Repository 2.2 Recording Changes to the Repository 2.3 Viewing the Commit History 2.4 Undoing Things 2.5 Working with Remotes 2.6 Tagging 2.7 Git Aliases 2.8 Summary 3. Git Branching 3.1 Branches in a Nutshell 3.2 Basic Branching and Merging 3.3 Branch <|eos|>",
     "split": "train",
@@ -1092,9 +1092,9 @@
     "charCount": 317
   },
   {
-    "id": "dat_27aaf2311a27_my65g5qz",
-    "createdAt": "2026-12-27T17:55:58.619Z",
-    "updatedAt": "2026-12-27T17:55:58.619Z",
+    "id": "dat_642d826e8c78_my659jl1",
+    "createdAt": "2026-12-27T17:50:49.957Z",
+    "updatedAt": "2026-12-27T17:50:49.957Z",
     "hash": "c47cfe535e0bdea10a7d2a95f32e85d96098877acf27dd91f4bcde1f893b7f91",
     "text": "<|user|> Jelaskan Pro Git Branching Basics <|assistant|> Management 3.4 Branching Workflows 3.5 Remote Branches 3.6 Rebasing 3.7 Summary 4. Git on the Server 4.1 The Protocols 4.2 Getting Git on a Server 4.3 Generating Your SSH Public Key 4.4 Setting Up the Server 4.5 Git Daemon 4.6 Smart HTTP 4.7 GitWeb 4.8 GitLab <|eos|>",
     "split": "train",
