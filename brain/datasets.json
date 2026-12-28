@@ -77114,5 +77114,83 @@
     "source": "gh-auto-srbhr-resume-matcher",
     "license": "Apache-2.0",
     "charCount": 324
+  },
+  {
+    "id": "dat_c306279de7f0_my7oemyd",
+    "createdAt": "2026-12-28T19:34:26.485Z",
+    "updatedAt": "2026-12-28T19:34:26.485Z",
+    "hash": "8102b64df375480d98ffc4d197e51203a4ff4b63d6b3a6b91268bdbd3de117e6",
+    "text": "<|user|> Jelaskan konsep VD-Infos (kotlin) <|assistant|> VD Infos Device method debugger. Read every device value through every method that can read it, and line them up so you can compare. Releases · Wiki · User guide · AI agents · Export format · Architecture · Catalog · Changelog · XDA thread > **Languages:** <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-vd171-vd-infos",
+    "license": "AGPL-3.0",
+    "charCount": 321
+  },
+  {
+    "id": "dat_59ad27b0376a_my7oen3w",
+    "createdAt": "2026-12-28T19:34:26.684Z",
+    "updatedAt": "2026-12-28T19:34:26.684Z",
+    "hash": "fee3159bac8ee45cdcece97b7f2c040c6870a2e51a3258c5d0a278e21236ea30",
+    "text": "<|user|> Jelaskan konsep VD-Infos (kotlin) <|assistant|> English · العربية · Čeština · Deutsch · Español · فارسی · Français · हिन्दी · Bahasa Indonesia · Italiano · 日本語 · 한국어 · Nederlands · Polski · Português · Русский · Svenska · ไทย · Türkçe · Українська · Tiếng Việt · 中文 --- Android is a super powerful and <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-vd171-vd-infos",
+    "license": "AGPL-3.0",
+    "charCount": 318
+  },
+  {
+    "id": "dat_7008aa9bd8a0_my7oen9u",
+    "createdAt": "2026-12-28T19:34:26.898Z",
+    "updatedAt": "2026-12-28T19:34:26.898Z",
+    "hash": "0f3997ca2b66f11adf5c504e4f582622390bc94295a2952c1c8c8167a6dddd44",
+    "text": "<|user|> Jelaskan konsep VD-Infos (kotlin) <|assistant|> versatile operating system, what nobody tells you is that all your personal details and confidential information are available to every application you install, and protecting yourself against these invasions of privacy is an obligation. VD Infos shows you an <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-vd171-vd-infos",
+    "license": "AGPL-3.0",
+    "charCount": 324
+  },
+  {
+    "id": "dat_1ca05ef83ab0_my7oenkq",
+    "createdAt": "2026-12-28T19:34:27.290Z",
+    "updatedAt": "2026-12-28T19:34:27.290Z",
+    "hash": "c3005d81a005510355b082ccfb97d4742bf91abb100a58172b5bebfea24a96a8",
+    "text": "<|user|> Jelaskan konsep VD-Infos (kotlin) <|assistant|> example of what can be captured from your device, and it does so as a *method debugger*: for each piece of information it reads the value through **every method that can read it**: framework APIs, native interfaces, shell commands, system managers, content <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-vd171-vd-infos",
+    "license": "AGPL-3.0",
+    "charCount": 321
+  },
+  {
+    "id": "dat_2243f45af57d_my7oenvd",
+    "createdAt": "2026-12-28T19:34:27.673Z",
+    "updatedAt": "2026-12-28T19:34:27.673Z",
+    "hash": "2bae83c0ac2c0edddb9031de06e89312c780a16f630a38a10425f8bdfbf51d66",
+    "text": "<|user|> Jelaskan konsep VD-Infos (kotlin) <|assistant|> providers, files, syscalls, and hardware key attestation (TEE), and lines them up so you can compare. When one reading disagrees with the others, something in between is rewriting that surface: a hooking framework, a spoofer, a resolver shim. **NO INFORMATION <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-vd171-vd-infos",
+    "license": "AGPL-3.0",
+    "charCount": 324
+  },
+  {
+    "id": "dat_420ef0df5c5d_my7oenzz",
+    "createdAt": "2026-12-28T19:34:27.839Z",
+    "updatedAt": "2026-12-28T19:34:27.839Z",
+    "hash": "060fa8e3f71a721ada2349e09da47092faeee4e2217343bf22b7359bd4873a8a",
+    "text": "<|user|> Jelaskan konsep VD-Infos (kotlin) <|assistant|> IS STORED, SENT OR TRANSMITTED TO ANY FILE¹ OR SERVER**: everything runs on-device, identity-bearing values are masked until you reveal them, and a report only leaves the device when you explicitly share or save it, if you want, block internet access with a <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-vd171-vd-infos",
+    "license": "AGPL-3.0",
+    "charCount": 322
   }
 ]
