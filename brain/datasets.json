@@ -81053,5 +81053,83 @@
     "source": "gh-auto-openmontageinc-openmontage",
     "license": "AGPL-3.0",
     "charCount": 326
+  },
+  {
+    "id": "dat_865924a1e449_my7qqu1s",
+    "createdAt": "2026-12-28T20:39:54.784Z",
+    "updatedAt": "2026-12-28T20:39:54.784Z",
+    "hash": "56e758542f71cf33d60f475fe6ab48b0fe3b4dfbac688efd909f66fc43aebc63",
+    "text": "<|user|> Jelaskan konsep mlt (ffmpeg) <|assistant|> MLT FRAMEWORK MLT is a LGPL multimedia framework designed for video editing. This document provides a quick reference for the minimal configuration, build and installation of MLT. See the `docs/` directory for usage details. See the website for development <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-mltframework-mlt",
+    "license": "LGPL-2.1",
+    "charCount": 316
+  },
+  {
+    "id": "dat_5483bcc62345_my7qqub8",
+    "createdAt": "2026-12-28T20:39:55.124Z",
+    "updatedAt": "2026-12-28T20:39:55.124Z",
+    "hash": "f140304bf36b0d290e077d0b7a5ef119c8eaa9861108c90540927b6a62d75985",
+    "text": "<|user|> Jelaskan konsep mlt (ffmpeg) <|assistant|> details and a contributing guide. --- Development Environment (Dev Container) This repository provides a standardized development environment using the Development Containers specification. It is compatible with **VS Code**, **CLion**, **DevPod**, and other <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-mltframework-mlt",
+    "license": "LGPL-2.1",
+    "charCount": 317
+  },
+  {
+    "id": "dat_d218ea008ff8_my7qqup2",
+    "createdAt": "2026-12-28T20:39:55.622Z",
+    "updatedAt": "2026-12-28T20:39:55.623Z",
+    "hash": "841f0db2beeebf64b6d10a0123c34ac964bb654400350cfab40e300a55f0fd38",
+    "text": "<|user|> Jelaskan konsep mlt (ffmpeg) <|assistant|> IDEs supporting the `.devcontainer` standard. Prerequisites - Docker (or Podman) - An IDE with Dev Container support. Hardware Acceleration and Audio Support By default, the container runs in **Restricted Mode** (secure/headless). In this mode: * Audio is <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-mltframework-mlt",
+    "license": "LGPL-2.1",
+    "charCount": 315
+  },
+  {
+    "id": "dat_2f822cde8aed_my7qquxs",
+    "createdAt": "2026-12-28T20:39:55.936Z",
+    "updatedAt": "2026-12-28T20:39:55.936Z",
+    "hash": "53754e940d54f81af69dd6265215745a46214bc763680f6839ec1d52c572046f",
+    "text": "<|user|> Jelaskan konsep mlt (ffmpeg) <|assistant|> routed to a `dummy` driver (no sound). * GPU access might be limited to software rendering. Enabling Real Hardware Access To enable **Full GPU Acceleration (DRI)** and **Physical Audio (ALSA/PulseAudio/PipeWire)**, follow these steps: 1. **Modify <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-mltframework-mlt",
+    "license": "LGPL-2.1",
+    "charCount": 306
+  },
+  {
+    "id": "dat_b8f13c0898ba_my7qqv4w",
+    "createdAt": "2026-12-28T20:39:56.192Z",
+    "updatedAt": "2026-12-28T20:39:56.192Z",
+    "hash": "5a6bba77c558dfb3a4dfe17d7f45f3f49b31e6826f5045108780e9c798a59895",
+    "text": "<|user|> Jelaskan konsep mlt (ffmpeg) <|assistant|> `devcontainer.json`**: Uncomment the following lines inside the `runArgs` array: ```json \"--ipc=host\", \"--privileged\" ``` * **What this does**: `--ipc=host` allows shared memory access for high-performance video frames, and `--privileged` grants the container <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-mltframework-mlt",
+    "license": "LGPL-2.1",
+    "charCount": 319
+  },
+  {
+    "id": "dat_5356520499f2_my7qqvdt",
+    "createdAt": "2026-12-28T20:39:56.513Z",
+    "updatedAt": "2026-12-28T20:39:56.513Z",
+    "hash": "07ca074ae9f0cc4a35e6a02c334699d6f7f38f8c2026208aa1bcee493b60f7c8",
+    "text": "<|user|> Jelaskan konsep mlt (ffmpeg) <|assistant|> direct access to host devices (GPU nodes and Sound Cards). 2. **Trigger a Rebuild**: Changes to `runArgs` require a container recreation. * In VS Code: Run the command `Dev Containers: Rebuild Container`. * In CLion: Select `Restart and Rebuild Container`. 3. <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-mltframework-mlt",
+    "license": "LGPL-2.1",
+    "charCount": 319
   }
 ]
