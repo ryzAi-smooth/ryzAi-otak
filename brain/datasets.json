@@ -53051,5 +53051,31 @@
     "source": "gh-auto-moonio23-universal-audio-la-2a-classic",
     "license": "NOASSERTION",
     "charCount": 345
+  },
+  {
+    "id": "dat_cc80be8dcf07_my7a0l33",
+    "createdAt": "2026-12-28T12:51:36.255Z",
+    "updatedAt": "2026-12-28T12:51:36.255Z",
+    "hash": "0544b334711c0ff3891dc0aaa21513397f808f0a827f54038de4d9e640fa60e7",
+    "text": "<|user|> Jelaskan konsep leetcode-the-hard-way (python) <|assistant|> LeetCode is a platform that offers a collection of coding problems and challenges that are designed to help developers improve their skills in data structures and algorithms. Initially, this project was created for my own personal education, however now it is <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-wingkwong-leetcode-the-hard-way",
+    "license": "MIT",
+    "charCount": 337
+  },
+  {
+    "id": "dat_ad8121973570_my7a0lbt",
+    "createdAt": "2026-12-28T12:51:36.569Z",
+    "updatedAt": "2026-12-28T12:51:36.569Z",
+    "hash": "a67e6fcc709cb75533da77481c9dee7a0fd7b0c7fe2e61f4bde4da7b18b8fbfa",
+    "text": "<|user|> Jelaskan konsep leetcode-the-hard-way (python) <|assistant|> publicly available and open for anyone to use. Contributions are welcome. Please see CONTRIBUTING.md. Discord Community: https://discord.com/invite/Nqm4jJcyBf License This project is licensed under the MIT <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-wingkwong-leetcode-the-hard-way",
+    "license": "MIT",
+    "charCount": 283
   }
 ]
