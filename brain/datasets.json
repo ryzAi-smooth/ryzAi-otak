@@ -59473,5 +59473,83 @@
     "source": "gh-auto-owox-owox-data-marts",
     "license": "NOASSERTION",
     "charCount": 326
+  },
+  {
+    "id": "dat_58103341c3d0_my7cyl4g",
+    "createdAt": "2026-12-28T14:14:01.840Z",
+    "updatedAt": "2026-12-28T14:14:01.840Z",
+    "hash": "f0890b499d75f219bdd7cdff8e5d7a8ced3fc04bb04193152f0a70b6c00595ee",
+    "text": "<|user|> Jelaskan konsep ninebot-tft-miui-firmware (dashboard) <|assistant|> 九号 TFT 2.5.15「米系」仪表主题固件 > **Ninebot TFT 2.5.15 · MIUI-Style Dashboard Theme Firmware** > > 平台：**BES2003**（Cortex-M33 AP + 双核 Cortex-A7，NuttX + LVGL） > 适用设备：九号（Segway-Ninebot）电动两轮车 **TFT 彩色仪表** 系列 > 仓库内容：米系固件 · 主题资源包 · 安卓刷写工具 · 界面预览 --- 📌 置顶：开源 NTM 动态主题制作工具 > <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-ampm801031-ux-ninebot-tft-miui-firmware",
+    "license": "open-source",
+    "charCount": 344
+  },
+  {
+    "id": "dat_125d8e1f2763_my7cylb0",
+    "createdAt": "2026-12-28T14:14:02.076Z",
+    "updatedAt": "2026-12-28T14:14:02.077Z",
+    "hash": "e54c1c4c6ae3782c2f76a43ed46ac92763801f52f0d1d67f795fa390dd12f033",
+    "text": "<|user|> Jelaskan konsep ninebot-tft-miui-firmware (dashboard) <|assistant|> **工具仓库**：**shaun071212-cell/MiOS-NTM-Theme-Design**（含网页原型模板、`ntm_sdk.py` 打包器与 `ntm_preview.py` 离线预览对拍工具） - **致谢**：特别感谢 **@shaun071212-cell** 协助制作并开源本套 NTM 动态主题制作工具链。 - **关于 `spec` 规范的声明**：该仓库内的 `spec/` 设计与动效规范**仅供参考，均为本人（`ampm801031-ux`）个人意见，与工具作者无关**。如果觉得 <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-ampm801031-ux-ninebot-tft-miui-firmware",
+    "license": "open-source",
+    "charCount": 341
+  },
+  {
+    "id": "dat_60fd3c303665_my7cylgp",
+    "createdAt": "2026-12-28T14:14:02.281Z",
+    "updatedAt": "2026-12-28T14:14:02.282Z",
+    "hash": "d67c4b26108556a411a5150d77cdbfcaa2d49837ee3d6cd06c751ee25d34349f",
+    "text": "<|user|> Jelaskan konsep ninebot-tft-miui-firmware (dashboard) <|assistant|> `spec` 规范不够合适或过于束缚，可自行删去相关规范部分，**仅保留核心的主题制作、打包与预览工作流**即可。 - **AI 制作推荐**：推荐使用 **Agent Harness**（支持本地文件读写、终端执行构建校验与截图预览闭环的智能体环境/CLI）搭配目前效果较好的**三大家旗舰 AI（ryzAi / ryzAi·ryzAi / ryzAi）**来跑完整套主题制作工作流。 - **实战参考主题（KTM 赛道 · 大数字）**：制作主题时可以直接参考本仓库内的 <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-ampm801031-ux-ninebot-tft-miui-firmware",
+    "license": "open-source",
+    "charCount": 322
+  },
+  {
+    "id": "dat_169f286ea5e2_my7cylnh",
+    "createdAt": "2026-12-28T14:14:02.525Z",
+    "updatedAt": "2026-12-28T14:14:02.525Z",
+    "hash": "770fae429f8f94650653d872a92d1b46460a435e77a01b5417ba5899560558a5",
+    "text": "<|user|> Jelaskan konsep ninebot-tft-miui-firmware (dashboard) <|assistant|> **`themes/ktm_track_big/`**（源码路径：`themes/ktm_track_big/`，内含网页原型 `index.html`、`build_ktm_track_big.py` 编译脚本、字体、验证报告与成品 `ktm_track_big.ntm`）。这个主题就是通过上述工作流**直接把设计文件丢进去**做的：**10 分钟**就做完了初版原型，小调了 **2 版**、微调了 **4～5 版**之后生成主题文件，再经实机测试调整了 **2～3 次**就复刻完了——在此感谢 **王ly** <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-ampm801031-ux-ninebot-tft-miui-firmware",
+    "license": "open-source",
+    "charCount": 344
+  },
+  {
+    "id": "dat_03780e4909f7_my7cylp6",
+    "createdAt": "2026-12-28T14:14:02.586Z",
+    "updatedAt": "2026-12-28T14:14:02.587Z",
+    "hash": "afa6a40702b5925c2418e146fb1e4ef5db8c7aacbf31607dc419cb950cfd931a",
+    "text": "<|user|> Jelaskan konsep ninebot-tft-miui-firmware (dashboard) <|assistant|> 开源的设计文件！ --- 🎨 社区第三方主题分享 > 说明：以下主题均由**社区其他开发者独立制作并开源分享**（非本仓库作者制作），欢迎前往对应作者的 GitHub 仓库查看详情、下载 `.ntm` 主题包并点 Star 支持！ | 主题名 | 主题预览 | 作者 | 作者 GitHub | :--: :-- | | **鸣潮 · 爱弥斯（星海唱片）** `huoranxuanyuan` | @huoranxuanyuan · 主题仓库 | | **鸣潮 · 爱弥斯（隧者装甲）** <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-ampm801031-ux-ninebot-tft-miui-firmware",
+    "license": "open-source",
+    "charCount": 330
+  },
+  {
+    "id": "dat_dc1811399953_my7cym2i",
+    "createdAt": "2026-12-28T14:14:03.066Z",
+    "updatedAt": "2026-12-28T14:14:03.066Z",
+    "hash": "af0ab04001733c732b973b3d145203b2239f090cdd5aab8f19751ae2c169a91b",
+    "text": "<|user|> Jelaskan konsep ninebot-tft-miui-firmware (dashboard) <|assistant|> `huoranxuanyuan` | @huoranxuanyuan · 主题仓库 | | **EVA · 五档座舱（预览版）** `SilenceXSJ` | @SilenceXSJ · 主题仓库 | --- 一、更新记录 2026-12-28 - v1.7.1 固件、刷写工具（智能续航 v2 / 跳过开机动画 / 长按滚轮快捷键）与主题升级 - **智能续航 v2：电池安时锚定 · 长期稳态电耗与冬夏温降解耦（`miosflasher v1.7.1` 卡片 4「智能续航 v2」面板）**：支持通过 Wi-Fi <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-ampm801031-ux-ninebot-tft-miui-firmware",
+    "license": "open-source",
+    "charCount": 344
   }
 ]
