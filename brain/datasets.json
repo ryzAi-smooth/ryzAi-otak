@@ -92181,5 +92181,83 @@
     "source": "gh-auto-mawmawmawm-temp-range-card",
     "license": "MIT",
     "charCount": 325
+  },
+  {
+    "id": "dat_c27470dffeca_my7x8txs",
+    "createdAt": "2026-12-28T23:41:52.145Z",
+    "updatedAt": "2026-12-28T23:41:52.145Z",
+    "hash": "35282b59f34c5ce494853dc0579c9fbbddccfb924d3e309a1dbd5bd569fba999",
+    "text": "<|user|> Jelaskan konsep gridstack.js (dashboard) <|assistant|> gridstack.js Mobile-friendly modern pure Typescript library (no external dependencies) for dashboard layout and creation. Making a drag-and-drop, multi-column responsive dashboard has never been easier. Has multiple bindings and works great with Angular <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-gridstack-gridstack-js",
+    "license": "MIT",
+    "charCount": 325
+  },
+  {
+    "id": "dat_863e5724aac8_my7x8u9u",
+    "createdAt": "2026-12-28T23:41:52.578Z",
+    "updatedAt": "2026-12-28T23:41:52.578Z",
+    "hash": "20f7a710bd9fe4edd85033b63d8794bb3dd613fed1bd338628a7cd1ad2656166",
+    "text": "<|user|> Jelaskan konsep gridstack.js (dashboard) <|assistant|> (included), React (included), Vue (included), Knockout.js, Ember and others (see frameworks section). Inspired by no-longer maintained gridster, built with love. Check http://gridstackjs.com and these demos. If you find this lib useful, please donate PayPal <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-gridstack-gridstack-js",
+    "license": "MIT",
+    "charCount": 329
+  },
+  {
+    "id": "dat_263d1d4aa302_my7x8uf6",
+    "createdAt": "2026-12-28T23:41:52.770Z",
+    "updatedAt": "2026-12-28T23:41:52.770Z",
+    "hash": "d0bcba55b638f046767a176bd585eb3a699f32b4902d63967c118e79e275f636",
+    "text": "<|user|> Jelaskan konsep gridstack.js (dashboard) <|assistant|> (use **“send to a friend”** to avoid 3% fee) or Venmo (adumesny) and help support it! Join us on Slack: https://gridstackjs.slack.com **Table of Contents** *generated with DocToc* - Demo and API Documentation - Usage - Install - Include - Basic usage - <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-gridstack-gridstack-js",
+    "license": "MIT",
+    "charCount": 324
+  },
+  {
+    "id": "dat_c0258b11e6e9_my7x8uo9",
+    "createdAt": "2026-12-28T23:41:53.097Z",
+    "updatedAt": "2026-12-28T23:41:53.097Z",
+    "hash": "4ab281aa718e2664b28a503fb071b998dd769b404599e4b608300a19e07d7ee9",
+    "text": "<|user|> Jelaskan konsep gridstack.js (dashboard) <|assistant|> Requirements - Specific frameworks - Extend Library - Extend Engine - Change grid columns - Custom columns CSS (OLD, not needed with v12+) - Override resizable/draggable options - Touch devices support - Printing Support - Migrating - Migrating to v0.6 - <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-gridstack-gridstack-js",
+    "license": "MIT",
+    "charCount": 326
+  },
+  {
+    "id": "dat_497f26f2823c_my7x8v00",
+    "createdAt": "2026-12-28T23:41:53.520Z",
+    "updatedAt": "2026-12-28T23:41:53.520Z",
+    "hash": "e50718250c09f306d67675b9191146c0e4d3bf4c775d7f517bbc92b99e63bbf8",
+    "text": "<|user|> Jelaskan konsep gridstack.js (dashboard) <|assistant|> Migrating to v1 - Migrating to v2 - Migrating to v3 - Migrating to v4 - Migrating to v5 - Migrating to v6 - Migrating to v7 - Migrating to v8 - Migrating to v9 - Migrating to v10 - Migrating to v11 - Migrating to v12 - Migrating to v13 - Migrating to v14 - <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-gridstack-gridstack-js",
+    "license": "MIT",
+    "charCount": 328
+  },
+  {
+    "id": "dat_b28fd4b29e17_my7x8v7d",
+    "createdAt": "2026-12-28T23:41:53.785Z",
+    "updatedAt": "2026-12-28T23:41:53.785Z",
+    "hash": "9c653bde13746ba731ad335b423c9bff74fbd458962e43b1921861d56f35a025",
+    "text": "<|user|> Jelaskan konsep gridstack.js (dashboard) <|assistant|> jQuery Application - Changes - Usage Trend - The Team Demo and API Documentation Please visit http://gridstackjs.com and these demos. Complete API documentation: HTML for the latest release, or markdown for this branch (regenerated with the code, so it also <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-gridstack-gridstack-js",
+    "license": "MIT",
+    "charCount": 329
   }
 ]
