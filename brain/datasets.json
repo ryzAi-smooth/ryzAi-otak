@@ -49736,5 +49736,83 @@
     "source": "gh-auto-evolvinglmms-lab-the-harness",
     "license": "MIT",
     "charCount": 323
+  },
+  {
+    "id": "dat_e471d1f4b527_my78pih8",
+    "createdAt": "2026-12-28T12:15:00.045Z",
+    "updatedAt": "2026-12-28T12:15:00.045Z",
+    "hash": "ff2a30bb102e39d2fd33aa321a1c31ff4ced740314712bd6e62efd7844afe8b0",
+    "text": "<|user|> Jelaskan konsep awesome-seedance (prompt-engineering) <|assistant|> Last updated on 2026-12-28 12-11-30 Awesome Seedance 2.0 🎬 | English | 简体中文 | Deutsch | Francais | Espanol | 日本語 | > A curated collection of the **best Seedance 2.0 prompts**, video generation techniques, and resources for advanced **Seedance AI** experiments. <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-zerolu-awesome-seedance",
+    "license": "MIT",
+    "charCount": 346
+  },
+  {
+    "id": "dat_c94059eb1a65_my78pina",
+    "createdAt": "2026-12-28T12:15:00.262Z",
+    "updatedAt": "2026-12-28T12:15:00.262Z",
+    "hash": "2bf83dea4f04958134c863015d3c2d069526f6cb4b43dd5297c3254a75656b05",
+    "text": "<|user|> Jelaskan konsep awesome-seedance (prompt-engineering) <|assistant|> This repository focuses on **high-fidelity Seedance 2.0 prompts** sourced from X (Twitter), WeChat, and top prompt engineers. Whether you are looking for **cinematic transitions**, **character consistency**, or complex motion sequences, you will find the most <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-zerolu-awesome-seedance",
+    "license": "MIT",
+    "charCount": 344
+  },
+  {
+    "id": "dat_03cd2fef503b_my78piv7",
+    "createdAt": "2026-12-28T12:15:00.547Z",
+    "updatedAt": "2026-12-28T12:15:00.547Z",
+    "hash": "739b0ed703af5e456a8f9d2c038cd644ee0bf4babf829bf86b18e61fb870ed83",
+    "text": "<|user|> Jelaskan konsep awesome-seedance (prompt-engineering) <|assistant|> effective inputs here to unlock the full potential of **Seedance AI**. Sponsor 2 > **💡 Struggle with Seedance 2.0 Face Detection?** > Cyberbara now supports **real face uploads without limits!** Plus, enjoy our massive price drop. Unlock your limits at <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-zerolu-awesome-seedance",
+    "license": "MIT",
+    "charCount": 338
+  },
+  {
+    "id": "dat_4b614367b5be_my78pj5r",
+    "createdAt": "2026-12-28T12:15:00.927Z",
+    "updatedAt": "2026-12-28T12:15:00.927Z",
+    "hash": "67fd73dc4eb196163e4086e5d6b4db77e3776d13046b4521eb704197e42d61cb",
+    "text": "<|user|> Jelaskan konsep awesome-seedance (prompt-engineering) <|assistant|> cyberbara.com → 📖 Table of Contents 1. Cinematic Film Styles 2. Advertising & Commercial Branding 3. Social Media & Viral Memes 4. UGC Style 5. Anime & Animation Styles 6. Short-form Drama & Web Series 7. Visual Effects & Experimental Styles 8. Resources (API <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-zerolu-awesome-seedance",
+    "license": "MIT",
+    "charCount": 345
+  },
+  {
+    "id": "dat_3cce3e339c68_my78pjf9",
+    "createdAt": "2026-12-28T12:15:01.269Z",
+    "updatedAt": "2026-12-28T12:15:01.269Z",
+    "hash": "5ee8f3ed70cb5eba104b1410ea789d032abed34e70d4b9b194a3937885b4e4b0",
+    "text": "<|user|> Jelaskan konsep awesome-seedance (prompt-engineering) <|assistant|> & How-to-use) 9. Contributing 10. Star History --- 1. Cinematic Film Styles Professional cinematic approaches inspired by renowned directors, perfectly suited for **Seedance 2.0 prompts**. 1.1. Hollywood Professional Racing Movie Style *Le Mans-inspired <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-zerolu-awesome-seedance",
+    "license": "MIT",
+    "charCount": 338
+  },
+  {
+    "id": "dat_b4e7f7ee3073_my78pjox",
+    "createdAt": "2026-12-28T12:15:01.617Z",
+    "updatedAt": "2026-12-28T12:15:01.617Z",
+    "hash": "ccaa33e74ce17f6dd69a99abf00d381b143439e37cfe803185fe25691348b327",
+    "text": "<|user|> Jelaskan konsep awesome-seedance (prompt-engineering) <|assistant|> cinematic racing scene with night rain and high stakes.* **Prompt:** ``` Style: Hollywood Professional Racing Movie (Le Mans Style), Cinematic Night, Rain, High Stakes Sport. Duration: 15s. [00-05s] Shot 1: The Veteran (Interior/Close-up). Rain lashes the <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-zerolu-awesome-seedance",
+    "license": "MIT",
+    "charCount": 340
   }
 ]
