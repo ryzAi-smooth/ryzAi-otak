@@ -78206,5 +78206,83 @@
     "source": "gh-auto-obsfx-trekker",
     "license": "MIT",
     "charCount": 332
+  },
+  {
+    "id": "dat_1ff924b3732e_my7ovf5n",
+    "createdAt": "2026-12-28T19:47:29.531Z",
+    "updatedAt": "2026-12-28T19:47:29.531Z",
+    "hash": "a39abdee2d0a6a4a45982af15d62559dde8f98b00461430ceeae27d7bf87c76b",
+    "text": "<|user|> Jelaskan konsep spider (ai-agent) <|assistant|> Spider Crawl and scrape the web from Rust, Python or Node.js, on Spider Cloud or your own machine. Spider Cloud · Docs · Examples · Discord Give Spider a URL and it crawls the site, handing you each page as it lands. It comes in two forms with the same API: - <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-spider-rs-spider",
+    "license": "MIT",
+    "charCount": 324
+  },
+  {
+    "id": "dat_4e97acb11bac_my7ovfej",
+    "createdAt": "2026-12-28T19:47:29.851Z",
+    "updatedAt": "2026-12-28T19:47:29.851Z",
+    "hash": "f35a14233e6bb4073fb4f665fcd887a90b0080992b9ce140262c33b21833d616",
+    "text": "<|user|> Jelaskan konsep spider (ai-agent) <|assistant|> **Spider Cloud** is the hosted one. Requests go out through Spider's proxies, with exits in 199+ countries, and Spider runs the browsers for pages that need them. - **Open source Spider** is the MIT licensed crawler you install. It runs on your machine, free <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-spider-rs-spider",
+    "license": "MIT",
+    "charCount": 323
+  },
+  {
+    "id": "dat_ea63ab61c9d9_my7ovfla",
+    "createdAt": "2026-12-28T19:47:30.094Z",
+    "updatedAt": "2026-12-28T19:47:30.094Z",
+    "hash": "b6a9741abfd8b2317364d0aba784a99a90fb29b13be190b1fabc06055442b7a4",
+    "text": "<|user|> Jelaskan konsep spider (ai-agent) <|assistant|> and without an API key. You move a crawl between them with one call. Install ```sh cargo add spider # Rust pip install spider_rs # Python npm install @spider-rs/spider-rs # Node.js ``` Crawl with Spider Cloud **Get an API key**, no card required, and set it as <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-spider-rs-spider",
+    "license": "MIT",
+    "charCount": 325
+  },
+  {
+    "id": "dat_a45b5b7b1ce0_my7ovfsp",
+    "createdAt": "2026-12-28T19:47:30.361Z",
+    "updatedAt": "2026-12-28T19:47:30.361Z",
+    "hash": "7be45d1ed012e6878ca8d91ad9b8b0e32654e47a38a0e26a63c473b9e6aaf4c8",
+    "text": "<|user|> Jelaskan konsep spider (ai-agent) <|assistant|> `SPIDER_CLOUD_API_KEY`. These examples print a site as markdown. Python: ```python from spider_rs import Website website = Website(\"https://example.com\").with_budget({\"*\": 10}) website.with_spider_cloud(return_format=\"markdown\") website.crawl(lambda page: <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-spider-rs-spider",
+    "license": "MIT",
+    "charCount": 320
+  },
+  {
+    "id": "dat_a7910ba70bdb_my7ovfzd",
+    "createdAt": "2026-12-28T19:47:30.601Z",
+    "updatedAt": "2026-12-28T19:47:30.601Z",
+    "hash": "d7354d4d4f8fc08c68a9c99d8992a54ad60b04005a6058344a000c7c86879cec",
+    "text": "<|user|> Jelaskan konsep spider (ai-agent) <|assistant|> print(page.url, page.content)) ``` Node.js: ```js import { Website } from '@spider-rs/spider-rs' const website = new Website('https://example.com') .withBudget({ '*': 10 }) .withSpiderCloud({ returnFormat: 'markdown' }) await website.crawl((_err, page) => <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-spider-rs-spider",
+    "license": "MIT",
+    "charCount": 320
+  },
+  {
+    "id": "dat_aaabea521ad2_my7ovg4h",
+    "createdAt": "2026-12-28T19:47:30.785Z",
+    "updatedAt": "2026-12-28T19:47:30.785Z",
+    "hash": "f7af75007aa066f84654d7efd5e7626c44028083f4e21270feb2eba6c9df79b0",
+    "text": "<|user|> Jelaskan konsep spider (ai-agent) <|assistant|> console.log(page.url, page.content)) ``` Rust: ```rust use spider::configuration::SpiderCloudConfig; use spider::{tokio, website::Website}; [tokio::main] async fn main() { let cloud = SpiderCloudConfig::from_env() .expect(\"set SPIDER_CLOUD_API_KEY\") <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-spider-rs-spider",
+    "license": "MIT",
+    "charCount": 314
   }
 ]
