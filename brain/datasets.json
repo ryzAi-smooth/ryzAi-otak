@@ -51257,5 +51257,83 @@
     "source": "gh-auto-ha-pulse-home-assistant-global-health-score",
     "license": "Apache-2.0",
     "charCount": 347
+  },
+  {
+    "id": "dat_b6436f01de18_my79ejy6",
+    "createdAt": "2026-12-28T12:34:28.350Z",
+    "updatedAt": "2026-12-28T12:34:28.350Z",
+    "hash": "ed1a8cf1a34b5a26b56a78107da4d6d0f71aeda2315f9bf2a3a7dcd2602a569b",
+    "text": "<|user|> Jelaskan konsep InfoShop (javascript) <|assistant|> README.md InfoShop Point of Sale A shop's point of sale that keeps working when the internet doesn't: one installation owns the data, and any number of counters mirror it and keep selling while the master is unreachable. **Laravel 11** · **Inertia + React** · <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-nifrasusanar-infoshop",
+    "license": "MIT",
+    "charCount": 328
+  },
+  {
+    "id": "dat_a9347199896c_my79ek79",
+    "createdAt": "2026-12-28T12:34:28.677Z",
+    "updatedAt": "2026-12-28T12:34:28.677Z",
+    "hash": "8702a69de034f7050214cb60e72961c0496e38c55ea807a3ccfc25e46587b033",
+    "text": "<|user|> Jelaskan konsep InfoShop (javascript) <|assistant|> **MUI** · **Tailwind CSS** · **SQLite or MySQL/MariaDB** Try the demo **Username:** `admin` **Password:** `infomax12345` Table of Contents - What's new - Requirements - Installation - Logging in - The POS - Modules - Master and counter - Artisan commands - <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-nifrasusanar-infoshop",
+    "license": "MIT",
+    "charCount": 325
+  },
+  {
+    "id": "dat_a0e56deb796c_my79ek8p",
+    "createdAt": "2026-12-28T12:34:28.729Z",
+    "updatedAt": "2026-12-28T12:34:28.729Z",
+    "hash": "f1a29f8086cb75c0959ebe891b40419cf3e0bc48c7d7331dc9257cdefb5bd2de",
+    "text": "<|user|> Jelaskan konsep InfoShop (javascript) <|assistant|> Attribution - License What's new - **Two POS layouts.** The **grid** (product tiles with a cart beside them) and the **table** (an invoice-style cart, one line per product). The choice is remembered per device; the table layout takes over from 900px up. - <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-nifrasusanar-infoshop",
+    "license": "MIT",
+    "charCount": 324
+  },
+  {
+    "id": "dat_4dffdc65bb12_my79ekie",
+    "createdAt": "2026-12-28T12:34:29.078Z",
+    "updatedAt": "2026-12-28T12:34:29.078Z",
+    "hash": "685eba9a66aa370efc01d4120a02ddc8e91d18407e888277ebc3b97fbfb3c93f",
+    "text": "<|user|> Jelaskan konsep InfoShop (javascript) <|assistant|> **Held carts, group items, quotations.** Park a cart with **HOLD** and come back to it later, add a saved bundle with **GROUP ITEMS**, turn the cart into a **QUOTATION**, or mark a line **free** or **duplicate** it from the row menu. - **Offline counters.** <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-nifrasusanar-infoshop",
+    "license": "MIT",
+    "charCount": 326
+  },
+  {
+    "id": "dat_c56f999284eb_my79ekjt",
+    "createdAt": "2026-12-28T12:34:29.129Z",
+    "updatedAt": "2026-12-28T12:34:29.129Z",
+    "hash": "fb5ad1fd4f025cc1f78cdde10a0b3b8ce17ce8171d3f1de3815a82bb49979840",
+    "text": "<|user|> Jelaskan konsep InfoShop (javascript) <|assistant|> The master owns the data; each counter keeps a copy, keeps selling when the master is unreachable, and pushes what it sold. Counters are registered, renamed, rotated and revoked from the master's Counters page. - **SQLite or MySQL/MariaDB.** SQLite is the <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-nifrasusanar-infoshop",
+    "license": "MIT",
+    "charCount": 324
+  },
+  {
+    "id": "dat_1a7fd7cedd92_my79eks5",
+    "createdAt": "2026-12-28T12:34:29.429Z",
+    "updatedAt": "2026-12-28T12:34:29.429Z",
+    "hash": "68909ec351ecf890dbedab657a10a96cce255f07eba654de9c50acefed2b9a20",
+    "text": "<|user|> Jelaskan konsep InfoShop (javascript) <|assistant|> default - one file, no server to run. `php artisan db:convert` moves an existing shop between the two. - **Automated backups.** `php artisan backup:database`, a scheduler-friendly URL (`/automation/backup/run?token=…`, generated in Maintenance → Backup Files <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-nifrasusanar-infoshop",
+    "license": "MIT",
+    "charCount": 327
   }
 ]
