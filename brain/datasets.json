@@ -67741,5 +67741,83 @@
     "source": "gh-auto-eray114514-deep-space",
     "license": "NOASSERTION",
     "charCount": 329
+  },
+  {
+    "id": "dat_85eba5850106_my7iahdc",
+    "createdAt": "2026-12-28T16:43:14.928Z",
+    "updatedAt": "2026-12-28T16:43:14.928Z",
+    "hash": "2d872b219e15a8c490609df39ee122d9b6e899c361732216496836c6f9ab2b4e",
+    "text": "<|user|> Jelaskan konsep social-sdk (nodejs) <|assistant|> Social SDK is an open-source TypeScript toolkit for solo founders and small teams adding social features to their apps. Publish, read, and access analytics or comments where available across X, Threads, Bluesky, YouTube, TikTok, Instagram, LinkedIn, Facebook <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-polishedsh-social-sdk",
+    "license": "MIT",
+    "charCount": 325
+  },
+  {
+    "id": "dat_70d7890fd436_my7iahty",
+    "createdAt": "2026-12-28T16:43:15.526Z",
+    "updatedAt": "2026-12-28T16:43:15.526Z",
+    "hash": "1e7bde56ff8fbc22e423ee54173f08c4968e56623cd53cf4e210794e26cfc4b3",
+    "text": "<|user|> Jelaskan konsep social-sdk (nodejs) <|assistant|> Pages, and Pinterest through a typed interface. Choose direct platform access or a managed backend: Zernio, Post for Me, PostFast, Postiz, or Buffer. Start with the quickstart · Install from npm Rather not run it yourself? Social SDK Cloud, the hosted version, <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-polishedsh-social-sdk",
+    "license": "MIT",
+    "charCount": 327
+  },
+  {
+    "id": "dat_464c07b5e7c6_my7iai41",
+    "createdAt": "2026-12-28T16:43:15.889Z",
+    "updatedAt": "2026-12-28T16:43:15.889Z",
+    "hash": "1d238a5d49122b43caf2ed7dc895bfa0400e14954ce6d144fbd5b4527a226d25",
+    "text": "<|user|> Jelaskan konsep social-sdk (nodejs) <|assistant|> is taking early-access signups. Join the list. - Direct adapters for Bluesky, Facebook Pages, Instagram, LinkedIn, Pinterest, Threads, TikTok, X, and YouTube - Optional managed backends for Zernio, Post for Me, PostFast, Postiz, and Buffer - Typed capability <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-polishedsh-social-sdk",
+    "license": "MIT",
+    "charCount": 325
+  },
+  {
+    "id": "dat_f40e6fc76a6f_my7iaia4",
+    "createdAt": "2026-12-28T16:43:16.108Z",
+    "updatedAt": "2026-12-28T16:43:16.108Z",
+    "hash": "12635e210bc848dfc2c107383b981cc16c543a1e9437eddff6953af59421c0b0",
+    "text": "<|user|> Jelaskan konsep social-sdk (nodejs) <|assistant|> manifests and platform-native operations behind explicit subpath imports - Independent per-destination outcomes for complete, processing, uncertain, and failed work - A deterministic mock backend for local development and contract tests - A CLI for adapter <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-polishedsh-social-sdk",
+    "license": "MIT",
+    "charCount": 323
+  },
+  {
+    "id": "dat_ebcaa606fd4c_my7iaih7",
+    "createdAt": "2026-12-28T16:43:16.363Z",
+    "updatedAt": "2026-12-28T16:43:16.363Z",
+    "hash": "d29d4b65b5cb3e13e579f86b8951517f6121a020572c2fea396efe05850719c7",
+    "text": "<|user|> Jelaskan konsep social-sdk (nodejs) <|assistant|> discovery, capability checks, diagnostics, and request validation that never contacts a social platform Install Social SDK runs in trusted server-side code on Node.js 22.12+ or Bun. Keep platform tokens, managed-provider keys, OAuth secrets, and webhook <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-polishedsh-social-sdk",
+    "license": "MIT",
+    "charCount": 320
+  },
+  {
+    "id": "dat_34fd39813c5d_my7iaiqj",
+    "createdAt": "2026-12-28T16:43:16.699Z",
+    "updatedAt": "2026-12-28T16:43:16.699Z",
+    "hash": "45096c676b8d64c2e10aa54ca907b5fdd0767fa638eb249b922900da6d0e9b46",
+    "text": "<|user|> Jelaskan konsep social-sdk (nodejs) <|assistant|> secrets out of browser bundles. ```bash npm install @opencoredev/social-sdk or bun add @opencoredev/social-sdk ``` For application setup and integration options, see the installation guide. Usage Start with the mock backend to verify an integration without <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-polishedsh-social-sdk",
+    "license": "MIT",
+    "charCount": 323
   }
 ]
