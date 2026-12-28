@@ -87917,5 +87917,83 @@
     "source": "gh-auto-bennettxai-founderos",
     "license": "Apache-2.0",
     "charCount": 325
+  },
+  {
+    "id": "dat_24938af0c164_my7txy6e",
+    "createdAt": "2026-12-28T22:09:25.574Z",
+    "updatedAt": "2026-12-28T22:09:25.574Z",
+    "hash": "8d463c7afa27dee768b5a36d04e686e6556d2370027c5485b70c271099128f5d",
+    "text": "<|user|> Jelaskan konsep bitterbot-desktop (chatbot) <|assistant|> Your AI should belong to you. A personal agent with living memory, a dream engine, and skills that have to prove themselves. Open source. Your hardware. Your choice of model. = 18 (the installer needs no Node)\"> Get started · Memory · Learning · Circles · <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-bitterbot-ai-bitterbot-desktop",
+    "license": "MIT",
+    "charCount": 330
+  },
+  {
+    "id": "dat_15fdaf9b9393_my7txyhh",
+    "createdAt": "2026-12-28T22:09:25.973Z",
+    "updatedAt": "2026-12-28T22:09:25.973Z",
+    "hash": "0ec9706b1e293828114db579d7763dc6628c58c1dc607672a7d8b56a45c05797",
+    "text": "<|user|> Jelaskan konsep bitterbot-desktop (chatbot) <|assistant|> Project status · Docs **Build a history with your AI. Keep what it learns.** Bitterbot runs on your machine, remembers context across conversations, and works through a real browser, code execution, and the chat apps you already use. Give it a project, return <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-bitterbot-ai-bitterbot-desktop",
+    "license": "MIT",
+    "charCount": 334
+  },
+  {
+    "id": "dat_78fbe7e71336_my7txypa",
+    "createdAt": "2026-12-28T22:09:26.254Z",
+    "updatedAt": "2026-12-28T22:09:26.254Z",
+    "hash": "3d7553865e9ea5e3782b03e4a88d16a7e6f34ee729db38069ac34ca4369e67fd",
+    "text": "<|user|> Jelaskan konsep bitterbot-desktop (chatbot) <|assistant|> with a new decision, and continue with the context it has retained. Between conversations, it **dreams**: consolidating memories, preparing grounded briefs, and feeding a learning pipeline that proposes and tests reusable skills. Through **Circles**, you can <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-bitterbot-ai-bitterbot-desktop",
+    "license": "MIT",
+    "charCount": 333
+  },
+  {
+    "id": "dat_36d0ec84cebb_my7txyzz",
+    "createdAt": "2026-12-28T22:09:26.639Z",
+    "updatedAt": "2026-12-28T22:09:26.639Z",
+    "hash": "812326a6bbed85db41fe10fac3b459cc376199cabfe3b57439aa6060e44dc9c1",
+    "text": "<|user|> Jelaskan konsep bitterbot-desktop (chatbot) <|assistant|> connect with people you know and their independently owned agents. Your agent's memory, identity, and skills live in files and SQLite on your disk. Inspect them. Back them up. Choose a different supported model. Modify the code. **The history you build stays <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-bitterbot-ai-bitterbot-desktop",
+    "license": "MIT",
+    "charCount": 333
+  },
+  {
+    "id": "dat_efe0104cc4e4_my7txz5m",
+    "createdAt": "2026-12-28T22:09:26.842Z",
+    "updatedAt": "2026-12-28T22:09:26.842Z",
+    "hash": "a4618e633de6f72db57a162d219e4bef365a86ece114bb0237793a7fc55c6cd1",
+    "text": "<|user|> Jelaskan konsep bitterbot-desktop (chatbot) <|assistant|> under your control.** Meta's Muse and ryzAi's dots made the persistent personal agent mainstream: an AI that remembers you and keeps working after you close the app. Bitterbot is the same idea, built to be yours. It runs on your machine, its memory is plain <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-bitterbot-ai-bitterbot-desktop",
+    "license": "MIT",
+    "charCount": 332
+  },
+  {
+    "id": "dat_dd04ddc71904_my7txzaq",
+    "createdAt": "2026-12-28T22:09:27.026Z",
+    "updatedAt": "2026-12-28T22:09:27.026Z",
+    "hash": "3706e3f38d1ef136527eec07de4954141dad3d1b2681f4b32720f900229c6596",
+    "text": "<|user|> Jelaskan konsep bitterbot-desktop (chatbot) <|assistant|> files you can read and correct, you choose the model, and it's MIT-licensed. Put it to work Start with a task you already do. These are example requests to try after configuring the relevant tools and channels: | Bring it into your day | Try asking | <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-bitterbot-ai-bitterbot-desktop",
+    "license": "MIT",
+    "charCount": 325
   }
 ]
