@@ -53935,5 +53935,83 @@
     "source": "gh-auto-open-free-llm-api-awesome-freellm-apis",
     "license": "MIT",
     "charCount": 339
+  },
+  {
+    "id": "dat_7acf4e6b498c_my7aqm4c",
+    "createdAt": "2026-12-28T13:11:50.652Z",
+    "updatedAt": "2026-12-28T13:11:50.652Z",
+    "hash": "756f4b68be5b5afc1bba0d57a1ed7929ed1e889dccd034c8a7da3e3a6c5f46fd",
+    "text": "<|user|> Jelaskan konsep synaplan (rag) <|assistant|> **Own the flow.** Ask your own documents, and get the answer wherever work happens. **Run it** &nbsp;·&nbsp; **Try the chat, no account** &nbsp;·&nbsp; **Docs** &nbsp;·&nbsp; **Discord** ▶ Watch the full demo on YouTube Self-hosting is free, and the chat on <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-metadist-synaplan",
+    "license": "Apache-2.0",
+    "charCount": 319
+  },
+  {
+    "id": "dat_be19b1e21b39_my7aqmar",
+    "createdAt": "2026-12-28T13:11:50.883Z",
+    "updatedAt": "2026-12-28T13:11:50.883Z",
+    "hash": "2f65f7d15ec90d47499ed3943d23dea5d24ddf9a88082ec30149407a8862e522",
+    "text": "<|user|> Jelaskan konsep synaplan (rag) <|assistant|> our site needs no account. The hosted workspace opens with a paid plan or an invitation code – ask us at team@synaplan.com . --- Own the flow One assistant, your documents, every channel. Sensitive work stays on Ollama. Everything else goes to the cloud model <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-metadist-synaplan",
+    "license": "Apache-2.0",
+    "charCount": 321
+  },
+  {
+    "id": "dat_9b88e3472ccf_my7aqmlw",
+    "createdAt": "2026-12-28T13:11:51.284Z",
+    "updatedAt": "2026-12-28T13:11:51.284Z",
+    "hash": "7ee0d34b3e4772942c15de9a271437fc4136541af7b8660125f10a32f15a15b0",
+    "text": "<|user|> Jelaskan konsep synaplan (rag) <|assistant|> you choose, and a mail or a ticket goes out only after a person approves it. > In production at a yoga studio (Megaherz Yoga), a care service (SANI Pflegedienst), a public-sector cloud (National Secure Cloud) and an ecommerce solution for custom-made kitchen <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-metadist-synaplan",
+    "license": "Apache-2.0",
+    "charCount": 320
+  },
+  {
+    "id": "dat_f56af015e878_my7aqmwq",
+    "createdAt": "2026-12-28T13:11:51.674Z",
+    "updatedAt": "2026-12-28T13:11:51.674Z",
+    "hash": "d99dfde19bf1fbc5d99b24b1469c6080066a25719acab5610d9bbf8b9208ee97",
+    "text": "<|user|> Jelaskan konsep synaplan (rag) <|assistant|> panels. See it work Start from a ready-made agent A morning briefing from your mailbox, a contract summary, a helpdesk that answers from your articles. Each one says what it creates and what it needs. Pick the model for each job A cheap model can sort the <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-metadist-synaplan",
+    "license": "Apache-2.0",
+    "charCount": 317
+  },
+  {
+    "id": "dat_bb6596be5b99_my7aqn40",
+    "createdAt": "2026-12-28T13:11:51.936Z",
+    "updatedAt": "2026-12-28T13:11:51.936Z",
+    "hash": "53308b4586235b461ab8dd837781875caa84599e5c04c96519403833657609c0",
+    "text": "<|user|> Jelaskan konsep synaplan (rag) <|assistant|> question, a strong one answer it, and a local one read what must not leave the house. Every model carries a cost badge, and every answer shows its price. Answer where the question arrives A widget on your site, WhatsApp, Telegram, a mailbox, Outlook. The files <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-metadist-synaplan",
+    "license": "Apache-2.0",
+    "charCount": 322
+  },
+  {
+    "id": "dat_d0b8e9d5e357_my7aqn8h",
+    "createdAt": "2026-12-28T13:11:52.097Z",
+    "updatedAt": "2026-12-28T13:11:52.097Z",
+    "hash": "3bdeee0a5dd57cf543b7b333e088499479a7a6c01fcb9b54523ce32dc8c55aa5",
+    "text": "<|user|> Jelaskan konsep synaplan (rag) <|assistant|> stay in Nextcloud, OpenCloud, or Dropbox. --- Quickstart **You need:** Docker with Compose v2 and 8 GB of RAM. ```bash git clone https://github.com/metadist/synaplan.git cd synaplan make up ``` Open ** **, log in as `admin@synaplan.com` / `admin123` and say <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-metadist-synaplan",
+    "license": "Apache-2.0",
+    "charCount": 319
   }
 ]
