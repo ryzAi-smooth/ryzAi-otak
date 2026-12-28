@@ -49814,5 +49814,83 @@
     "source": "gh-auto-zerolu-awesome-seedance",
     "license": "MIT",
     "charCount": 340
+  },
+  {
+    "id": "dat_6442d9e1e03c_my78s8og",
+    "createdAt": "2026-12-28T12:17:07.312Z",
+    "updatedAt": "2026-12-28T12:17:07.312Z",
+    "hash": "2f1c80c42fa3ddeb82babb4f115553e389f0511aba3e249635685c133c767e7d",
+    "text": "<|user|> Jelaskan konsep restream-desktop (rest-api) <|assistant|> Restream Desktop - Multistreaming and Recording App on Windows 10/11 &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; Restream Desktop - multistreaming software, local recording, stream scheduling, RTMP destinations ✅ Get Started on Windows ​ What's new in <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-rashid-hughes275-restream-desktop",
+    "license": "NOASSERTION",
+    "charCount": 334
+  },
+  {
+    "id": "dat_be92caaf89f4_my78s8v1",
+    "createdAt": "2026-12-28T12:17:07.552Z",
+    "updatedAt": "2026-12-28T12:17:07.552Z",
+    "hash": "d8d72c3a2d1c9e35af756360b0525d5b6ba4cbf15b266ddb4159b7ce9d16aea5",
+    "text": "<|user|> Jelaskan konsep restream-desktop (rest-api) <|assistant|> the latest release * Added simultaneous local recording in MKV and MP4 while streaming to all connected destinations. * Fixed an audio drift issue that appeared after 90 minutes on streams with more than four destinations. * Improved encoder startup time on <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-rashid-hughes275-restream-desktop",
+    "license": "NOASSERTION",
+    "charCount": 332
+  },
+  {
+    "id": "dat_7494a5b929dc_my78s94m",
+    "createdAt": "2026-12-28T12:17:07.894Z",
+    "updatedAt": "2026-12-28T12:17:07.894Z",
+    "hash": "e58cfa58638ed3ba24911bc7480e88b32e39a8cac281811c38d001fb7636da68",
+    "text": "<|user|> Jelaskan konsep restream-desktop (rest-api) <|assistant|> the Stream tab so destinations connect roughly two seconds faster. * Added per-destination bitrate caps in Settings > Destinations to keep low-bandwidth platforms from stalling. * Removed the legacy DirectShow capture path in favor of the Media Foundation <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-rashid-hughes275-restream-desktop",
+    "license": "NOASSERTION",
+    "charCount": 330
+  },
+  {
+    "id": "dat_be2352a1b926_my78s9cg",
+    "createdAt": "2026-12-28T12:17:08.176Z",
+    "updatedAt": "2026-12-28T12:17:08.176Z",
+    "hash": "61f8d11c83f13e8a0bce95294db0e7c6ed024985fc11193bded8e86e933210a2",
+    "text": "<|user|> Jelaskan konsep restream-desktop (rest-api) <|assistant|> pipeline on Windows 11. Recent releases | Version | Date | Highlights | --- | 2026.4 | 2026-03-18 | Local MKV recording, per-destination bitrate caps, faster encoder start | | 2026.3 | 2026-01-27 | Scheduled streams, scene hotkeys, fixed reconnect loop on RTMP <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-rashid-hughes275-restream-desktop",
+    "license": "NOASSERTION",
+    "charCount": 335
+  },
+  {
+    "id": "dat_53463e825f9c_my78s9sc",
+    "createdAt": "2026-12-28T12:17:08.748Z",
+    "updatedAt": "2026-12-28T12:17:08.748Z",
+    "hash": "44703c2fdb8ced22fbfdc80edb4d934fde2b928254c8e45d40a1e0183209b8b0",
+    "text": "<|user|> Jelaskan konsep restream-desktop (rest-api) <|assistant|> | | 2026.2 | 2025-11-11 | Media Foundation capture, audio meter redesign, dropped destination fallback | | 2026.1 | 2025-09-30 | New destinations panel, source visibility toggles, crash reporter | | 2025.9 | 2025-07-15 | Hardware encoder detection, 1440p <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-rashid-hughes275-restream-desktop",
+    "license": "NOASSERTION",
+    "charCount": 329
+  },
+  {
+    "id": "dat_5217b6b08fd4_my78sa40",
+    "createdAt": "2026-12-28T12:17:09.168Z",
+    "updatedAt": "2026-12-28T12:17:09.168Z",
+    "hash": "32bf0fb9d666a94e1584011d6849b37591d3f0034449e9524214ec7f3e8725cd",
+    "text": "<|user|> Jelaskan konsep restream-desktop (rest-api) <|assistant|> presets, chat overlay fixes | Core features * Stream to multiple RTMP and platform destinations at the same time from one scene. * Record the outgoing composite locally to MP4 or MKV while broadcasting. * Manage scenes and sources in the Sources panel with <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-rashid-hughes275-restream-desktop",
+    "license": "NOASSERTION",
+    "charCount": 331
   }
 ]
