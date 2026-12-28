@@ -87761,5 +87761,83 @@
     "source": "gh-auto-deniscerri-ytdlnis",
     "license": "GPL-3.0",
     "charCount": 320
+  },
+  {
+    "id": "dat_f2266c8bef85_my7trea0",
+    "createdAt": "2026-12-28T22:04:19.848Z",
+    "updatedAt": "2026-12-28T22:04:19.848Z",
+    "hash": "ff62acd311afdac0f662853977f760962929b4fa31b551da1749cf78bd3a9fa0",
+    "text": "<|user|> Jelaskan konsep aurora (kotlin) <|assistant|> Aurora Music Player **A free, open-source music player for Android, Windows and Linux. It plays your own files, your music servers and your streaming services, and lets you tune the sound as much as you like.** **Download** · Website · All features · <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-nessli420-aurora",
+    "license": "Apache-2.0",
+    "charCount": 313
+  },
+  {
+    "id": "dat_7603207fb363_my7tregq",
+    "createdAt": "2026-12-28T22:04:20.090Z",
+    "updatedAt": "2026-12-28T22:04:20.091Z",
+    "hash": "89fac1ffbf625b4d05d606d66ca68d4acac3144bbb35d855c2853c255a3e43c8",
+    "text": "<|user|> Jelaskan konsep aurora (kotlin) <|assistant|> Screenshots · Build from source · Report a bug · Discord What is Aurora? Aurora is one app for all the music you listen to. It plays the files on your device, connects to Navidrome, Subsonic, Jellyfin and Plex servers, and streams from YouTube Music, <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-nessli420-aurora",
+    "license": "Apache-2.0",
+    "charCount": 313
+  },
+  {
+    "id": "dat_f1ecee8f3fd7_my7trepc",
+    "createdAt": "2026-12-28T22:04:20.400Z",
+    "updatedAt": "2026-12-28T22:04:20.400Z",
+    "hash": "67a05b3568a844a166787a6997b9987dfae9fe01cfa43b45c8a87e45d112ed83",
+    "text": "<|user|> Jelaskan konsep aurora (kotlin) <|assistant|> SoundCloud, Apple Music and Green Music App. You can keep these apart or merge them into one library, where each song plays from the best copy you have. If you care about sound, there's a 64-bit audio engine with a parametric EQ, effects, headphone corrections <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-nessli420-aurora",
+    "license": "Apache-2.0",
+    "charCount": 323
+  },
+  {
+    "id": "dat_f4690c8bd03f_my7trewo",
+    "createdAt": "2026-12-28T22:04:20.664Z",
+    "updatedAt": "2026-12-28T22:04:20.664Z",
+    "hash": "36e7d02eaeb598ecd0aca810b30d2c1ab56941bff7dca41b873c81932a06591a",
+    "text": "<|user|> Jelaskan konsep aurora (kotlin) <|assistant|> and bit-perfect output to USB DACs. If you don't, you can leave all of it alone and just press play. There's no Aurora account, no ads and no tracking. At a glance - One library for your files, servers and streaming services - Lyrics that light up word by word <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-nessli420-aurora",
+    "license": "Apache-2.0",
+    "charCount": 323
+  },
+  {
+    "id": "dat_1805c6cfb0d6_my7trf0t",
+    "createdAt": "2026-12-28T22:04:20.813Z",
+    "updatedAt": "2026-12-28T22:04:20.813Z",
+    "hash": "411dccd9698e07baae5ef91f36d57f8521b5188d7fbd316d495e39ab5a18308f",
+    "text": "<|user|> Jelaskan konsep aurora (kotlin) <|assistant|> - An AI DJ and AI playlists that run on your own device - An Explore page made from what you listen to - Downloads, offline mode, podcasts, audiobooks and internet radio - Graphic and parametric EQ, plus a 16-stage effects rack - Corrections for 5,057 <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-nessli420-aurora",
+    "license": "Apache-2.0",
+    "charCount": 314
+  },
+  {
+    "id": "dat_be690e7f36dc_my7trf6n",
+    "createdAt": "2026-12-28T22:04:21.023Z",
+    "updatedAt": "2026-12-28T22:04:21.023Z",
+    "hash": "3911fb0c3908c88d7048547aee4d2f83ac790eb3a978916b1b9bacdfefb5e050",
+    "text": "<|user|> Jelaskan konsep aurora (kotlin) <|assistant|> headphones and 1,083 speakers, based on measurements - Bit-perfect output to USB DACs at up to 384 kHz, and native DSD - Listening stats and recaps that stay on your device - Five interface styles, tablet layouts and 17 languages Screenshots Home Now Playing <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-nessli420-aurora",
+    "license": "Apache-2.0",
+    "charCount": 321
   }
 ]
