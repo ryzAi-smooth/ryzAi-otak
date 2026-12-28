@@ -46616,5 +46616,57 @@
     "source": "gh-auto-owasp-cve-lite-cli",
     "license": "MIT",
     "charCount": 326
+  },
+  {
+    "id": "dat_96093906ff04_my778urt",
+    "createdAt": "2026-12-28T11:34:03.209Z",
+    "updatedAt": "2026-12-28T11:34:03.209Z",
+    "hash": "c71c7baba8531968de55ca8ed964e938c8fc77d4579177670e2b57bdadf6cc7d",
+    "text": "<|user|> Jelaskan konsep flashcards-open-source-app (kotlin) <|assistant|> Nibomo: Open-Source Flashcards AI-powered, open-source flashcards for iPhone, iPad, Mac, Android, and the web. Prepare for exams, learn vocabulary, and memorize technical terms and facts. Create and improve cards with AI, study offline on mobile, and review <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-kirill-markin-flashcards-open-source-app",
+    "license": "MIT",
+    "charCount": 340
+  },
+  {
+    "id": "dat_b9b247727759_my778v9z",
+    "createdAt": "2026-12-28T11:34:03.863Z",
+    "updatedAt": "2026-12-28T11:34:03.863Z",
+    "hash": "a4b84cc5bf1202d84c03c840007e42d7eb9701a5d9b5a8e86ab15cf26874bf6b",
+    "text": "<|user|> Jelaskan konsep flashcards-open-source-app (kotlin) <|assistant|> with FSRS spaced repetition. Available on - iPhone — including iPhone Duo; iOS 18+; Home Screen widgets. - Apple Watch — watchOS 26+. Review flashcards after signing in on your paired iPhone. - iPad — iPadOS 18+; Home Screen widgets. - Mac — macOS 15+ on Apple <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-kirill-markin-flashcards-open-source-app",
+    "license": "MIT",
+    "charCount": 343
+  },
+  {
+    "id": "dat_30f30a0b677b_my778vmz",
+    "createdAt": "2026-12-28T11:34:04.331Z",
+    "updatedAt": "2026-12-28T11:34:04.331Z",
+    "hash": "f5e046f58befc874fa2b9185589685a140988a9f9a1e01031183c3b7bbae7e67",
+    "text": "<|user|> Jelaskan konsep flashcards-open-source-app (kotlin) <|assistant|> silicon via Mac Catalyst. - Android — Android 11, 12, 12L, 13, 14, 15, 16, and 17; Home Screen widgets. - Wear OS — Wear OS 5+. Review flashcards after signing in on your paired Android phone. - Web — study in your browser. - AI assistants via MCP — connect at <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-kirill-markin-flashcards-open-source-app",
+    "license": "MIT",
+    "charCount": 343
+  },
+  {
+    "id": "dat_cb7722d20c7c_my778vto",
+    "createdAt": "2026-12-28T11:34:04.572Z",
+    "updatedAt": "2026-12-28T11:34:04.572Z",
+    "hash": "c439051b1154cff66d181f288a060a8f19d2e50768b732aa1cde8dd4e9a93b30",
+    "text": "<|user|> Jelaskan konsep flashcards-open-source-app (kotlin) <|assistant|> `https://mcp.nibomo.com/mcp`. Documentation - User guides - Developer docs — platform guides, architecture, scheduling, setup, and releases. - Self-host Nibomo - MCP client setup - Support · Privacy Contributing Contributions are welcome! See the contribution <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-kirill-markin-flashcards-open-source-app",
+    "license": "MIT",
+    "charCount": 342
   }
 ]
