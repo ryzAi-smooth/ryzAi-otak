@@ -45810,5 +45810,83 @@
     "source": "gh-auto-sasanlabs-vulnerableapp",
     "license": "Apache-2.0",
     "charCount": 333
+  },
+  {
+    "id": "dat_7993b1b0dd88_my76zmqg",
+    "createdAt": "2026-12-28T11:26:52.888Z",
+    "updatedAt": "2026-12-28T11:26:52.888Z",
+    "hash": "4f311f1924c253197e00af2742c6f18163fa0c92a146d10c764a49e634f2a5b3",
+    "text": "<|user|> Jelaskan konsep PrintView3D (python) <|assistant|> PrintView3D A fast, free viewer for STL , 3MF , G-code , FreeCAD , STEP , OBJ , PLY and glTF files on Windows , Linux and macOS , with a one-click button that opens the file in your slicer . Open a FreeCAD file and send it as a model straight to your slicer, <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-sevagjb-printview3d",
+    "license": "MIT",
+    "charCount": 326
+  },
+  {
+    "id": "dat_3153ad7db699_my76zngt",
+    "createdAt": "2026-12-28T11:26:53.837Z",
+    "updatedAt": "2026-12-28T11:26:53.837Z",
+    "hash": "b1bf5b4e10e5d489ab85d1b4fefe1d36f5aaebcd20b99f9b2ae3d743e432a7ef",
+    "text": "<|user|> Jelaskan konsep PrintView3D (python) <|assistant|> no export step needed. 📖 Read the guide on the website: English · العربية · Nederlands ⬇ Download · Windows · Linux · macOS · How to use · Build it yourself · What's new Microsoft retired its **3D Viewer** app, and Linux never had a good one. PrintView3D <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-sevagjb-printview3d",
+    "license": "MIT",
+    "charCount": 323
+  },
+  {
+    "id": "dat_fb64dcbbde83_my76znpt",
+    "createdAt": "2026-12-28T11:26:54.161Z",
+    "updatedAt": "2026-12-28T11:26:54.161Z",
+    "hash": "132536e38bed9eddd8a2a33dcef3e77056e9b35667a7690d03592748b51f52a9",
+    "text": "<|user|> Jelaskan konsep PrintView3D (python) <|assistant|> fills the gap, made for people who 3D-print: it shows models *and* sliced G-code, tells you the size, print time and filament use, and sends the file to Creality Print, OrcaSlicer, Bambu Studio, PrusaSlicer, Cura and others with one click. Designing in <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-sevagjb-printview3d",
+    "license": "MIT",
+    "charCount": 320
+  },
+  {
+    "id": "dat_12d31f9de25d_my76zo08",
+    "createdAt": "2026-12-28T11:26:54.536Z",
+    "updatedAt": "2026-12-28T11:26:54.536Z",
+    "hash": "ec6bec3f888ecbd204b33d486e2106f7a53ad020ca0665f54642e4c4b39e7bb1",
+    "text": "<|user|> Jelaskan konsep PrintView3D (python) <|assistant|> FreeCAD? Open the `.FCStd` file and send it to your slicer as a model directly, without exporting an STL first. --- Features | ---| | **STL** | Smooth-shaded model on a build plate, with size, triangle count and volume. | | **3MF** | Every object on the plate, <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-sevagjb-printview3d",
+    "license": "MIT",
+    "charCount": 328
+  },
+  {
+    "id": "dat_e98b375d23c2_my76zo7q",
+    "createdAt": "2026-12-28T11:26:54.806Z",
+    "updatedAt": "2026-12-28T11:26:54.806Z",
+    "hash": "c090c5f28424cb4d47499bc40c8dfb4acae239f8ff50976029b8e199fcc1d29b",
+    "text": "<|user|> Jelaskan konsep PrintView3D (python) <|assistant|> including projects from Creality Print, OrcaSlicer and Bambu Studio. Show or hide each object (each with its size), see the project's printer and filament settings and its thumbnail. A project with several plates shows them all side by side, or one at a time <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-sevagjb-printview3d",
+    "license": "MIT",
+    "charCount": 326
+  },
+  {
+    "id": "dat_a66699701587_my76zols",
+    "createdAt": "2026-12-28T11:26:55.312Z",
+    "updatedAt": "2026-12-28T11:26:55.312Z",
+    "hash": "a88751e3fbfa836ac60bbe2c3976376309d740cf94496edb25464ace9f20ae7c",
+    "text": "<|user|> Jelaskan konsep PrintView3D (python) <|assistant|> (details). If the project is already sliced, view its toolpaths without re-slicing. **Export STL**: save the objects as plain STL files, combined or one per object. | | **G-code** | Toolpaths coloured by type (walls, infill, top/bottom, supports, bridges, <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-sevagjb-printview3d",
+    "license": "MIT",
+    "charCount": 323
   }
 ]
