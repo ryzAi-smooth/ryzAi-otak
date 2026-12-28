@@ -90933,5 +90933,83 @@
     "source": "gh-auto-xlollx-trackhop",
     "license": "AGPL-3.0",
     "charCount": 321
+  },
+  {
+    "id": "dat_eb997c171a6d_my7w2i69",
+    "createdAt": "2026-12-28T23:08:57.345Z",
+    "updatedAt": "2026-12-28T23:08:57.345Z",
+    "hash": "801e4a8917f883bbc16c9a361675e045b5f3cfd394b4a6485956e70278d82ebd",
+    "text": "<|user|> Jelaskan konsep openinary (rest-api) <|assistant|> Openinary is an open-source, self-hosted media processing platform that includes: - on-the-fly transformations for images and videos via URL - built-in S3-compatible storage with automatic caching - smart optimization with WebP, AVIF, and modern codecs - <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-openinary-openinary",
+    "license": "AGPL-3.0",
+    "charCount": 322
+  },
+  {
+    "id": "dat_26393d07bae7_my7w2imo",
+    "createdAt": "2026-12-28T23:08:57.936Z",
+    "updatedAt": "2026-12-28T23:08:57.937Z",
+    "hash": "fc0e2dfaca799dd62b82da09bbd661b3c23232da42c5699c43a44161cf42a65f",
+    "text": "<|user|> Jelaskan konsep openinary (rest-api) <|assistant|> simple REST API with URL-based transformations - convenient admin dashboard for asset management **For documentation and more examples, please visit https://openinary.dev/docs.** > [!WARNING] > Please keep in mind that Openinary is still under active <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-openinary-openinary",
+    "license": "AGPL-3.0",
+    "charCount": 318
+  },
+  {
+    "id": "dat_8ab58d38b080_my7w2iwn",
+    "createdAt": "2026-12-28T23:08:58.295Z",
+    "updatedAt": "2026-12-28T23:08:58.295Z",
+    "hash": "0b372ee5ddc0dd216af0533cde5a12620b0548f88face6ace835cf29a380b418",
+    "text": "<|user|> Jelaskan konsep openinary (rest-api) <|assistant|> development > and therefore full backward compatibility is not guaranteed before reaching v1.0.0. Quick Start &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; Installation Make sure to have Docker 20.x+ and Node.js 20+ installed and running. ```bash npx create-openinary <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-openinary-openinary",
+    "license": "AGPL-3.0",
+    "charCount": 328
+  },
+  {
+    "id": "dat_5c858cdff3f1_my7w2j3y",
+    "createdAt": "2026-12-28T23:08:58.558Z",
+    "updatedAt": "2026-12-28T23:08:58.558Z",
+    "hash": "25e25ec77287b8e9eb16f1c6d73e23d40d0ab92c5d8ae472ac65b95a13595c8a",
+    "text": "<|user|> Jelaskan konsep openinary (rest-api) <|assistant|> ``` Follow the prompts to choose full stack vs. API-only and, optionally, S3-compatible storage. It scaffolds a project, writes a `docker-compose.yml` and `.env`, and starts the containers. Once it finishes, your Openinary instance is running at <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-openinary-openinary",
+    "license": "AGPL-3.0",
+    "charCount": 313
+  },
+  {
+    "id": "dat_77c44be4ce8c_my7w2jc7",
+    "createdAt": "2026-12-28T23:08:58.855Z",
+    "updatedAt": "2026-12-28T23:08:58.855Z",
+    "hash": "f8fd5f77be8d33e3dc6ebf1bd33d2ecba0f7b7731263bf494714d9d11da988bb",
+    "text": "<|user|> Jelaskan konsep openinary (rest-api) <|assistant|> http://localhost:3000. To get the full CLI suite (`start`, `stop`, `upgrade`, ...), install it globally: ```bash npm i -g create-openinary ``` Initial Setup 1. Open http://localhost:3000, you'll be redirected to `/setup` 2. Create your admin account 3. Click <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-openinary-openinary",
+    "license": "AGPL-3.0",
+    "charCount": 326
+  },
+  {
+    "id": "dat_b8051ab617b6_my7w2ji8",
+    "createdAt": "2026-12-28T23:08:59.072Z",
+    "updatedAt": "2026-12-28T23:08:59.072Z",
+    "hash": "2e395dfaba3a52a459c600bb16d7bf66269841a1a1466b8e3ae1b3c2705deb2a",
+    "text": "<|user|> Jelaskan konsep openinary (rest-api) <|assistant|> on your profile in the bottom left navigation, then go to 'API Keys' to generate your first API key Usage Examples Images ```bash Simple resize GET /t/w_800,h_600/image.jpg Smart cropping with face detection GET /t/w_400,h_400,c_fill,g_face/portrait.jpg Format <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-openinary-openinary",
+    "license": "AGPL-3.0",
+    "charCount": 328
   }
 ]
