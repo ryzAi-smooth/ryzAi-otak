@@ -45888,5 +45888,83 @@
     "source": "gh-auto-sevagjb-printview3d",
     "license": "MIT",
     "charCount": 323
+  },
+  {
+    "id": "dat_0995a7c99ac6_my76zw32",
+    "createdAt": "2026-12-28T11:27:05.006Z",
+    "updatedAt": "2026-12-28T11:27:05.006Z",
+    "hash": "24db0485829c8c8b03ac4f90c22bb61b12162dbfb2ddf583b6cccf2b466c1bdf",
+    "text": "<|user|> Jelaskan konsep erpnext (python) <|assistant|> ERPNext Powerful, Intuitive and Open-Source ERP Live Demo - Website - Documentation ERPNext 100% Open-Source ERP System to help you run your business. Motivation Running a business is a complex task - handling invoices, tracking stock, managing personnel, and <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-frappe-erpnext",
+    "license": "GPL-3.0",
+    "charCount": 323
+  },
+  {
+    "id": "dat_5c399f45acaa_my76zwct",
+    "createdAt": "2026-12-28T11:27:05.357Z",
+    "updatedAt": "2026-12-28T11:27:05.357Z",
+    "hash": "fbfb5a7845b67d565734d6fe3f0e69a7f1afd57dc88d6ac57951357944a20007",
+    "text": "<|user|> Jelaskan konsep erpnext (python) <|assistant|> other daily operations. In a market where software is sold separately to manage each of these tasks, ERPNext does all of the above and more, for free. Key Features - **Accounting**: All the tools you need to manage cash flow in one place, right from recording <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-frappe-erpnext",
+    "license": "GPL-3.0",
+    "charCount": 323
+  },
+  {
+    "id": "dat_fb021036c890_my76zwi3",
+    "createdAt": "2026-12-28T11:27:05.547Z",
+    "updatedAt": "2026-12-28T11:27:05.547Z",
+    "hash": "1a1df1f1bb6424884489614259f0223bba43aee3b93e91b40bc2b0da927f0697",
+    "text": "<|user|> Jelaskan konsep erpnext (python) <|assistant|> transactions to summarizing and analyzing financial reports. - **Order Management**: Track inventory levels, replenish stock, and manage sales orders, customers, suppliers, shipments, deliverables, and order fulfillment. - **Manufacturing**: Simplifies the <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-frappe-erpnext",
+    "license": "GPL-3.0",
+    "charCount": 320
+  },
+  {
+    "id": "dat_3a0fbb19d8cf_my76zwwk",
+    "createdAt": "2026-12-28T11:27:06.068Z",
+    "updatedAt": "2026-12-28T11:27:06.068Z",
+    "hash": "0bd47b97883c5b132ded184e6bd853b39915182a19341af2eca9a9a04980a3cf",
+    "text": "<|user|> Jelaskan konsep erpnext (python) <|assistant|> production cycle, helps track material consumption, exhibits capacity planning, handles subcontracting, and more! - **Asset Management**: From purchase to disposal, IT infrastructure to equipment. Covers every branch of your organization, all in one <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-frappe-erpnext",
+    "license": "GPL-3.0",
+    "charCount": 313
+  },
+  {
+    "id": "dat_6659b868643b_my76zx34",
+    "createdAt": "2026-12-28T11:27:06.304Z",
+    "updatedAt": "2026-12-28T11:27:06.304Z",
+    "hash": "d2d9dbaeedd47fec647bdcab09b7ffcb22225f99ba70daf9a02db2968cd090ce",
+    "text": "<|user|> Jelaskan konsep erpnext (python) <|assistant|> centralized system. - **Projects**: Deliver both internal and external projects on time, budget and profitability. Track tasks, timesheets, and issues by project. More Under the Hood - **Frappe Framework**: A full-stack web application framework written in <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-frappe-erpnext",
+    "license": "GPL-3.0",
+    "charCount": 320
+  },
+  {
+    "id": "dat_75f463941f2b_my76zx4k",
+    "createdAt": "2026-12-28T11:27:06.356Z",
+    "updatedAt": "2026-12-28T11:27:06.356Z",
+    "hash": "b485089f83fb11a0979e88d004d1e0cb47106679d2728bde93c65412d16228a0",
+    "text": "<|user|> Jelaskan konsep erpnext (python) <|assistant|> Python and JavaScript. The framework provides a robust foundation for building web applications, including a database abstraction layer, user authentication, and a REST API. - **Frappe UI**: A Vue-based UI library, to provide a modern user interface. The <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-frappe-erpnext",
+    "license": "GPL-3.0",
+    "charCount": 318
   }
 ]
