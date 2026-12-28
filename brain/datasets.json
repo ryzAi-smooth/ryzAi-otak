@@ -44796,5 +44796,83 @@
     "source": "gh-auto-getstream-stream-chat-android",
     "license": "NOASSERTION",
     "charCount": 331
+  },
+  {
+    "id": "dat_46072c928bd8_my76kbc6",
+    "createdAt": "2026-12-28T11:14:58.278Z",
+    "updatedAt": "2026-12-28T11:14:58.278Z",
+    "hash": "6676d9b453ca7e5d66d655a0a69219552e70313b7e2c2407b02075df1a7495d9",
+    "text": "<|user|> Jelaskan konsep node (nodejs) <|assistant|> Node.js Node.js is an open-source, cross-platform JavaScript runtime environment. For information on using Node.js, see the [Node.js website][]. The Node.js project uses an open governance model. The [OpenJS Foundation][] provides support for the project. <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-nodejs-node",
+    "license": "NOASSERTION",
+    "charCount": 316
+  },
+  {
+    "id": "dat_68d02860ee8d_my76kbkg",
+    "createdAt": "2026-12-28T11:14:58.576Z",
+    "updatedAt": "2026-12-28T11:14:58.576Z",
+    "hash": "5886476048a4a4fa408d9be4e533598b51568e58ddc0f6d8d6171ea3cdce289e",
+    "text": "<|user|> Jelaskan konsep node (nodejs) <|assistant|> Contributors are expected to act in a collaborative manner to move the project forward. We encourage the constructive exchange of contrary opinions and compromise. The TSC reserves the right to limit or block contributors who repeatedly act in ways that <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-nodejs-node",
+    "license": "NOASSERTION",
+    "charCount": 314
+  },
+  {
+    "id": "dat_159948f2ec9b_my76kbn9",
+    "createdAt": "2026-12-28T11:14:58.677Z",
+    "updatedAt": "2026-12-28T11:14:58.677Z",
+    "hash": "4b40544559acb2063b8b01a106ffd57b7c366c228c8753b8e59305be4c326118",
+    "text": "<|user|> Jelaskan konsep node (nodejs) <|assistant|> discourage, exhaust, or otherwise negatively affect other participants. **This project has a [Code of Conduct][].** Table of contents * Support * Release types * Download * LTS, Current and Alpha releases * Nightly releases * API documentation * Verifying <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-nodejs-node",
+    "license": "NOASSERTION",
+    "charCount": 316
+  },
+  {
+    "id": "dat_4e6c424081a2_my76kbwa",
+    "createdAt": "2026-12-28T11:14:59.002Z",
+    "updatedAt": "2026-12-28T11:14:59.002Z",
+    "hash": "ed87fb03ddf79a75b253a1da73904cc3c1c4e273d163f1450a34025da3d612b4",
+    "text": "<|user|> Jelaskan konsep node (nodejs) <|assistant|> binaries * Building Node.js * Security * Contributing to Node.js * Current project team members * TSC (Technical Steering Committee) * Collaborators * Triagers * Release keys * License Support Looking for help? Check out the instructions for getting support. <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-nodejs-node",
+    "license": "NOASSERTION",
+    "charCount": 319
+  },
+  {
+    "id": "dat_53607e090dca_my76kc2p",
+    "createdAt": "2026-12-28T11:14:59.233Z",
+    "updatedAt": "2026-12-28T11:14:59.233Z",
+    "hash": "b4f6a01987bda9b7fb25a11d32503c28f56f7ce9a7233643f1a7d2294e078b8b",
+    "text": "<|user|> Jelaskan konsep node (nodejs) <|assistant|> Release types Node.js follows semantic versioning. * **Alpha**: Under active development where semver-major changes are allowed. Each October, a new release line (for example, Node.js 27) branches off `main` and receives Alpha releases (for example, <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-nodejs-node",
+    "license": "NOASSERTION",
+    "charCount": 310
+  },
+  {
+    "id": "dat_38fa59f1db8d_my76kcfw",
+    "createdAt": "2026-12-28T11:14:59.708Z",
+    "updatedAt": "2026-12-28T11:14:59.708Z",
+    "hash": "183dd0c000477cfc32bae9dab9c547cf8f890e66cc6669ad19670200a0d6c52f",
+    "text": "<|user|> Jelaskan konsep node (nodejs) <|assistant|> `27.0.0-alpha.0.0.0`) for 6 months, then are promoted to Current (see below) each April. Alpha releases are signed, tagged, and tested through CITGM, but their API and ABI may change between releases. They are intended for library authors and CI pipelines, not <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-nodejs-node",
+    "license": "NOASSERTION",
+    "charCount": 321
   }
 ]
