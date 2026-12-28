@@ -90309,5 +90309,83 @@
     "source": "gh-auto-mjancarik-merkur",
     "license": "MIT",
     "charCount": 313
+  },
+  {
+    "id": "dat_e80ea358acfe_my7vnsa9",
+    "createdAt": "2026-12-28T22:57:30.609Z",
+    "updatedAt": "2026-12-28T22:57:30.609Z",
+    "hash": "d1cc68a9bc1c1d0a7f20349625f91b8ea1cc413c11795e6ad4772938a5783488",
+    "text": "<|user|> Jelaskan konsep openvector (nodejs) <|assistant|> openvector raster-to-vector conversion in the browser, on the desktop, in the terminal, and in node.js. --- openvector turns png, jpeg, bmp, gif, and tiff images into editable vectors. one rust engine powers the web editor, native desktop app, cli, and <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-microck-openvector",
+    "license": "AGPL-3.0",
+    "charCount": 319
+  },
+  {
+    "id": "dat_527196af6beb_my7vnsj8",
+    "createdAt": "2026-12-28T22:57:30.932Z",
+    "updatedAt": "2026-12-28T22:57:30.932Z",
+    "hash": "9f497921a4a3470726a1c6b8573ceaf4c488e468378aee6de3e23e9f2df2ae6f",
+    "text": "<|user|> Jelaskan konsep openvector (nodejs) <|assistant|> node-api library. tracing always runs on your device: the web editor works in the browser tab and never uploads your images. web editor | build | cli and node api | changelog | verification | release runbook what it does - automatic tracing, manual palettes, <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-microck-openvector",
+    "license": "AGPL-3.0",
+    "charCount": 325
+  },
+  {
+    "id": "dat_e95f586b3aed_my7vnsy1",
+    "createdAt": "2026-12-28T22:57:31.465Z",
+    "updatedAt": "2026-12-28T22:57:31.465Z",
+    "hash": "5003cafe16098255fd3beb02818efe87c5a4c24d769c0694ed68475277f968eb",
+    "text": "<|user|> Jelaskan konsep openvector (nodejs) <|assistant|> segmentation editing, and background removal. - svg, pdf, eps, ai, dxf, and emf export, plus rasterized png, jpeg, bmp, and tiff output. - batch conversion, saved advanced profiles, and recent basic settings. - a native gpui desktop interface, also available <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-microck-openvector",
+    "license": "AGPL-3.0",
+    "charCount": 325
+  },
+  {
+    "id": "dat_365e871eee00_my7vnt98",
+    "createdAt": "2026-12-28T22:57:31.868Z",
+    "updatedAt": "2026-12-28T22:57:31.868Z",
+    "hash": "20dc23a58e94f6d4bebc1f4f63e280b912383326bba3485837ff07fee7e7f0d9",
+    "text": "<|user|> Jelaskan konsep openvector (nodejs) <|assistant|> in the browser, with the same engine available to scripts. use it in the browser open openvector.app/editor. there is nothing to install and no account. it is the same gpui editor as the desktop app, compiled to webassembly. images stay in the tab's memory and <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-microck-openvector",
+    "license": "AGPL-3.0",
+    "charCount": 327
+  },
+  {
+    "id": "dat_b7e3f00a666b_my7vntig",
+    "createdAt": "2026-12-28T22:57:32.200Z",
+    "updatedAt": "2026-12-28T22:57:32.200Z",
+    "hash": "c9141dde100adca763019cb767c34637f6e73d46f79ffd2d08cd14af88966f5a",
+    "text": "<|user|> Jelaskan konsep openvector (nodejs) <|assistant|> are never uploaded; exports download straight to your device. the editor needs webgl2 and a browser with shared webassembly memory. to build or self-host it, see web/README.md. download download the desktop app from github releases. each package includes its <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-microck-openvector",
+    "license": "AGPL-3.0",
+    "charCount": 325
+  },
+  {
+    "id": "dat_63f6a1a23711_my7vntry",
+    "createdAt": "2026-12-28T22:57:32.542Z",
+    "updatedAt": "2026-12-28T22:57:32.542Z",
+    "hash": "8f98ce53fe15ff75d9314edbd2693e2117080ebb00a89a33566a10a899352003",
+    "text": "<|user|> Jelaskan konsep openvector (nodejs) <|assistant|> third-party notices. v0.3.0 | platform | package | run | --- | macos, apple silicon | dmg | open the disk image and drag OpenVector to Applications | | macos, intel | dmg | open the disk image and drag OpenVector to Applications | | linux, amd64 | AppImage, <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-microck-openvector",
+    "license": "AGPL-3.0",
+    "charCount": 324
   }
 ]
