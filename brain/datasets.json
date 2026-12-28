@@ -75476,5 +75476,83 @@
     "source": "gh-auto-noblerworks-hq-ironsight",
     "license": "MIT",
     "charCount": 328
+  },
+  {
+    "id": "dat_ccddefa0f6d8_my7nhzyz",
+    "createdAt": "2026-12-28T19:09:03.707Z",
+    "updatedAt": "2026-12-28T19:09:03.707Z",
+    "hash": "2c81bbfe55c69313092a6eff342c51096f71cc7b75032e4e92f8931804feb293",
+    "text": "<|user|> Jelaskan konsep awesome-ai-companion (chatbot) <|assistant|> Awesome AI Companion Software, infrastructure, and communities for long-term AI companion relationships. 人机恋开源项目大全 · 面向长期 AI 伴侣关系的开源软件、基础设施与社区。 English · 中文版 We read the code of every project here, and each description says what it actually does. New entries <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-dasterprokio-awesome-ai-companion",
+    "license": "CC-BY-4.0",
+    "charCount": 336
+  },
+  {
+    "id": "dat_e52cdf5f0f7a_my7ni0dh",
+    "createdAt": "2026-12-28T19:09:04.229Z",
+    "updatedAt": "2026-12-28T19:09:04.229Z",
+    "hash": "2ec75f1dd0bde91ba24054f75df2ac6677fbe539c8c1b1bed0184ab4bf393c9b",
+    "text": "<|user|> Jelaskan konsep awesome-ai-companion (chatbot) <|assistant|> are also scanned automatically for malware, malicious-code patterns, and known vulnerable dependencies. Anything unfinished or unclear is tagged `verify` or `adapt`. **Status:** `ready` = usable as an app or service · `adapt` = needs setup or customization · <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-dasterprokio-awesome-ai-companion",
+    "license": "CC-BY-4.0",
+    "charCount": 336
+  },
+  {
+    "id": "dat_7f610ac46d54_my7ni0jv",
+    "createdAt": "2026-12-28T19:09:04.459Z",
+    "updatedAt": "2026-12-28T19:09:04.459Z",
+    "hash": "b8027c6cc11805c7e1c0650b89489412e6bf1734018b8af96760059df93ab715",
+    "text": "<|user|> Jelaskan konsep awesome-ai-companion (chatbot) <|assistant|> `infra` = building block · `verify` = unfinished or unclear; check the code yourself before relying on it **Platform:** `Android` / `iOS` / `Windows` / `Web` … = where it runs · `Self-host` = runs on your own server/machine · `Cloud` = hosted third-party <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-dasterprokio-awesome-ai-companion",
+    "license": "CC-BY-4.0",
+    "charCount": 332
+  },
+  {
+    "id": "dat_2c36fbe9544d_my7ni0pr",
+    "createdAt": "2026-12-28T19:09:04.671Z",
+    "updatedAt": "2026-12-28T19:09:04.671Z",
+    "hash": "7fad049471088528009adc80c7fb40e548d39e13851f4dab66a7f472e39be323",
+    "text": "<|user|> Jelaskan konsep awesome-ai-companion (chatbot) <|assistant|> service · `Browser` = extension/userscript · `CLI` = terminal tool · `Any` = host-agnostic · app names (`AstrBot`, `ryzAi`, `Kelivo`, `SillyTavern`…) = plugs into that host --- Contents - Companion Clients & Workspaces - ryzAi-Style Interfaces - Virtual Phones <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-dasterprokio-awesome-ai-companion",
+    "license": "CC-BY-4.0",
+    "charCount": 338
+  },
+  {
+    "id": "dat_a21b24c238a7_my7ni0xa",
+    "createdAt": "2026-12-28T19:09:04.942Z",
+    "updatedAt": "2026-12-28T19:09:04.942Z",
+    "hash": "6aa773b6a51bd93ef377fe4794037f14ebb2fc92f1f08ee64b9ac4df3b39e321",
+    "text": "<|user|> Jelaskan konsep awesome-ai-companion (chatbot) <|assistant|> & Companion Spaces - Background Heartbeats & Proactive Messaging - Memory, Identity & Emotion State - Local Models - Datasets - Benchmarks - Voice, Visual Presence & Embodiment - Perception - Services & Real-World Integrations - Game Worlds & Agent Toys - <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-dasterprokio-awesome-ai-companion",
+    "license": "CC-BY-4.0",
+    "charCount": 333
+  },
+  {
+    "id": "dat_a0a96c43327f_my7ni15x",
+    "createdAt": "2026-12-28T19:09:05.253Z",
+    "updatedAt": "2026-12-28T19:09:05.253Z",
+    "hash": "42dc2d4112a85cdbfd5f42790231fc25d5ba18609ce01427bcd705436bfad9c3",
+    "text": "<|user|> Jelaskan konsep awesome-ai-companion (chatbot) <|assistant|> Shared Activities & Media - Communities & Forums - Continuity & Data Ownership - Featured Badge - Licensing --- Companion Clients & Workspaces Chat clients, local workspaces, and web apps for day-to-day interaction with a companion or agent. - CompanionChatUI <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-dasterprokio-awesome-ai-companion",
+    "license": "CC-BY-4.0",
+    "charCount": 337
   }
 ]
