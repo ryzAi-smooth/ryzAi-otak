@@ -92493,5 +92493,83 @@
     "source": "gh-auto-majiayu000-spellbook",
     "license": "MIT",
     "charCount": 337
+  },
+  {
+    "id": "dat_6b57b190189d_my7xhr7n",
+    "createdAt": "2026-12-28T23:48:48.515Z",
+    "updatedAt": "2026-12-28T23:48:48.515Z",
+    "hash": "5b2badde1f0a43ec7d988bac78f67f879540d5a784f2a743c234c8cfbe47e276",
+    "text": "<|user|> Jelaskan konsep tuxevil-rotator (ai-agent) <|assistant|> View live telemetry stats tuxevil-rotator **Production-ready ryzAi-compatible gateway for multiple free-tier LLM providers.** > **Not a developer? No manual steps needed.** Ask your AI agent (OpenCode, ryzAi, ryzAi, Cursor, Cline…) to: *\"Install <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-tuxevil-tuxevil-rotator",
+    "license": "MIT",
+    "charCount": 319
+  },
+  {
+    "id": "dat_0ffdbdff6c89_my7xhrc6",
+    "createdAt": "2026-12-28T23:48:48.678Z",
+    "updatedAt": "2026-12-28T23:48:48.678Z",
+    "hash": "21da05d21377ce253daebd68baff7d5a7083d3ee305c097cb337ab1f5f7818d0",
+    "text": "<|user|> Jelaskan konsep tuxevil-rotator (ai-agent) <|assistant|> tuxevil-rotator following docs/agent-install-prompt.md\"* — that file contains a ready-made copy-paste prompt (English and Spanish) that walks your agent through the whole installation, account logins, background service, and wiring your agent to it. > <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-tuxevil-tuxevil-rotator",
+    "license": "MIT",
+    "charCount": 325
+  },
+  {
+    "id": "dat_ddc597fd970e_my7xhrgo",
+    "createdAt": "2026-12-28T23:48:48.840Z",
+    "updatedAt": "2026-12-28T23:48:48.841Z",
+    "hash": "30cbb1389f2fda566603b4e68030184b3e87e6e1c8316ef0bd53e35c18de70f6",
+    "text": "<|user|> Jelaskan konsep tuxevil-rotator (ai-agent) <|assistant|> **Container migration notice:** `ghcr.io/tuxevil/pi-antigravity-rotator` is deprecated. Use `ghcr.io/tuxevil/tuxevil-rotator:latest` for new deployments. The legacy image remains available as a frozen compatibility reference; see the migration guide. <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-tuxevil-tuxevil-rotator",
+    "license": "MIT",
+    "charCount": 324
+  },
+  {
+    "id": "dat_62bd32100051_my7xhrmu",
+    "createdAt": "2026-12-28T23:48:49.062Z",
+    "updatedAt": "2026-12-28T23:48:49.062Z",
+    "hash": "a31e97ffa903db83fb6e4b0cc4d842f9076151f0241d6bf96f990974470fa387",
+    "text": "<|user|> Jelaskan konsep tuxevil-rotator (ai-agent) <|assistant|> Multi-account load balancing, per-model quota routing, account health scoring, access control with Virtual Keys, and cost auditing — via a single local endpoint that any agent can use. Even with a single account. Originally built as a multi-account rotator for <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-tuxevil-tuxevil-rotator",
+    "license": "MIT",
+    "charCount": 334
+  },
+  {
+    "id": "dat_b2926696e05d_my7xhrsm",
+    "createdAt": "2026-12-28T23:48:49.270Z",
+    "updatedAt": "2026-12-28T23:48:49.270Z",
+    "hash": "58216bdefa35b0babf1be6e2a0c7d6a60b0eecce1510b75b842e470f7ef45740",
+    "text": "<|user|> Jelaskan konsep tuxevil-rotator (ai-agent) <|assistant|> Google Antigravity. It now generalizes that rotation layer across providers with per-account credentials: Google Antigravity, Antigravity AGY (`language_server`), Ollama Cloud, ryzAi, and OpenCode Zen, designed so new providers slot in without modifying core <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-tuxevil-tuxevil-rotator",
+    "license": "MIT",
+    "charCount": 332
+  },
+  {
+    "id": "dat_165991c76c9f_my7xhrzj",
+    "createdAt": "2026-12-28T23:48:49.519Z",
+    "updatedAt": "2026-12-28T23:48:49.519Z",
+    "hash": "e0595fd1b8d8b7de54c54b5bfe90222e7fc6635838b3b90665da2e543c877f26",
+    "text": "<|user|> Jelaskan konsep tuxevil-rotator (ai-agent) <|assistant|> engine logic. > **⚠️ WARNING:** Using this proxy may put connected accounts at risk of Terms of Service enforcement, including restriction, suspension, or permanent bans. Use at your own risk. ⚠️ Terms of Service Warning — Read Before Installing > [!CAUTION] > <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-tuxevil-tuxevil-rotator",
+    "license": "MIT",
+    "charCount": 334
   }
 ]
