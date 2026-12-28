@@ -56639,5 +56639,83 @@
     "source": "gh-auto-netdata-netdata",
     "license": "GPL-3.0",
     "charCount": 326
+  },
+  {
+    "id": "dat_419768910d7e_my7d8273",
+    "createdAt": "2026-12-28T14:21:23.871Z",
+    "updatedAt": "2026-12-28T14:21:23.871Z",
+    "hash": "7e8d38fda7a5bed7a84d803a228434dd3b11886aa2e5068923b5272347af80e4",
+    "text": "<|user|> Jelaskan konsep xipki (rest-api) <|assistant|> XiPKI XiPKI (e**X**tensible s**I**mple **P**ublic **K**ey **I**nfrastructure) is a high-performance, open-source PKI (CA, RA, OCSP) designed for critical infrastructure. It supports both X.509 and C509 (CBOR-encoded) certificates, CRLs and OCSP. Built with <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-xipki-xipki",
+    "license": "NOASSERTION",
+    "charCount": 320
+  },
+  {
+    "id": "dat_066bef1230a2_my7d82em",
+    "createdAt": "2026-12-28T14:21:24.142Z",
+    "updatedAt": "2026-12-28T14:21:24.142Z",
+    "hash": "3205ae21e31346ea2d44208befb41be2ac790538ff0895542fc173958b699a45",
+    "text": "<|user|> Jelaskan konsep xipki (rest-api) <|assistant|> minimal dependencies (only SLF4J, HikariCP, jline and Picocli, besides JDBC drivers) and a compact codebase, it offers native support for post-quantum algorithms (ML-DSA, ML-KEM, composite), Merkle Tree Certificates (MTC) in both formats, HSM integration via <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-xipki-xipki",
+    "license": "NOASSERTION",
+    "charCount": 322
+  },
+  {
+    "id": "dat_6c8635b034b7_my7d82pv",
+    "createdAt": "2026-12-28T14:21:24.547Z",
+    "updatedAt": "2026-12-28T14:21:24.547Z",
+    "hash": "a959d24fdb9e98ec54c0049cc2ac9159a2b252ff29b0271eb256f76d2fdc3c1b",
+    "text": "<|user|> Jelaskan konsep xipki (rest-api) <|assistant|> PKCS#11, SM2/SM3 for Chinese national standards, and fast OCSP at scale. The project author actively contributes to IETF standardization, including co-authoring the C509 specification (CBOR-encoded X.509 certificates) and its test vectors in the COSE Working <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-xipki-xipki",
+    "license": "NOASSERTION",
+    "charCount": 322
+  },
+  {
+    "id": "dat_04919982ab55_my7d8307",
+    "createdAt": "2026-12-28T14:21:24.919Z",
+    "updatedAt": "2026-12-28T14:21:24.919Z",
+    "hash": "ab60059a1b84c2defd2de882a5398659de8e291dd95ff1bb50600b219ee530b4",
+    "text": "<|user|> Jelaskan konsep xipki (rest-api) <|assistant|> Group. See C509 for the implemented drafts. License * The Apache Software License, Version 2.0 Support Please create a new issue. For bug reports, please upload the test data and log files, and describe the XiPKI version, OS, JRE/JDK, and the steps required to <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-xipki-xipki",
+    "license": "NOASSERTION",
+    "charCount": 324
+  },
+  {
+    "id": "dat_20d15036a360_my7d83bw",
+    "createdAt": "2026-12-28T14:21:25.340Z",
+    "updatedAt": "2026-12-28T14:21:25.340Z",
+    "hash": "edc2979cf9b53fe73164a4dc01f03d05a8d2cce4259443d558534fb1318e4f06",
+    "text": "<|user|> Jelaskan konsep xipki (rest-api) <|assistant|> reproduce the bug. Get Started Binaries XiPKI provides one binary `xipki-setup- .tar.gz` for both certificate formats. It contains - the folder `x509` with the configuration files and scripts for X.509, - the folder `c509` with the configuration files and <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-xipki-xipki",
+    "license": "NOASSERTION",
+    "charCount": 319
+  },
+  {
+    "id": "dat_9316a5c914d3_my7d83j7",
+    "createdAt": "2026-12-28T14:21:25.603Z",
+    "updatedAt": "2026-12-28T14:21:25.603Z",
+    "hash": "4117401d9bfda72609465420bc75c7b2051881a6565636599cc3015e6152c294",
+    "text": "<|user|> Jelaskan konsep xipki (rest-api) <|assistant|> scripts for C509, and - the folder `shared` with the files common to both formats. Calling `prepare.sh` in the folder `x509` or `c509` copies the files in `shared` to this folder. All other steps are then also done in this folder. In the following, ` ` stands <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-xipki-xipki",
+    "license": "NOASSERTION",
+    "charCount": 323
   }
 ]
