@@ -86981,5 +86981,83 @@
     "source": "gh-auto-expo-expo",
     "license": "MIT",
     "charCount": 325
+  },
+  {
+    "id": "dat_cc4d5e783e2a_my7tkt6p",
+    "createdAt": "2026-12-28T21:59:12.577Z",
+    "updatedAt": "2026-12-28T21:59:12.577Z",
+    "hash": "411a64cc7082605a352fa26323a32022fff780ae2576141eb8b1e6c6c6d76c68",
+    "text": "<|user|> Jelaskan konsep habbo-downloader (nodejs) <|assistant|> habbo-downloader 2.0 A tiny script to download various files directly from Habbo. **Quick links: COMMANDS - OPTIONS - EXAMPLES - FAQ** Note If you are looking for a specific file or dont want to use habbo-downloader yourself, you can take a look at the <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-higoka-habbo-downloader",
+    "license": "MIT",
+    "charCount": 325
+  },
+  {
+    "id": "dat_e29ba070f9c1_my7tktbu",
+    "createdAt": "2026-12-28T21:59:12.762Z",
+    "updatedAt": "2026-12-28T21:59:12.762Z",
+    "hash": "4d5a7ab17d8036eb0cde6ab49e0a902d4462db3005a2499375e8d34f25649c18",
+    "text": "<|user|> Jelaskan konsep habbo-downloader (nodejs) <|assistant|> resource folder. This folder contains all downloaded files from habbo-downloader and updates automatically every 3 hours. If you like this project feel free to buy me a coffee or ⭐ this repo :) Features - Works on every operating system ✅ - Easy to use 💯 - <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-higoka-habbo-downloader",
+    "license": "MIT",
+    "charCount": 330
+  },
+  {
+    "id": "dat_8b5fde1cceb4_my7tktk9",
+    "createdAt": "2026-12-28T21:59:13.065Z",
+    "updatedAt": "2026-12-28T21:59:13.065Z",
+    "hash": "583131bef163312a7db425713f99c8a2220d58f0a28e105557e61d4752a856c9",
+    "text": "<|user|> Jelaskan konsep habbo-downloader (nodejs) <|assistant|> Blazing Fast ⚡ - Many bug fixes 🐛 Requirements - NodeJS >= 15.0 How to use First, install habbo-downloader: ```bash npm i -g habbo-downloader ``` After installation, you can start the script by typing `habbo-downloader` **or the shorthand** `hdl` into your <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-higoka-habbo-downloader",
+    "license": "MIT",
+    "charCount": 330
+  },
+  {
+    "id": "dat_5e25993f0cf0_my7tktpc",
+    "createdAt": "2026-12-28T21:59:13.248Z",
+    "updatedAt": "2026-12-28T21:59:13.249Z",
+    "hash": "fd22a5a9f069e9dc4dc7e92e7549120f1fd9f1a7964c219f096c447606340412",
+    "text": "<|user|> Jelaskan konsep habbo-downloader (nodejs) <|assistant|> terminal and specifing a command. **Also check out some examples to get started!** ```bash habbo-downloader --command [COMMAND NAME] ``` Options Here is a list of all currently available options. REQUIRED ``` -c OR --command [COMMAND NAME] ``` Defines the <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-higoka-habbo-downloader",
+    "license": "MIT",
+    "charCount": 328
+  },
+  {
+    "id": "dat_9dac49a73ecf_my7tktwr",
+    "createdAt": "2026-12-28T21:59:13.515Z",
+    "updatedAt": "2026-12-28T21:59:13.515Z",
+    "hash": "b255d4dfcfc0694978ca3df70c0d29a0f6ce133e9fff5dbbbc9ceb2abe2c8a7a",
+    "text": "<|user|> Jelaskan konsep habbo-downloader (nodejs) <|assistant|> command to execute. See below the list of all available commands. OPTIONAL ``` -o OR --output [VALUE] ``` Defines the output folder for the downloaded files. **Default**: `./resource` **Value**: `Any valid path works` ``` -d OR --domain [VALUE] ``` Defines <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-higoka-habbo-downloader",
+    "license": "MIT",
+    "charCount": 329
+  },
+  {
+    "id": "dat_a7a7398b3bf2_my7tku0w",
+    "createdAt": "2026-12-28T21:59:13.664Z",
+    "updatedAt": "2026-12-28T21:59:13.664Z",
+    "hash": "461514f52cc1734df8769c69ebdf01cb748e6fa1004ea0deff369df380ac7436",
+    "text": "<|user|> Jelaskan konsep habbo-downloader (nodejs) <|assistant|> from which domain the files should be downloaded. **Default**: `com` **Value**: `com.br, com.tr, com, de, es, fi, fr, it, nl` ``` -r OR --revision ``` If specified, downloads furnitures and furniture icons inside of the revision folder else downloads directly <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-higoka-habbo-downloader",
+    "license": "MIT",
+    "charCount": 332
   }
 ]
