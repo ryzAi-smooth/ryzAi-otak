@@ -85187,5 +85187,83 @@
     "source": "gh-auto-enzoruiz-3dbinpacking",
     "license": "MIT",
     "charCount": 326
+  },
+  {
+    "id": "dat_f3e78b935022_my7sr3th",
+    "createdAt": "2026-12-28T21:36:06.677Z",
+    "updatedAt": "2026-12-28T21:36:06.677Z",
+    "hash": "8317489e49a35dc9d986e1a0453fe226060887e8b175d5635bc22429288cbccc",
+    "text": "<|user|> Jelaskan konsep pronunciada (python) <|assistant|> Demo · Quick start · Results · Docs **Pronunciada** scores each sound, word and sentence offline from a recording and its transcript. https://github.com/user-attachments/assets/4ee4bb96-5a3f-40f0-aa7a-69de84f8182f Accuracy We ranked seven systems in English <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-moglearn-pronunciada",
+    "license": "Apache-2.0",
+    "charCount": 325
+  },
+  {
+    "id": "dat_94402e958eb5_my7sr42k",
+    "createdAt": "2026-12-28T21:36:07.004Z",
+    "updatedAt": "2026-12-28T21:36:07.004Z",
+    "hash": "f8e2173e73448e783961884dbe4cd57d4666df40801c3b7d6945ff4a17d467c3",
+    "text": "<|user|> Jelaskan konsep pronunciada (python) <|assistant|> and four in Mandarin by how closely their sentence accuracy scores matched human ratings. The chart covers all 163 paired tests on learner speech. Rankings on four benchmarks | Dataset | Rank | Top two scores | ---: | speechocean762 | 1/7 | **0.814** vs 0.766 <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-moglearn-pronunciada",
+    "license": "Apache-2.0",
+    "charCount": 327
+  },
+  {
+    "id": "dat_48dab3b2a10b_my7sr4ah",
+    "createdAt": "2026-12-28T21:36:07.289Z",
+    "updatedAt": "2026-12-28T21:36:07.289Z",
+    "hash": "659d2e1bfca04bbb77f7c8078409ece5f15ad783875068360434f92fab73634f",
+    "text": "<|user|> Jelaskan konsep pronunciada (python) <|assistant|> | | OMPAL | 1/4 | **0.717** vs 0.424 | | L2-ARCTIC | tied for 1st of 4 | 0.753 vs 0.753 | | EpaDB | 1/4 | **0.747** vs 0.741 | - **Sentence accuracy** measures agreement with human ratings (Pearson correlation). We tested 2,500 English recordings on <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-moglearn-pronunciada",
+    "license": "Apache-2.0",
+    "charCount": 317
+  },
+  {
+    "id": "dat_2b8df0c59ce9_my7sr4jq",
+    "createdAt": "2026-12-28T21:36:07.622Z",
+    "updatedAt": "2026-12-28T21:36:07.622Z",
+    "hash": "b52dd8e858b6ed9d8af90d16a914a435e168afda815c014a560b934cd69e97ed",
+    "text": "<|user|> Jelaskan konsep pronunciada (python) <|assistant|> speechocean762 and 663 Mandarin recordings on OMPAL. TonePerfect returned 2,496 English scores, so we compared it on those recordings. - **Sound errors** use ROC AUC on L2-ARCTIC and EpaDB. This measures how well each system separates correct sounds from <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-moglearn-pronunciada",
+    "license": "Apache-2.0",
+    "charCount": 322
+  },
+  {
+    "id": "dat_f5b4d1fa02fd_my7sr4q2",
+    "createdAt": "2026-12-28T21:36:07.850Z",
+    "updatedAt": "2026-12-28T21:36:07.850Z",
+    "hash": "1e3bed5853caefa07a64fac6040715c1ba5ca4d8de47f4f8d54b23aaf5d58780",
+    "text": "<|user|> Jelaskan konsep pronunciada (python) <|assistant|> mistakes. The figures are for Pronunciada's 0–1 `score`. Its pass-or-fail `prob` ranks sounds less well here (0.715 and 0.740), behind OpenPronounce. Pronunciada was trained on other recordings from speechocean762 and OMPAL, so it has seen their raters and <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-moglearn-pronunciada",
+    "license": "Apache-2.0",
+    "charCount": 324
+  },
+  {
+    "id": "dat_73b6d244163a_my7sr4vj",
+    "createdAt": "2026-12-28T21:36:08.047Z",
+    "updatedAt": "2026-12-28T21:36:08.047Z",
+    "hash": "34081cfa365c4df19c055aba106a3e12bc3a4cb00014643a438a7dc48ab8d033",
+    "text": "<|user|> Jelaskan konsep pronunciada (python) <|assistant|> prompts. The commercial systems were used as they are. Rankings cover the configurations in our benchmark. OpenPronounce and its distilled model count separately. Overall scores and test method Each comparison uses a paired test at `p Ten languages against <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-moglearn-pronunciada",
+    "license": "Apache-2.0",
+    "charCount": 324
   }
 ]
