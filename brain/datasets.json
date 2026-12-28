@@ -62359,5 +62359,83 @@
     "source": "gh-auto-nattadasu-animeapi",
     "license": "MIT",
     "charCount": 324
+  },
+  {
+    "id": "dat_e4d539336895_my7eltps",
+    "createdAt": "2026-12-28T15:00:05.680Z",
+    "updatedAt": "2026-12-28T15:00:05.680Z",
+    "hash": "4f6cdf3eb00987f05435133f14a638eb103760b50cfebd2a504f28de782a31ed",
+    "text": "<|user|> Jelaskan konsep agentsmith (dashboard) <|assistant|> Built and sponsored by AgentGrid Run GitHub Actions on your own hardware. Hosted CI bills by the minute. AgentSmith is free: you already own the hardware. > **Status: v0, early.** It works on a real fleet. Expect rough edges, and changes to flags and the API <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-agent-grid-agentsmith",
+    "license": "MIT",
+    "charCount": 328
+  },
+  {
+    "id": "dat_07361418ae85_my7elu7d",
+    "createdAt": "2026-12-28T15:00:06.313Z",
+    "updatedAt": "2026-12-28T15:00:06.313Z",
+    "hash": "5b4c8ad48828185fbcc43f37e5dfb9c59cd486a836fb72d7a4a77e6542a2dcde",
+    "text": "<|user|> Jelaskan konsep agentsmith (dashboard) <|assistant|> between releases. Bug reports are welcome. 💡 Why we built this - **We paid over $1,000 a month for CI** on 4-vCPU hosted runners. - **AI agents open pull requests around the clock,** so CI minutes climb without anyone noticing. We now run up to about 12,000 <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-agent-grid-agentsmith",
+    "license": "MIT",
+    "charCount": 328
+  },
+  {
+    "id": "dat_f1f6652226e7_my7elupb",
+    "createdAt": "2026-12-28T15:00:06.959Z",
+    "updatedAt": "2026-12-28T15:00:06.959Z",
+    "hash": "c632467aeef006caca8409d0d1c96b3eec2ef157b2ab5f56cd157509e0c0b074",
+    "text": "<|user|> Jelaskan konsep agentsmith (dashboard) <|assistant|> CI minutes a day. - **We pay $0 a month for CI today:** a Mac mini we already owned, plus 4 cloud VMs covered by startup credits. Without credits, those VMs would list at about $640 a month, still far below the $2.1–4.4K the same minutes cost at GitHub's Linux <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-agent-grid-agentsmith",
+    "license": "MIT",
+    "charCount": 330
+  },
+  {
+    "id": "dat_546e3abe3a3d_my7elv0h",
+    "createdAt": "2026-12-28T15:00:07.361Z",
+    "updatedAt": "2026-12-28T15:00:07.361Z",
+    "hash": "537a28ca428cfc7f6bc0d579539d0d23b25752ff56e5f6c17eb5b6222ad7a813",
+    "text": "<|user|> Jelaskan konsep agentsmith (dashboard) <|assistant|> 4-core rate. - **A Mac mini we already owned does the most work, at no extra cost.** > 💡 **Tip:** startup cloud credit programs (Azure, AWS, Google Cloud) can cover cloud VMs at first; ours run on credits today. Owned hardware is still the better long-term <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-agent-grid-agentsmith",
+    "license": "MIT",
+    "charCount": 327
+  },
+  {
+    "id": "dat_2f77f8264994_my7elv64",
+    "createdAt": "2026-12-28T15:00:07.564Z",
+    "updatedAt": "2026-12-28T15:00:07.564Z",
+    "hash": "4a6975a5456eece86ae289bab3a588486486fc693a2b7920096441d4030c34ea",
+    "text": "<|user|> Jelaskan konsep agentsmith (dashboard) <|assistant|> deal. **What's next:** more Mac minis. Owned hardware is the cheapest way to absorb CI peaks and cut queue time. CI benchmarks The same GitHub Actions release job finished **81 seconds sooner** on a self-hosted Mac mini and **18 seconds sooner** on a shared <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-agent-grid-agentsmith",
+    "license": "MIT",
+    "charCount": 327
+  },
+  {
+    "id": "dat_e975a74bbc25_my7elvr2",
+    "createdAt": "2026-12-28T15:00:08.318Z",
+    "updatedAt": "2026-12-28T15:00:08.318Z",
+    "hash": "6801116d1aa5009d2810b89b5fb47ee02dd1e20e8c7e50ed03891a7af45b6ae5",
+    "text": "<|user|> Jelaskan konsep agentsmith (dashboard) <|assistant|> Azure VM than on GitHub-hosted Linux. With warm caches, Azure and GitHub-hosted Linux were much closer at **25s** and **27s**. See the full results, cache details, Go race tests and Hugo builds. 🕶️ What it is One open-source binary, `agentsmith`, puts runners <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-agent-grid-agentsmith",
+    "license": "MIT",
+    "charCount": 330
   }
 ]
