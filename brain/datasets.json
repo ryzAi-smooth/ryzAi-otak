@@ -64309,5 +64309,83 @@
     "source": "gh-auto-raslenabb12-memoria",
     "license": "Apache-2.0",
     "charCount": 315
+  },
+  {
+    "id": "dat_31c06fe37be7_my7ftjlv",
+    "createdAt": "2026-12-28T15:34:05.443Z",
+    "updatedAt": "2026-12-28T15:34:05.443Z",
+    "hash": "98779c8f97e64ab1c09d91b8592d42dc36f3eb3a2533a5cbff93051fd9583033",
+    "text": "<|user|> Jelaskan konsep storefront (rest-api) <|assistant|> Spree Commerce Storefront A production-ready, headless ecommerce storefront for Spree Commerce, built with Next.js 16, React 19, and the Spree REST API. Open source (MIT) and free to customize. Live Demo | Quickstart Docs | TypeScript SDK Why This Storefront <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-spree-storefront",
+    "license": "MIT",
+    "charCount": 327
+  },
+  {
+    "id": "dat_ecbb1ca44beb_my7ftjvk",
+    "createdAt": "2026-12-28T15:34:05.792Z",
+    "updatedAt": "2026-12-28T15:34:05.792Z",
+    "hash": "a532797968de566d47eeae49d7d03ba7d34998330a59d61ab96a43ef8e6e6d7c",
+    "text": "<|user|> Jelaskan konsep storefront (rest-api) <|assistant|> **TypeScript SDK.** @spree/sdk is an official typed client for every Store API endpoint (OpenAPI 3.0 documented). Autocomplete and type safety in your editor, no codegen step to maintain. **DTC and B2B out of the box** run both DTC and B2B (wholesale portal) <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-spree-storefront",
+    "license": "MIT",
+    "charCount": 327
+  },
+  {
+    "id": "dat_eab60a588feb_my7ftk9n",
+    "createdAt": "2026-12-28T15:34:06.299Z",
+    "updatedAt": "2026-12-28T15:34:06.299Z",
+    "hash": "5ff63ef11d53206c5b14b99033a508f011e0803cf76af6a3bdbcfc55754ec29c",
+    "text": "<|user|> Jelaskan konsep storefront (rest-api) <|assistant|> from a single instance powered by Spree Channels, with exclusive customer group pricing and product gating. **Multi-region out of the box.** Country, currency, and language switching via URL segments (`/us/en/`, `/de/de/`, `/uk/en/`), powered by Spree Markets. <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-spree-storefront",
+    "license": "MIT",
+    "charCount": 329
+  },
+  {
+    "id": "dat_da28f860a9b0_my7ftket",
+    "createdAt": "2026-12-28T15:34:06.485Z",
+    "updatedAt": "2026-12-28T15:34:06.485Z",
+    "hash": "561ef59ac5dc16c54098202dbad82bb518b9bab2d032cd07a82cf2267c1381a7",
+    "text": "<|user|> Jelaskan konsep storefront (rest-api) <|assistant|> Distinct selling regions bundling geography, currency, and locale in a single store. **One-page checkout.** Guest and authenticated users, multi-shipment, coupon codes, gift cards, and store credit. Stripe, PayPal, and Adyen via Payment Sessions. Card data <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-spree-storefront",
+    "license": "MIT",
+    "charCount": 325
+  },
+  {
+    "id": "dat_23d0a8e22738_my7ftkz7",
+    "createdAt": "2026-12-28T15:34:07.219Z",
+    "updatedAt": "2026-12-28T15:34:07.219Z",
+    "hash": "9f599dc68a20b74bf7fd38b8b61135ade495f054d01918e2d71629dd6fcc13b1",
+    "text": "<|user|> Jelaskan konsep storefront (rest-api) <|assistant|> never touches your server. Swap providers easily. **Transactional emails.** Order confirmation, shipping notification, password reset. Built with react-email, sent via Resend, triggered by Spree webhooks. **Readable by AI agents.** Shopping agents and AI <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-spree-storefront",
+    "license": "MIT",
+    "charCount": 323
+  },
+  {
+    "id": "dat_ba9b3fd53ed5_my7ftl4q",
+    "createdAt": "2026-12-28T15:34:07.418Z",
+    "updatedAt": "2026-12-28T15:34:07.418Z",
+    "hash": "68eee05ef0236b12d0ef6abc3f76e5a7d391d478a8c648d527d166f34a167bbd",
+    "text": "<|user|> Jelaskan konsep storefront (rest-api) <|assistant|> search read the store without scraping it: `/llms.txt` indexes the shop, every product and category page is also served as Markdown, and pages carry schema.org structured data with prices and stock for each variant. See AI Agents. **MIT licensed.** Open source <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-spree-storefront",
+    "license": "MIT",
+    "charCount": 329
   }
 ]
