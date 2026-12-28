@@ -60955,5 +60955,83 @@
     "source": "gh-auto-marker-inc-korea-autorag",
     "license": "Apache-2.0",
     "charCount": 317
+  },
+  {
+    "id": "dat_b064c9e34d91_my7dj6ry",
+    "createdAt": "2026-12-28T14:30:03.025Z",
+    "updatedAt": "2026-12-28T14:30:03.025Z",
+    "hash": "41f0ccdd4fe8dc5e0dfd8b7b3a0a39a9aafb823dbb5af17db20a7cef610d2a31",
+    "text": "<|user|> Jelaskan konsep Concat (ffmpeg) <|assistant|> Concat The free, open-source video editor for Windows, Mac, Linux and Android. **🇬🇧 English** · 🇩🇪 Deutsch · 🇪🇸 Español · 🇫🇷 Français · 🇮🇹 Italiano · 🇳🇱 Nederlands · 🇵🇱 Polski · 🇧🇷 Português (Brasil) · 🇷🇺 Русский · 🇺🇦 Українська · 🇹🇷 <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-jub0t-concat",
+    "license": "AGPL-3.0",
+    "charCount": 318
+  },
+  {
+    "id": "dat_50988eacb308_my7dj72l",
+    "createdAt": "2026-12-28T14:30:03.405Z",
+    "updatedAt": "2026-12-28T14:30:03.405Z",
+    "hash": "b413af0fe3323e75155342f9e43cb50f18ea91d3776e32d7e6b19d81b617aa10",
+    "text": "<|user|> Jelaskan konsep Concat (ffmpeg) <|assistant|> Türkçe · 🇦🇿 Azərbaycanca · 🇭🇷 Hrvatski · 🇭🇺 Magyar · 🇮🇩 Bahasa Indonesia · 🇻🇳 Tiếng Việt · 🇹🇭 ไทย · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇨🇳 简体中文 · 🇹🇼 繁體中文 · 🇸🇦 العربية · 🇮🇱 עברית · 🇮🇷 فارسی · 🇮🇳 हिन्दी · 🇵🇰 اردو · 🇧🇩 বাংলা Paid Sponsors Proxyon <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-jub0t-concat",
+    "license": "AGPL-3.0",
+    "charCount": 320
+  },
+  {
+    "id": "dat_3a98a1191128_my7dj771",
+    "createdAt": "2026-12-28T14:30:03.565Z",
+    "updatedAt": "2026-12-28T14:30:03.565Z",
+    "hash": "bfab8b321d002f9e839eff71cd41fed2727087acd285763f599bfbf821b27c6b",
+    "text": "<|user|> Jelaskan konsep Concat (ffmpeg) <|assistant|> Pay-as-you-go proxies for developers Use code JUB0T for 20% off Contact to advertise Put your product in front of the people who edit with Concat. jub0trd@gmail.com > [!IMPORTANT] > **Get Concat from concatapp.com or GitHub Releases, its two official homes.** <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-jub0t-concat",
+    "license": "AGPL-3.0",
+    "charCount": 322
+  },
+  {
+    "id": "dat_c962b7d600e5_my7dj7d5",
+    "createdAt": "2026-12-28T14:30:03.785Z",
+    "updatedAt": "2026-12-28T14:30:03.785Z",
+    "hash": "bf021dc62c3844178dbad898d89ff0ced445150721494ac86b2bf68077b137ff",
+    "text": "<|user|> Jelaskan konsep Concat (ffmpeg) <|assistant|> It is always free there, with no ads. About Concat is a free, open-source video editor for Windows, macOS, Linux and Android. Cut your video by editing its transcript, turn a long recording into shorts, add captions that follow every word, remove backgrounds, <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-jub0t-concat",
+    "license": "AGPL-3.0",
+    "charCount": 322
+  },
+  {
+    "id": "dat_9f8bd3c05e05_my7dj7ir",
+    "createdAt": "2026-12-28T14:30:03.987Z",
+    "updatedAt": "2026-12-28T14:30:03.987Z",
+    "hash": "efe8442545c6871bf5c4b331b29d61ebef9a7490b233a86f2060e36356e137ad",
+    "text": "<|user|> Jelaskan konsep Concat (ffmpeg) <|assistant|> and export in 4K. No watermark, no account, no subscription. Everything runs on your own computer or phone, the AI included. Install it, drop in your footage and start editing. Captions, voices and background removal download once, then work offline. Your <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-jub0t-concat",
+    "license": "AGPL-3.0",
+    "charCount": 318
+  },
+  {
+    "id": "dat_b25177398389_my7dj7na",
+    "createdAt": "2026-12-28T14:30:04.150Z",
+    "updatedAt": "2026-12-28T14:30:04.150Z",
+    "hash": "2e1dd0aacafb6205f939d493355150a5051d5d7aa7678fb97c843eb82e43c28c",
+    "text": "<|user|> Jelaskan konsep Concat (ffmpeg) <|assistant|> footage stays with you. **Made for:** TikTok videos, Instagram Reels, YouTube Shorts and full-length YouTube videos, tutorials, screen recordings, podcast clips and memes. **Ready for AI agents:** a built-in MCP server lets ryzAi and other agents edit video <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-jub0t-concat",
+    "license": "AGPL-3.0",
+    "charCount": 320
   }
 ]
