@@ -91869,5 +91869,83 @@
     "source": "gh-auto-esphome-esphome",
     "license": "NOASSERTION",
     "charCount": 132
+  },
+  {
+    "id": "dat_7ca2603bca3d_my7wzb6r",
+    "createdAt": "2026-12-28T23:34:27.939Z",
+    "updatedAt": "2026-12-28T23:34:27.939Z",
+    "hash": "d5b34785cb141ec415e5a618eeede516c04357b039948952c67dc965623da9b1",
+    "text": "<|user|> Jelaskan konsep ethical-genealogy-agent-kit (python) <|assistant|> Start here · Human desk · ryzAi plugin · ryzAi Bot plugin · Use one piece · UI engine · Archive playbook · Citations · Lab page An open-source, zero-dependency starter kit, multi-agent coordination harness, ethical archive playbook, skill bundle, and **plugin <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-starl3xx-ethical-genealogy-agent-kit",
+    "license": "MIT",
+    "charCount": 343
+  },
+  {
+    "id": "dat_96e0d0dc29a4_my7wzbfz",
+    "createdAt": "2026-12-28T23:34:28.271Z",
+    "updatedAt": "2026-12-28T23:34:28.271Z",
+    "hash": "077e04704bbe1401114bbcdd76d82861611a18719e896145eb305d8bad4128c8",
+    "text": "<|user|> Jelaskan konsep ethical-genealogy-agent-kit (python) <|assistant|> for ryzAi and ryzAi Bot** for running **ryzAi, ryzAi, ryzAi, ryzAi Bot, ryzAi Build, and other AI research agents** on family history without hallucinating ancestors, colliding across branches, leaking living relatives' data, or violating archive terms of <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-starl3xx-ethical-genealogy-agent-kit",
+    "license": "MIT",
+    "charCount": 339
+  },
+  {
+    "id": "dat_9b8ee920209e_my7wzbkd",
+    "createdAt": "2026-12-28T23:34:28.429Z",
+    "updatedAt": "2026-12-28T23:34:28.429Z",
+    "hash": "18238c829d14b4785e5d9e4efad3cf5a2786962a0d7684bea0c89529f130e1da",
+    "text": "<|user|> Jelaskan konsep ethical-genealogy-agent-kit (python) <|assistant|> service. Built from real-world multi-agent genealogical research and standing on the shoulders of the open-source AI genealogy community (see `CITATIONS.md`). Overview page under Lab at starl3xx.fun/genealogy. --- Start here **1. Get the kit.** In ryzAi, this <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-starl3xx-ethical-genealogy-agent-kit",
+    "license": "MIT",
+    "charCount": 343
+  },
+  {
+    "id": "dat_75c08a0abb7b_my7wzbpv",
+    "createdAt": "2026-12-28T23:34:28.627Z",
+    "updatedAt": "2026-12-28T23:34:28.627Z",
+    "hash": "3d10f0f90345cc48662ef0472a924ce24e8d73ffb189fb3059ad1baf10c06302",
+    "text": "<|user|> Jelaskan konsep ethical-genealogy-agent-kit (python) <|assistant|> line is enough. (ryzAi Build · older ryzAi) ```text /plugin install ethical-genealogy-agent-kit --marketplace starl3xx/ethical-genealogy-agent-kit ``` For every other agent, get the files. Do this beside the folder of your family research, not inside it: <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-starl3xx-ethical-genealogy-agent-kit",
+    "license": "MIT",
+    "charCount": 338
+  },
+  {
+    "id": "dat_324ac58f7114_my7wzbw1",
+    "createdAt": "2026-12-28T23:34:28.849Z",
+    "updatedAt": "2026-12-28T23:34:28.849Z",
+    "hash": "b5efb246ae9b09da5defb31e883c2240d82da62c70a6a765fbf2da8d87271a86",
+    "text": "<|user|> Jelaskan konsep ethical-genealogy-agent-kit (python) <|assistant|> ```bash git clone https://github.com/starl3xx/ethical-genealogy-agent-kit.git ``` **2. Open the setup page.** Go to the folder of your own family research, and choose one way. In the chat with your agent, say this (later, “Open my setup page” is enough): <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-starl3xx-ethical-genealogy-agent-kit",
+    "license": "MIT",
+    "charCount": 338
+  },
+  {
+    "id": "dat_292c2126371e_my7wzc09",
+    "createdAt": "2026-12-28T23:34:29.001Z",
+    "updatedAt": "2026-12-28T23:34:29.001Z",
+    "hash": "f3180f68dfb0899323d70a5694993ca0a484d8d1cd3f9109b7ff5f241e4e5c64",
+    "text": "<|user|> Jelaskan konsep ethical-genealogy-agent-kit (python) <|assistant|> ```text Set up the Ethical Genealogy Agent Kit and open the setup page. ``` In ryzAi or ryzAi Build: ```text /setup ``` In a terminal: ```bash python3 ../ethical-genealogy-agent-kit/tools/setup.py open ``` **3. Choose where your family lived.** The page adds <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-starl3xx-ethical-genealogy-agent-kit",
+    "license": "MIT",
+    "charCount": 342
   }
 ]
