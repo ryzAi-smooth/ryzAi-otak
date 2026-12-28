@@ -55963,5 +55963,83 @@
     "source": "gh-auto-mobxjs-mobx",
     "license": "MIT",
     "charCount": 321
+  },
+  {
+    "id": "dat_d8d1475f0cef_my7bsof1",
+    "createdAt": "2026-12-28T13:41:26.557Z",
+    "updatedAt": "2026-12-28T13:41:26.557Z",
+    "hash": "9534cc96c8d72174d6fef4f1525f0a431cde4ff5f103bd9b63e1045546db149c",
+    "text": "<|user|> Jelaskan konsep open-source-mac-os-apps (javascript) <|assistant|> Awesome macOS Open Source Applications A curated list of open source applications for macOS Audio • Backup • Browser • Chat • Crypto • Database • Dev • Editors • Graphics • Productivity • Utilities List of awesome open source applications for macOS. This list <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-serhii-londar-open-source-mac-os-apps",
+    "license": "CC0-1.0",
+    "charCount": 343
+  },
+  {
+    "id": "dat_4f8094aae7a2_my7bsohh",
+    "createdAt": "2026-12-28T13:41:26.645Z",
+    "updatedAt": "2026-12-28T13:41:26.645Z",
+    "hash": "0b961c04d1509e8e4f50d9cb109fab96902fedcc46b9977ca5f3cfea197e239d",
+    "text": "<|user|> Jelaskan konsep open-source-mac-os-apps (javascript) <|assistant|> contains a lot of native, and cross-platform apps. The main goal of this repository is to find free open source apps and start contributing. Feel free to contribute to the list, any suggestions are welcome! To receive all new or popular applications you can <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-serhii-londar-open-source-mac-os-apps",
+    "license": "CC0-1.0",
+    "charCount": 341
+  },
+  {
+    "id": "dat_ebefa5d00264_my7bsost",
+    "createdAt": "2026-12-28T13:41:27.053Z",
+    "updatedAt": "2026-12-28T13:41:27.053Z",
+    "hash": "a92b8fac280f871c0c9c5f3d0d7fcf50fa8c04f36efe1bae807058247da0bb0c",
+    "text": "<|user|> Jelaskan konsep open-source-mac-os-apps (javascript) <|assistant|> join our telegram channel. Support Hey friend! Help me out for a couple of :beers:! 📊 Statistics | Metric | Count | -------| | 📱 Total Applications | 1506 | | 📂 Categories | 53 | | 🔝 Top Languages | Swift: 840 • TypeScript: 255 • Rust: 237 • JavaScript: <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-serhii-londar-open-source-mac-os-apps",
+    "license": "CC0-1.0",
+    "charCount": 341
+  },
+  {
+    "id": "dat_b25a30197902_my7bsozd",
+    "createdAt": "2026-12-28T13:41:27.289Z",
+    "updatedAt": "2026-12-28T13:41:27.289Z",
+    "hash": "98152f4881acf65745fe91dacc67e7bcc5f61f1666540e295722c63e2a085541",
+    "text": "<|user|> Jelaskan konsep open-source-mac-os-apps (javascript) <|assistant|> 155 • Python: 108 | Contents - AI - Audio - Backup - Blockchain - Browser - Chat - Cryptocurrency - Database - Development - Git - JSON Parsing - Other Development - Web Development - iOS / macOS - Downloader - Editors - CSV - JSON - Markdown - TeX - Text - <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-serhii-londar-open-source-mac-os-apps",
+    "license": "CC0-1.0",
+    "charCount": 341
+  },
+  {
+    "id": "dat_97bf68442afd_my7bsp2z",
+    "createdAt": "2026-12-28T13:41:27.419Z",
+    "updatedAt": "2026-12-28T13:41:27.419Z",
+    "hash": "ffc76ec7db094f345b218a1f9e359f70b0d687e7ae4911ca4c413b89d7334928",
+    "text": "<|user|> Jelaskan konsep open-source-mac-os-apps (javascript) <|assistant|> Extensions - Finance - Finder - Games - Graphics - IDE - Images - Keyboard - Mail - Medical - Menubar - Music - News - Notes - Other - Player - Podcast - Productivity - Screensaver - Security - Sharing Files - Social Networking - Streaming - Subtitles - System <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-serhii-londar-open-source-mac-os-apps",
+    "license": "CC0-1.0",
+    "charCount": 344
+  },
+  {
+    "id": "dat_2545eae75693_my7bspc9",
+    "createdAt": "2026-12-28T13:41:27.753Z",
+    "updatedAt": "2026-12-28T13:41:27.753Z",
+    "hash": "5f0da0a31d8334ec84ec2379e431c9f739037697213c9ca552be94c00a22b9a6",
+    "text": "<|user|> Jelaskan konsep open-source-mac-os-apps (javascript) <|assistant|> - Terminal - Touch Bar - Utilities - VPN & Proxy - Video - Wallpaper - Window Management Applications 🤖 AI (38) - Agent Companion - Menu bar app that lists every ryzAi session on your Mac with its state and usage quotas, and puts idle sessions to sleep to <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-serhii-londar-open-source-mac-os-apps",
+    "license": "CC0-1.0",
+    "charCount": 340
   }
 ]
