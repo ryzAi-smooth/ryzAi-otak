@@ -82379,5 +82379,83 @@
     "source": "gh-auto-natively-ai-assistant-natively-cluely-ai-assistant",
     "license": "NOASSERTION",
     "charCount": 342
+  },
+  {
+    "id": "dat_25f1d6fdf8cc_my7r967b",
+    "createdAt": "2026-12-28T20:54:10.343Z",
+    "updatedAt": "2026-12-28T20:54:10.343Z",
+    "hash": "11666f6cc96202b715fdcb764ec4c69edf3e765264d52d23d44e5c87494b2ff9",
+    "text": "<|user|> Jelaskan konsep mpv_audio_kit (ffmpeg) <|assistant|> An audio player for Flutter apps that play a media library, from a server or from the device. It drives libmpv and FFmpeg through a typed Dart API, on mobile, desktop, TV and the web. ```sh flutter pub add mpv_audio_kit ``` ```dart final player = Player(); <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-ales-drnz-mpv_audio_kit",
+    "license": "BSD-3-Clause",
+    "charCount": 326
+  },
+  {
+    "id": "dat_e54f3236eee3_my7r96bk",
+    "createdAt": "2026-12-28T20:54:10.496Z",
+    "updatedAt": "2026-12-28T20:54:10.496Z",
+    "hash": "aa61141b730240623b1add45a029e3091cb06d9ffbc158df7ea03dcda393cb50",
+    "text": "<|user|> Jelaskan konsep mpv_audio_kit (ffmpeg) <|assistant|> await player.open(Media('https://example.com/audio.flac'), play: true); ``` --- Features Any source A Media opens an HTTP, HLS or DASH URL, an SMB share, a file or an asset. A PcmSource plays samples you write. URLs resolved at the open setSourceResolver gives <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-ales-drnz-mpv_audio_kit",
+    "license": "BSD-3-Clause",
+    "charCount": 330
+  },
+  {
+    "id": "dat_742c52251206_my7r96m9",
+    "createdAt": "2026-12-28T20:54:10.881Z",
+    "updatedAt": "2026-12-28T20:54:10.881Z",
+    "hash": "d29c25c35e406954d7e5979b77a69cf79c11621760ca32e432017eb16969b048",
+    "text": "<|user|> Jelaskan konsep mpv_audio_kit (ffmpeg) <|assistant|> each entry its URL when it opens, or earlier if you turn on the prefetch. Waits for the network A dropped connection plays the cache, then waits on the same entry and tries again every 5 seconds at most. 88 FFmpeg effects Each one is a Dart class with its <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-ales-drnz-mpv_audio_kit",
+    "license": "BSD-3-Clause",
+    "charCount": 325
+  },
+  {
+    "id": "dat_0f475f2407ec_my7r96sh",
+    "createdAt": "2026-12-28T20:54:11.105Z",
+    "updatedAt": "2026-12-28T20:54:11.105Z",
+    "hash": "c1297359375887d22edd8a73f50d955df3d72d6fb659d3f30fb488220916f10c",
+    "text": "<|user|> Jelaskan konsep mpv_audio_kit (ffmpeg) <|assistant|> options. Most gains, frequencies and levels change without rebuilding the filter. Spectrum, PCM and loudness Streams of FFT bands and raw samples of what plays, and of the waveform and the loudness of the whole file. player.analysis measures a track before it <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-ales-drnz-mpv_audio_kit",
+    "license": "BSD-3-Clause",
+    "charCount": 329
+  },
+  {
+    "id": "dat_0afde84437d4_my7r96yt",
+    "createdAt": "2026-12-28T20:54:11.333Z",
+    "updatedAt": "2026-12-28T20:54:11.333Z",
+    "hash": "f017583c9abb9a0a23c4c7de2dcb16fb9053bddb4a6deb730f5835c8864df228",
+    "text": "<|user|> Jelaskan konsep mpv_audio_kit (ffmpeg) <|assistant|> plays. System media controls setMediaSession sends the metadata and applies the commands of the lock screen, notification and media keys. --- Install ```yaml dependencies: mpv_audio_kit: ^0.10.1 ``` Needs Flutter 3.41 or later, and 3.47.4 to build for iOS. The <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-ales-drnz-mpv_audio_kit",
+    "license": "BSD-3-Clause",
+    "charCount": 330
+  },
+  {
+    "id": "dat_0525f3335dc2_my7r979u",
+    "createdAt": "2026-12-28T20:54:11.730Z",
+    "updatedAt": "2026-12-28T20:54:11.730Z",
+    "hash": "4068f355b6cf7793b4d1146dcdfed7dc887e3533667bd13fc96a5c90d9b11c19",
+    "text": "<|user|> Jelaskan konsep mpv_audio_kit (ffmpeg) <|assistant|> first build downloads libmpv and checks its SHA-256. | Platform&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Minimum&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Architectures | libmpv | :--- :--- | | <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-ales-drnz-mpv_audio_kit",
+    "license": "BSD-3-Clause",
+    "charCount": 328
   }
 ]
