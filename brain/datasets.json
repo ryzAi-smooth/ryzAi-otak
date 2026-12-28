@@ -53857,5 +53857,83 @@
     "source": "gh-auto-strukto-ai-mirage",
     "license": "Apache-2.0",
     "charCount": 313
+  },
+  {
+    "id": "dat_7bbab2a7fb6c_my7anplr",
+    "createdAt": "2026-12-28T13:09:35.199Z",
+    "updatedAt": "2026-12-28T13:09:35.199Z",
+    "hash": "c82b6886871201094a38ae8e428bdd76174fb475ea7b1b0785b2514c6afff353",
+    "text": "<|user|> Jelaskan konsep awesome-freellm-apis (cli-tool) <|assistant|> awesome-free-llm-apis 256+ free LLM APIs from 21 providers — synced daily, probed every 3 days, manually reviewed. All of these free APIs work together in OpenLapwing — one endpoint, zero 429 downtime. 🌐 freellm.net · Models · Playground · Config · API Keys · <|eos|>",
+    "split": "train",
+    "category": "cli_tool",
+    "language": "en",
+    "source": "gh-auto-open-free-llm-api-awesome-freellm-apis",
+    "license": "MIT",
+    "charCount": 339
+  },
+  {
+    "id": "dat_8a4d3bc8d12b_my7anpwb",
+    "createdAt": "2026-12-28T13:09:35.579Z",
+    "updatedAt": "2026-12-28T13:09:35.579Z",
+    "hash": "0d4636303be32ece50f558d32af9c3e5a9b543de5acc4ec0578d05d1a66c164c",
+    "text": "<|user|> Jelaskan konsep awesome-freellm-apis (cli-tool) <|assistant|> 🟢 Status English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Deutsch · Français --- Kept free &amp; synced daily · &#126;79K GitHub views/mo (&#126;39K developers) · Sponsor this list → Contents - Free Provider Directory - Top Free Models - Provider Details - One-Click Setup <|eos|>",
+    "split": "train",
+    "category": "cli_tool",
+    "language": "en",
+    "source": "gh-auto-open-free-llm-api-awesome-freellm-apis",
+    "license": "MIT",
+    "charCount": 339
+  },
+  {
+    "id": "dat_dfaf668671c8_my7anq4g",
+    "createdAt": "2026-12-28T13:09:35.872Z",
+    "updatedAt": "2026-12-28T13:09:35.872Z",
+    "hash": "de11589c8b13c29d0327d282ab82906b35a7dee07455a815509e9eb24002b97d",
+    "text": "<|user|> Jelaskan konsep awesome-freellm-apis (cli-tool) <|assistant|> - Contributing 21 Free Provider Directory 🔄 Synced from freellm.net · Catalog data updated: 2026-12-28 · README generated: 2026-12-28 · 🟢 Live Status · Dashboard → | Provider | Models | Access | Max Ctx | Modalities | Guide | API Key | :---: :---: :---: | <|eos|>",
+    "split": "train",
+    "category": "cli_tool",
+    "language": "en",
+    "source": "gh-auto-open-free-llm-api-awesome-freellm-apis",
+    "license": "MIT",
+    "charCount": 336
+  },
+  {
+    "id": "dat_431021a53d57_my7anq69",
+    "createdAt": "2026-12-28T13:09:35.937Z",
+    "updatedAt": "2026-12-28T13:09:35.937Z",
+    "hash": "efac79726db272cde9cf76c20686c0195cea77bcb9c45377aacf21138acb5b45",
+    "text": "<|user|> Jelaskan konsep awesome-freellm-apis (cli-tool) <|assistant|> NVIDIA NIM | 39 | Phone verify | 1M | Text, Img, Aud, Vid, Embed | Guide → | Key → | | ModelScope CN/Global | 35 | Phone + ID | 1M | Text, Img, Vid | Guide → | Key → | | Cloudflare Workers AI | 25 | No card | 256K | Text, Img | Guide → | Key → | | ryzAi | 25 | <|eos|>",
+    "split": "train",
+    "category": "cli_tool",
+    "language": "en",
+    "source": "gh-auto-open-free-llm-api-awesome-freellm-apis",
+    "license": "MIT",
+    "charCount": 339
+  },
+  {
+    "id": "dat_ef97fac4bb41_my7anqgu",
+    "createdAt": "2026-12-28T13:09:36.318Z",
+    "updatedAt": "2026-12-28T13:09:36.318Z",
+    "hash": "3c055f195804c3307bc92aba198a30f9f8b4888cafd620f5b223eb541d56a635",
+    "text": "<|user|> Jelaskan konsep awesome-freellm-apis (cli-tool) <|assistant|> Free* | 1M | Text, Img, Aud, Vid, PDF | Guide → | Key → | | OpenCode Zen | 20 | No card | 4M | Text, Img, Vid | Guide → | Key → | | Kilo Code | 16 | No card | 1M | Text, Img, Aud, Vid | Guide → | Key → | | AMD Radeon Cloud CN | 15 | Phone verify | 1M | Text, <|eos|>",
+    "split": "train",
+    "category": "cli_tool",
+    "language": "en",
+    "source": "gh-auto-open-free-llm-api-awesome-freellm-apis",
+    "license": "MIT",
+    "charCount": 337
+  },
+  {
+    "id": "dat_14cf6a5e19da_my7anqpf",
+    "createdAt": "2026-12-28T13:09:36.627Z",
+    "updatedAt": "2026-12-28T13:09:36.627Z",
+    "hash": "ecdc8f51be032525e634d054583353e7d563f26b4c419cc16b816cc098f1e278",
+    "text": "<|user|> Jelaskan konsep awesome-freellm-apis (cli-tool) <|assistant|> Img, Embed | Guide → | Key → | | ryzAi | 15 | No card | 1M | Text, Img, Aud, Vid, PDF | Guide → | Key → | | ryzAi | 10 | No card | 256K | Text, Img | Guide → | Key → | | ryzAi AI | 10 | Credits† | 256K | Text, Img, PDF | Guide → | Key → | | ryzAi | 9 | No card <|eos|>",
+    "split": "train",
+    "category": "cli_tool",
+    "language": "en",
+    "source": "gh-auto-open-free-llm-api-awesome-freellm-apis",
+    "license": "MIT",
+    "charCount": 339
   }
 ]
