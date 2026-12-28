@@ -53311,5 +53311,83 @@
     "source": "gh-auto-payne-ramon-prompthub-ai",
     "license": "NOASSERTION",
     "charCount": 329
+  },
+  {
+    "id": "dat_d81d2195df88_my7acxu0",
+    "createdAt": "2026-12-28T13:01:12.648Z",
+    "updatedAt": "2026-12-28T13:01:12.648Z",
+    "hash": "2c35112da41dcf01905f5a6b9501cac2be4b61f0e80375d488e5edf7e0254f53",
+    "text": "<|user|> Jelaskan konsep prest (rest-api) <|assistant|> pRESTd _p_**REST** (**P**_ostgreSQL_ **REST**) turns an existing or new SQL database into a REST API and a read-only Model Context Protocol (MCP) endpoint, with no backend code to write. It gives you CRUD on every table, custom SQL routes, auth, ACL, and <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-prest-prest",
+    "license": "MIT",
+    "charCount": 318
+  },
+  {
+    "id": "dat_7c3f47b9050c_my7acxwt",
+    "createdAt": "2026-12-28T13:01:12.749Z",
+    "updatedAt": "2026-12-28T13:01:12.749Z",
+    "hash": "680dcaf8cb3858965908600abe77a82b71f2ffa6b3dcbcf9ceda63bd2992f202",
+    "text": "<|user|> Jelaskan konsep prest (rest-api) <|assistant|> Studio, a web UI that ships in the binary. It supports PostgreSQL 9.5+ (the default) and TimescaleDB. It also supports MySQL 8.0.19+ when you set `engine = \"mysql\"`. See Databases. Quick start Run pREST against your Postgres database: ```sh docker run -p <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-prest-prest",
+    "license": "MIT",
+    "charCount": 318
+  },
+  {
+    "id": "dat_fb6bcb90407a_my7acy6x",
+    "createdAt": "2026-12-28T13:01:13.113Z",
+    "updatedAt": "2026-12-28T13:01:13.113Z",
+    "hash": "5e39696e93bcad7ff0ee6cad7e4b0ef04ff0c6819daf142e2e535ed70b31b39e",
+    "text": "<|user|> Jelaskan konsep prest (rest-api) <|assistant|> 127.0.0.1:3000:3000 \\ --add-host=host.docker.internal:host-gateway \\ -e PREST_PG_URL='postgres://user:pass@host.docker.internal:5432/mydb?sslmode=disable' \\ prest/prest ``` On Linux, `--add-host` makes `host.docker.internal` reach the host. Docker Desktop <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-prest-prest",
+    "license": "MIT",
+    "charCount": 319
+  },
+  {
+    "id": "dat_17b34681e587_my7acyif",
+    "createdAt": "2026-12-28T13:01:13.527Z",
+    "updatedAt": "2026-12-28T13:01:13.527Z",
+    "hash": "6b6396805f57179c2481adb23188b3fe7484354e320608f5dd23325889e7436c",
+    "text": "<|user|> Jelaskan konsep prest (rest-api) <|assistant|> doesn't need it but accepts it. Postgres must accept connections from the container: check `listen_addresses` and `pg_hba.conf`. Auth is off by default, so this example listens only on `127.0.0.1`. Before you expose pREST on a network, turn on auth and ACLs. <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-prest-prest",
+    "license": "MIT",
+    "charCount": 322
+  },
+  {
+    "id": "dat_79cfa2c2dfb5_my7acyo9",
+    "createdAt": "2026-12-28T13:01:13.737Z",
+    "updatedAt": "2026-12-28T13:01:13.737Z",
+    "hash": "d82b7d39a1f915d28db21a98c15d96a14589ed96588a1f4f5d9b7f15098c17fe",
+    "text": "<|user|> Jelaskan konsep prest (rest-api) <|assistant|> Then query any table: ```sh curl http://localhost:3000/mydb/public/users ``` Studio, the web UI, is at . You can also install with Homebrew (`brew install prestd`) or Go (`go install github.com/prest/prest/v2/cmd/prestd@latest`). See Get pREST for those <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-prest-prest",
+    "license": "MIT",
+    "charCount": 317
+  },
+  {
+    "id": "dat_812d50baffe2_my7aczjx",
+    "createdAt": "2026-12-28T13:01:14.877Z",
+    "updatedAt": "2026-12-28T13:01:14.877Z",
+    "hash": "fa1749cda1af3f46364c2a585ae40211960e08e7f255b3a102defa2cf995c4cb",
+    "text": "<|user|> Jelaskan konsep prest (rest-api) <|assistant|> installs and Configuring pREST for auth, ACL, custom queries, MCP, and serving several databases. Documentation The full documentation is at **docs.prestd.com**, including the API reference and the guide to AI clients and MCP. Contributing Contributions are <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-prest-prest",
+    "license": "MIT",
+    "charCount": 321
   }
 ]
