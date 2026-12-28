@@ -78674,5 +78674,83 @@
     "source": "gh-auto-fim-ai-fim-one",
     "license": "NOASSERTION",
     "charCount": 318
+  },
+  {
+    "id": "dat_c9516e3d92d9_my7p4atw",
+    "createdAt": "2026-12-28T19:54:23.828Z",
+    "updatedAt": "2026-12-28T19:54:23.828Z",
+    "hash": "6df18ed29e1e10955a23fd83a718b5356f5b58eae25fa558a03da28d174e88e0",
+    "text": "<|user|> Jelaskan konsep TTV-AB (javascript) <|assistant|> TTV AB A lightweight browser extension that blocks Twitch ads on live streams and VODs while keeping playback stable. 📥 Install > **⚠️ Supported browsers: Firefox 142 or newer and Chromium-based desktop browsers built on Chromium 111 or newer only.** TTV AB <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-gosudrm-ttv-ab",
+    "license": "NOASSERTION",
+    "charCount": 325
+  },
+  {
+    "id": "dat_b885e5f71ec6_my7p4b29",
+    "createdAt": "2026-12-28T19:54:24.129Z",
+    "updatedAt": "2026-12-28T19:54:24.129Z",
+    "hash": "8256e81a24d40d3e02669cd51d2cf7038e7d68a33f8ffb14b40d69b7ee7f444e",
+    "text": "<|user|> Jelaskan konsep TTV-AB (javascript) <|assistant|> can't run on WebKit-based browsers like Orion, or on anything on iOS/iPadOS (every iOS browser is WebKit under the hood). The ad-blocker can't load there and the player goes to a black screen, so please use Firefox or a Chromium-based browser on a computer. | <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-gosudrm-ttv-ab",
+    "license": "NOASSERTION",
+    "charCount": 326
+  },
+  {
+    "id": "dat_9589c8d9b9d7_my7p4bah",
+    "createdAt": "2026-12-28T19:54:24.425Z",
+    "updatedAt": "2026-12-28T19:54:24.425Z",
+    "hash": "cfaf11d83554797b165ec1dd9b6afd566521b8bed73be60ad0096052c209407a",
+    "text": "<|user|> Jelaskan konsep TTV-AB (javascript) <|assistant|> Store | Link | Status | ------ | Firefox Add-ons | TTV AB - Lightweight Twitch.tv Ad Blocker | Stable | | Chrome Web Store | TTV AB - Lightweight, powerful ad blocker | Stable | ✨ Features - ✅ Blocks preroll and midroll ads on live streams and Twitch VODs - ✅ <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-gosudrm-ttv-ab",
+    "license": "NOASSERTION",
+    "charCount": 326
+  },
+  {
+    "id": "dat_f445a8eead4f_my7p4beh",
+    "createdAt": "2026-12-28T19:54:24.569Z",
+    "updatedAt": "2026-12-28T19:54:24.569Z",
+    "hash": "22e46d11e25e6a89eba38a967f15c52fd90ac69df3a71017e573c22de7d034fe",
+    "text": "<|user|> Jelaskan konsep TTV-AB (javascript) <|assistant|> Keeps a clean backup stream playing during ad breaks to reduce black screens, purple screens, and stalls - ✅ Returns to native video quality and audio after recovery, including enhanced HEVC and AV1 qualities when available - ✅ Keeps recovery working in <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-gosudrm-ttv-ab",
+    "license": "NOASSERTION",
+    "charCount": 320
+  },
+  {
+    "id": "dat_01ea62a87c50_my7p4bmz",
+    "createdAt": "2026-12-28T19:54:24.875Z",
+    "updatedAt": "2026-12-28T19:54:24.875Z",
+    "hash": "b01f11fef427dddca7e71dade15997810339febf0d4f723bbeb1cd8e612f79f4",
+    "text": "<|user|> Jelaskan konsep TTV-AB (javascript) <|assistant|> background tabs and Picture-in-Picture - ✅ Removes stale Twitch ad overlays after playback returns - ✅ Stops Twitch ads that shrink the stream into a corner, so the stream stays full size - ✅ Hides Twitch's promotion banners along the bottom of the page while <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-gosudrm-ttv-ab",
+    "license": "NOASSERTION",
+    "charCount": 326
+  },
+  {
+    "id": "dat_f29be61d5f6d_my7p4bt7",
+    "createdAt": "2026-12-28T19:54:25.099Z",
+    "updatedAt": "2026-12-28T19:54:25.099Z",
+    "hash": "7ba428546935568c2412e1da483bd700baf2ec41aa2ef1fe050a720a8873e525",
+    "text": "<|user|> Jelaskan konsep TTV-AB (javascript) <|assistant|> ad blocking is on - ✅ Channel whitelist (Allowed Channels) that lets Twitch ads play on the channels you choose, to support their streamers - ✅ Independent, live-updating controls for Ad Blocking, Ad Spoofing, and Low Quality Fallback - ✅ Optional Ad Spoofing <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-gosudrm-ttv-ab",
+    "license": "NOASSERTION",
+    "charCount": 326
   }
 ]
