@@ -59915,5 +59915,83 @@
     "source": "gh-auto-vikashjeyaraman-opencouncil-contract-inspector",
     "license": "open-source",
     "charCount": 349
+  },
+  {
+    "id": "dat_bfa25b600bcf_my7f3qyo",
+    "createdAt": "2026-12-28T15:14:01.920Z",
+    "updatedAt": "2026-12-28T15:14:01.920Z",
+    "hash": "4c50a4bcaf5af5a0fea3e26691893dfedb69aafce16b8082ce909f788a8e48bc",
+    "text": "<|user|> Jelaskan konsep Tavotto (python) <|assistant|> Tavotto: make AI-drawn research figures publication-ready English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Deutsch · Español · Français · Italiano · Português (Brasil) · Русский **AI drew your research figure. Tavotto™ makes it publication-ready.** Tavotto is a free, <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-tavotto-tavotto",
+    "license": "AGPL-3.0",
+    "charCount": 318
+  },
+  {
+    "id": "dat_03feb128e6f8_my7f3r5g",
+    "createdAt": "2026-12-28T15:14:02.164Z",
+    "updatedAt": "2026-12-28T15:14:02.164Z",
+    "hash": "472437e3381e6dc28a8f3f2db0684441ccf751b0c5acf8a9c613e58f805d24d0",
+    "text": "<|user|> Jelaskan konsep Tavotto (python) <|assistant|> open-source tool for finishing scientific figures. It opens the figure that an AI assistant or your own script already drew (matplotlib, and experimentally ggplot2), or draws one from your data file, and you change titles, legends, curves and the page layout <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-tavotto-tavotto",
+    "license": "AGPL-3.0",
+    "charCount": 322
+  },
+  {
+    "id": "dat_51267c674851_my7f3req",
+    "createdAt": "2026-12-28T15:14:02.498Z",
+    "updatedAt": "2026-12-28T15:14:02.498Z",
+    "hash": "68e937c4550b2a6987a4ed6d42978f721b36e4cd9553eb139411fb30a44cc466",
+    "text": "<|user|> Jelaskan konsep Tavotto (python) <|assistant|> on a canvas. The script stays untouched, your edits are saved in the project folder, and before export the figure is checked against a publication profile (font floor, column width, dpi). Download Needs macOS 14+ on Apple Silicon, macOS 15+ on Intel, or <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-tavotto-tavotto",
+    "license": "AGPL-3.0",
+    "charCount": 317
+  },
+  {
+    "id": "dat_b2672c0ccfd3_my7f3ryh",
+    "createdAt": "2026-12-28T15:14:03.209Z",
+    "updatedAt": "2026-12-28T15:14:03.209Z",
+    "hash": "7cec42483a63496069f24f7a73b61224e7f9da9de1fe3a6d93c256b6b540d00b",
+    "text": "<|user|> Jelaskan konsep Tavotto (python) <|assistant|> Windows x64 (Windows on ARM is neither built nor verified). Linux runs from PyPI (beta). What is supported is decided in one place, docs/support-matrix.json . What it does Start from a data file Pick a CSV, TSV or Excel file with **Figure from data** and <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-tavotto-tavotto",
+    "license": "AGPL-3.0",
+    "charCount": 318
+  },
+  {
+    "id": "dat_7d354a2f063c_my7f3sff",
+    "createdAt": "2026-12-28T15:14:03.819Z",
+    "updatedAt": "2026-12-28T15:14:03.819Z",
+    "hash": "a61f7173caa7bb676cfe06fc2ca5516e86af5d5872a20f55fda4f0b0d42521a1",
+    "text": "<|user|> Jelaskan konsep Tavotto (python) <|assistant|> Tavotto shows a few ways to plot it in one large preview. A line under the preview states what the figure was drawn from (groups, values, rows left out and why), and a short list asks only what needs your confirmation, such as whether error bars show SD, SEM <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-tavotto-tavotto",
+    "license": "AGPL-3.0",
+    "charCount": 322
+  },
+  {
+    "id": "dat_81fb66c70186_my7f3smb",
+    "createdAt": "2026-12-28T15:14:04.067Z",
+    "updatedAt": "2026-12-28T15:14:04.067Z",
+    "hash": "deb6ff667b06013090ad44bc847321a302c6450dc04615c11d6f44fc7bd01e73",
+    "text": "<|user|> Jelaskan konsep Tavotto (python) <|assistant|> or 95% CI. No figure is created until you press **Create editable figure**. With an AI connected (with Pro, Tavotto Agent by default), **Understand data** runs when you open a data file and sends the table name, column names and summary statistics to that AI; <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-tavotto-tavotto",
+    "license": "AGPL-3.0",
+    "charCount": 323
   }
 ]
