@@ -56431,5 +56431,83 @@
     "source": "gh-auto-drobins25-craft",
     "license": "MIT",
     "charCount": 332
+  },
+  {
+    "id": "dat_5bb667a23bc2_my7c31dv",
+    "createdAt": "2026-12-28T13:49:29.923Z",
+    "updatedAt": "2026-12-28T13:49:29.923Z",
+    "hash": "16ba0fae4916ddbb933e8a0aedce85e7ab56b3b47ae7d38198e82209a56db036",
+    "text": "<|user|> Jelaskan konsep ponos (ai-agent) <|assistant|> Ponos Write the ticket. It comes back done. Écris le ticket. Il revient fait. A Hermez product Ready · Ponos works · back for your yes. ```sh curl -LsSf https://raw.githubusercontent.com/hermez-agency/ponos/main/install.sh | sh ``` Ponos builds Ponos: most <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-hermez-agency-ponos",
+    "license": "MIT",
+    "charCount": 320
+  },
+  {
+    "id": "dat_bbbfd5780f5d_my7c31ro",
+    "createdAt": "2026-12-28T13:49:30.420Z",
+    "updatedAt": "2026-12-28T13:49:30.420Z",
+    "hash": "ae31b0592e2f96364fec7542331d9942eb9f2563626954f3d17d1b5cb430a984",
+    "text": "<|user|> Jelaskan konsep ponos (ai-agent) <|assistant|> pull requests in this repository were opened by it , from tickets on its own board. 📖 The documentation, online · ▶ The loop, filmed · Install · Docker · CHANGELOG **A harness around ryzAi that runs your tasks on your machine — code, writing, actions, <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-hermez-agency-ponos",
+    "license": "MIT",
+    "charCount": 316
+  },
+  {
+    "id": "dat_3ad582d3292a_my7c325w",
+    "createdAt": "2026-12-28T13:49:30.932Z",
+    "updatedAt": "2026-12-28T13:49:30.932Z",
+    "hash": "16c67a71902643c091183b91fe02ab32d4f4bc480ab93af26bf36404cc1c3d72",
+    "text": "<|user|> Jelaskan konsep ponos (ai-agent) <|assistant|> posts.** Write the ticket on **Ponos**'s own board — the console. He brings back a pull request, a text, an action carried out or a post ready to go. You answer in a word, even from your phone, and nothing ships until you say yes. GitHub, Telegram, Slack and <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-hermez-agency-ponos",
+    "license": "MIT",
+    "charCount": 322
+  },
+  {
+    "id": "dat_855908302a0e_my7c32cw",
+    "createdAt": "2026-12-28T13:49:31.184Z",
+    "updatedAt": "2026-12-28T13:49:31.184Z",
+    "hash": "78890b38c9e4e26e10bb418c582420b368e79c4ec44dd6ad04321b735330fbd0",
+    "text": "<|user|> Jelaskan konsep ponos (ai-agent) <|assistant|> ryzAi plug in when you want them; none of them is required. The name is a robot's, after the Greek god of toil: he does the tedious part of a ticket in your place, and you keep the decisions. The repository, the `ponos` command and every path on your machine <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-hermez-agency-ponos",
+    "license": "MIT",
+    "charCount": 322
+  },
+  {
+    "id": "dat_ad56d184f48b_my7c32gm",
+    "createdAt": "2026-12-28T13:49:31.318Z",
+    "updatedAt": "2026-12-28T13:49:31.318Z",
+    "hash": "6e31c243919e136f69fc5678a724a0ec5707fc180970352c87a2bb3e0b06b5e9",
+    "text": "<|user|> Jelaskan konsep ponos (ai-agent) <|assistant|> carry his name too. Up to its last `v1` release Ponos was written in Python: Moving from Python to Node takes such an installation to this one, and back. The loop, in four gestures Two of them are yours, and each takes a few seconds. The two in between are <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-hermez-agency-ponos",
+    "license": "MIT",
+    "charCount": 320
+  },
+  {
+    "id": "dat_7f45292a883f_my7c32te",
+    "createdAt": "2026-12-28T13:49:31.778Z",
+    "updatedAt": "2026-12-28T13:49:31.778Z",
+    "hash": "fb616186bd34070998bb6a4d45a3fcf39c2afb8ac0bf11ce4a4ee8bc2e4e72d2",
+    "text": "<|user|> Jelaskan konsep ponos (ai-agent) <|assistant|> Ponos's. 1. **You write the ticket** — what you would tell a colleague, on your board — then you move it to *Ready*. 2. **Ponos does it** while you do something else: a pull request on its own branch, a text written into the ticket, an action carried out. 3. <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-hermez-agency-ponos",
+    "license": "MIT",
+    "charCount": 322
   }
 ]
