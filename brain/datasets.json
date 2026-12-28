@@ -83237,5 +83237,83 @@
     "source": "gh-auto-boundsj-rex-pack",
     "license": "MIT",
     "charCount": 323
+  },
+  {
+    "id": "dat_f4f28e4fd55f_my7riva6",
+    "createdAt": "2026-12-28T21:01:42.751Z",
+    "updatedAt": "2026-12-28T21:01:42.751Z",
+    "hash": "d3bb2fda1eb024ec1d9e52fe2ad2f9856b40326a2e401e57980f399eb9ef9fb1",
+    "text": "<|user|> Jelaskan konsep shopathome (javascript) <|assistant|> Shop at Home Shop at Home allows customers to securely add, edit, view, and remove items such as food and household needs from their list. This repository contains apps that can be used as a starting point for some MS Learn Modules. Because everyone has their <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-johnpapa-shopathome",
+    "license": "MIT",
+    "charCount": 330
+  },
+  {
+    "id": "dat_60ea1d425bf0_my7rivis",
+    "createdAt": "2026-12-28T21:01:43.060Z",
+    "updatedAt": "2026-12-28T21:01:43.060Z",
+    "hash": "14fff707683a4879550432f58d415adc56313881922e9a2c494f1b4cd9949fba",
+    "text": "<|user|> Jelaskan konsep shopathome (javascript) <|assistant|> own preference for JavaScript frameworks, you can choose which one best suits your needs. - The frontend is built using 4 JavaScript frameworks (**Angular 21**, **React 19**, **Svelte 5**, **Vue 3.5**) and can be deployed to **Azure Static Web Apps** - The <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-johnpapa-shopathome",
+    "license": "MIT",
+    "charCount": 327
+  },
+  {
+    "id": "dat_6bbb8cb452db_my7rivlz",
+    "createdAt": "2026-12-28T21:01:43.175Z",
+    "updatedAt": "2026-12-28T21:01:43.175Z",
+    "hash": "81b7705298c6fd0269d9a00674841d9ef61345410035f439bcd193969e58eeba",
+    "text": "<|user|> Jelaskan konsep shopathome (javascript) <|assistant|> sample contains 2 APIs you can choose from: **Azure Functions** (v4 programming model) and a **Fastify 5** server that can be deployed to **Azure Container Apps** Live demos Try all four at **johnpapa.github.io/shopathome**: Angular, React, Svelte and Vue. <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-johnpapa-shopathome",
+    "license": "MIT",
+    "charCount": 327
+  },
+  {
+    "id": "dat_aa82717cd88d_my7rivy1",
+    "createdAt": "2026-12-28T21:01:43.609Z",
+    "updatedAt": "2026-12-28T21:01:43.609Z",
+    "hash": "fb1baad6e4a64ddae2e0e4d5017d550b111e5acf56ee1909f31f48776964259c",
+    "text": "<|user|> Jelaskan konsep shopathome (javascript) <|assistant|> They run on GitHub Pages with sample data in your browser. There is no API or sign-in, and your list resets when you close the tab. Run Shop at Home locally You need Node.js 22.12 or later and Git. You don't need Azure. ```bash git clone <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-johnpapa-shopathome",
+    "license": "MIT",
+    "charCount": 308
+  },
+  {
+    "id": "dat_f4c28072c022_my7riw51",
+    "createdAt": "2026-12-28T21:01:43.861Z",
+    "updatedAt": "2026-12-28T21:01:43.861Z",
+    "hash": "a7f8f36c61d947b807985984a70ac73c4b9846f10ee5c88fa94c9397495c7ca4",
+    "text": "<|user|> Jelaskan konsep shopathome (javascript) <|assistant|> https://github.com/johnpapa/shopathome cd shopathome npm run install:all cd svelte-app && npm run start-svelte-fastify ``` That starts one app with the Fastify API. Each app has its own command: | Folder | Command | Open | ------------------------------- | <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-johnpapa-shopathome",
+    "license": "MIT",
+    "charCount": 327
+  },
+  {
+    "id": "dat_a75a679c0605_my7riw9h",
+    "createdAt": "2026-12-28T21:01:44.021Z",
+    "updatedAt": "2026-12-28T21:01:44.021Z",
+    "hash": "de67331acd7b50060ce492f90d031674e1980ce9d5b068a71cdf4d87c2aad776",
+    "text": "<|user|> Jelaskan konsep shopathome (javascript) <|assistant|> **angular-app** | `npm run start-angular-fastify` | **react-app** | `npm run start-react-fastify` | **svelte-app** | `npm run start-svelte-fastify` | **vue-app** | `npm run start-vue-fastify` These commands set the API's port in a way that needs macOS, Linux <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-johnpapa-shopathome",
+    "license": "MIT",
+    "charCount": 329
   }
 ]
