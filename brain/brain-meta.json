@@ -1,11 +1,11 @@
 {
   "model": "ryzAi Smooth",
   "version": "v1.0",
-  "step": 81000,
+  "step": 81100,
   "paramCount": 116905,
   "vocabSize": 361,
-  "trainingLoss": 0.977,
-  "validationLoss": 5.414,
-  "syncedAt": "2026-12-28T09:21:27.286Z",
+  "trainingLoss": 1.058,
+  "validationLoss": 6.0839,
+  "syncedAt": "2026-12-28T09:21:53.675Z",
   "externalLlmUsed": false
 }
