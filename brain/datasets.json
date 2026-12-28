@@ -67819,5 +67819,83 @@
     "source": "gh-auto-polishedsh-social-sdk",
     "license": "MIT",
     "charCount": 323
+  },
+  {
+    "id": "dat_5df2fdc14f3e_my7id7tp",
+    "createdAt": "2026-12-28T16:45:22.525Z",
+    "updatedAt": "2026-12-28T16:45:22.525Z",
+    "hash": "9e9b9c9edbd8f4361da668f6735eae7625765a39dff19175d934efcb0481ea62",
+    "text": "<|user|> Jelaskan konsep axios (javascript) <|assistant|> > [!IMPORTANT] > **Get Security Updates for Axios v0 & Early Access Provider →** 💎 Platinum sponsors We're passionate about making open source sustainable. Scan your dependency tree to better understand which open source projects need funding. thanks.dev 💜 <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-axios-axios",
+    "license": "MIT",
+    "charCount": 324
+  },
+  {
+    "id": "dat_af4d3e5d8243_my7id85i",
+    "createdAt": "2026-12-28T16:45:22.950Z",
+    "updatedAt": "2026-12-28T16:45:22.950Z",
+    "hash": "67bba2c2bd6b2bf1666debe5bf362d65041e85c68083377df23a4092ebf3a6a6",
+    "text": "<|user|> Jelaskan konsep axios (javascript) <|assistant|> Become a sponsor 💜 Become a sponsor 💜 Become a sponsor 🥇 Gold sponsors Free tools to help with your financial planning needs! principal.com Reduce user friction, prevent account takeover, and get a 360° view of your customer and agentic identities with the <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-axios-axios",
+    "license": "MIT",
+    "charCount": 325
+  },
+  {
+    "id": "dat_f74510b9de4a_my7id8oc",
+    "createdAt": "2026-12-28T16:45:23.628Z",
+    "updatedAt": "2026-12-28T16:45:23.628Z",
+    "hash": "49d32965419f7e03b36ded9f5a18f89f08bae3630d3f4d1232fd1745a62c83c7",
+    "text": "<|user|> Jelaskan konsep axios (javascript) <|assistant|> Descope External IAM platform. descope.com RxDB is a NoSQL database for JavaScript that runs directly in your app. rxdb.info Buy Instagram Likes poprey.com Fun88 is a global online gambling and betting brand founded in 2009, offering a wide range of services <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-axios-axios",
+    "license": "MIT",
+    "charCount": 324
+  },
+  {
+    "id": "dat_640210a384d3_my7id95l",
+    "createdAt": "2026-12-28T16:45:24.249Z",
+    "updatedAt": "2026-12-28T16:45:24.249Z",
+    "hash": "52f9c7653b919e5d32541e6464cfc260640596b23e04997ba1efa8d15e912bd5",
+    "text": "<|user|> Jelaskan konsep axios (javascript) <|assistant|> including sports betting, live casino games, slots, and virtual gaming. global.fun88.com JBO Vietnam is a prominent online entertainment brand in Vietnam, offering sports betting, esports, online casino games, and a wide range of other exciting games. <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-axios-axios",
+    "license": "MIT",
+    "charCount": 317
+  },
+  {
+    "id": "dat_40a8e9181e14_my7id9kx",
+    "createdAt": "2026-12-28T16:45:24.801Z",
+    "updatedAt": "2026-12-28T16:45:24.801Z",
+    "hash": "a755971677a756e9224f29f6609ab6848454543ae20a594e7a825c6f94a99281",
+    "text": "<|user|> Jelaskan konsep axios (javascript) <|assistant|> jbo88b.com JBO Thailand is a prominent online entertainment brand in Thailand, offering sports betting, esports, online casino games, and a wide range of other exciting games. jbo88b.com Scrape websites with a powerful web scraping API without managing <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-axios-axios",
+    "license": "MIT",
+    "charCount": 318
+  },
+  {
+    "id": "dat_34bf0816603d_my7id9ry",
+    "createdAt": "2026-12-28T16:45:25.054Z",
+    "updatedAt": "2026-12-28T16:45:25.054Z",
+    "hash": "dd0b05be6a1f4d5d80cc04e3eb19b8a39f8a2eb7c286f3770527c8f47ab173f7",
+    "text": "<|user|> Jelaskan konsep axios (javascript) <|assistant|> proxies, browsers, or anti-bot defenses. scrapingbee.com Security and long-term support for end-of-life open source software. herodevs.com Social Gaming Platform Sweepico Promo Code Actually the fastest way to run your GitHub Actions. namespace.so Promise <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-axios-axios",
+    "license": "MIT",
+    "charCount": 321
   }
 ]
