@@ -48254,5 +48254,83 @@
     "source": "gh-auto-jaywcjlove-reference",
     "license": "MIT",
     "charCount": 327
+  },
+  {
+    "id": "dat_e3af2bbc894d_my781f9k",
+    "createdAt": "2026-12-28T11:56:16.136Z",
+    "updatedAt": "2026-12-28T11:56:16.136Z",
+    "hash": "03de13bd150d579d8a6e645dde81a222fa8e867d84052fec3192da0d008c924a",
+    "text": "<|user|> Jelaskan konsep stdlib (nodejs) <|assistant|> * * * We believe in a future in which the web is a preferred environment for numerical computation. To help realize this future, we've built stdlib. stdlib ([/ˈstændərd lɪb/][ipa-english] \"standard lib\") is a standard library with an emphasis on numerical and <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-stdlib-js-stdlib",
+    "license": "Apache-2.0",
+    "charCount": 322
+  },
+  {
+    "id": "dat_5ed1bbd7d658_my781fko",
+    "createdAt": "2026-12-28T11:56:16.536Z",
+    "updatedAt": "2026-12-28T11:56:16.536Z",
+    "hash": "797d4022159a5790f3cd09b33d8b4e9e0df7912e7370600e988f641b79d02eaa",
+    "text": "<|user|> Jelaskan konsep stdlib (nodejs) <|assistant|> scientific computation, written in JavaScript (and C) for execution in browsers and in Node.js. The library provides a collection of robust, high performance libraries for mathematics, statistics, data processing, streams, and more and includes many of the <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-stdlib-js-stdlib",
+    "license": "Apache-2.0",
+    "charCount": 319
+  },
+  {
+    "id": "dat_03297b0cf602_my781fmr",
+    "createdAt": "2026-12-28T11:56:16.611Z",
+    "updatedAt": "2026-12-28T11:56:16.611Z",
+    "hash": "6088530ec728d12194d1b5baf9987dbbb731f03480d436c0f0373742853eba44",
+    "text": "<|user|> Jelaskan konsep stdlib (nodejs) <|assistant|> utilities you would expect from a standard library. What sets stdlib apart is its fully decomposable architecture, which allows you to swap out and mix and match APIs and functionality to cater to your exact preferences and use cases. When you use stdlib, you <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-stdlib-js-stdlib",
+    "license": "Apache-2.0",
+    "charCount": 322
+  },
+  {
+    "id": "dat_ba22a6b10971_my781fu4",
+    "createdAt": "2026-12-28T11:56:16.876Z",
+    "updatedAt": "2026-12-28T11:56:16.876Z",
+    "hash": "96a5ebd9c19c0ada3c95ae05eaf32270e9f88cedff9a492f6e5e778954333071",
+    "text": "<|user|> Jelaskan konsep stdlib (nodejs) <|assistant|> can be confident that you are using the most thorough, rigorous, well-written, studied, documented, tested, measured, and high-quality code available. Want to join us in bringing numerical computing to the web? **Start by starring the project.** :star2: <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-stdlib-js-stdlib",
+    "license": "Apache-2.0",
+    "charCount": 316
+  },
+  {
+    "id": "dat_b44c20052290_my781fvk",
+    "createdAt": "2026-12-28T11:56:16.928Z",
+    "updatedAt": "2026-12-28T11:56:16.928Z",
+    "hash": "a4df6b4dcb056d9584d43b21e0ffdaae07acd183bf72739d8d3d3098e7bbd805",
+    "text": "<|user|> Jelaskan konsep stdlib (nodejs) <|assistant|> Explore this GitHub repository for stdlib's source code and documentation. For guidance on developing stdlib, refer to the [development guide][stdlib-development]. Thank you for being a part of our community! Your support is invaluable to us! Resources - <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-stdlib-js-stdlib",
+    "license": "Apache-2.0",
+    "charCount": 317
+  },
+  {
+    "id": "dat_9f81126e3cc9_my781g5q",
+    "createdAt": "2026-12-28T11:56:17.294Z",
+    "updatedAt": "2026-12-28T11:56:17.294Z",
+    "hash": "f5ea4adc43095ee3fddfc0274fcc2c36d7fb5b3c685406a0614ba081faccc706",
+    "text": "<|user|> Jelaskan konsep stdlib (nodejs) <|assistant|> **Installation** - [**Homepage**][stdlib-homepage] - [**Documentation**][stdlib-documentation] - [**Source code**][stdlib-source] - [**Code coverage**][stdlib-code-coverage] - [**FAQ**][stdlib-faq] External Resources - [**Google <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-stdlib-js-stdlib",
+    "license": "Apache-2.0",
+    "charCount": 291
   }
 ]
