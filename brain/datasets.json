@@ -29170,5 +29170,83 @@
     "source": "gh-auto-engenheirodevideo-get-brolls",
     "license": "AGPL-3.0",
     "charCount": 317
+  },
+  {
+    "id": "dat_68517cddf69d_my6zgl76",
+    "createdAt": "2026-12-28T07:56:07.122Z",
+    "updatedAt": "2026-12-28T07:56:07.122Z",
+    "hash": "24914022cb1fb52a909ccee085e23962f7ae6cefab9ad7323c34e77840745f62",
+    "text": "<|user|> Jelaskan konsep slint (javascript) <|assistant|> **Slint** is an open-source declarative GUI toolkit to build native user interfaces for any device. Write your UI in `.slint`, a simple markup language, and connect it to business logic written in Rust, C++, JavaScript, or Python. Slint scales from desktop <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-slint-ui-slint",
+    "license": "NOASSERTION",
+    "charCount": 322
+  },
+  {
+    "id": "dat_3f7cd43bc38d_my6zglbe",
+    "createdAt": "2026-12-28T07:56:07.274Z",
+    "updatedAt": "2026-12-28T07:56:07.274Z",
+    "hash": "e7f90d349c774ff5f4bce87a14471ae73a6247219ac82aec5ba851709dc972a2",
+    "text": "<|user|> Jelaskan konsep slint (javascript) <|assistant|> apps to mobile apps on Android and iOS, and down to embedded Linux and microcontrollers such as STM32, ESP32, and RP2040. Why Slint? The name *Slint* is derived from our design goals: - **Scalable**: Slint should support responsive UI design, allow <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-slint-ui-slint",
+    "license": "NOASSERTION",
+    "charCount": 314
+  },
+  {
+    "id": "dat_3fda90f0e531_my6zglj0",
+    "createdAt": "2026-12-28T07:56:07.548Z",
+    "updatedAt": "2026-12-28T07:56:07.548Z",
+    "hash": "cc35a27fc8cdf426eb0b1489d155d9f93ff866f998dfbf3c9573063bad27950b",
+    "text": "<|user|> Jelaskan konsep slint (javascript) <|assistant|> cross-platform usage across operating systems and processor architectures and support multiple programming languages. - **Lightweight**: Slint should require minimal resources, in terms of memory and processing power, and yet deliver a smooth, smartphone-like <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-slint-ui-slint",
+    "license": "NOASSERTION",
+    "charCount": 325
+  },
+  {
+    "id": "dat_7dba675b7cf8_my6zglqw",
+    "createdAt": "2026-12-28T07:56:07.832Z",
+    "updatedAt": "2026-12-28T07:56:07.832Z",
+    "hash": "acf735439d638f13246f50c72286cc1290f647de8b1818f55407ec181e1d4de1",
+    "text": "<|user|> Jelaskan konsep slint (javascript) <|assistant|> user experience on any device. - **Intuitive**: Designers and developers should feel productive while enjoying the GUI design and development process. The design creation tools should be intuitive to use for the designers. Similarly for the developers, the <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-slint-ui-slint",
+    "license": "NOASSERTION",
+    "charCount": 322
+  },
+  {
+    "id": "dat_6551138086b0_my6zglvb",
+    "createdAt": "2026-12-28T07:56:07.991Z",
+    "updatedAt": "2026-12-28T07:56:07.991Z",
+    "hash": "104542218b93550b607af3177a29bdf54d27b7723d922abe6a8ed5fc844b63a0",
+    "text": "<|user|> Jelaskan konsep slint (javascript) <|assistant|> APIs should be consistent and easy to use, no matter which programming language they choose. - **Native**: GUI built with Slint should match the end users' expectations of a native application irrespective of the platform - desktop, mobile, web or embedded <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-slint-ui-slint",
+    "license": "NOASSERTION",
+    "charCount": 322
+  },
+  {
+    "id": "dat_ca72925db8d0_my6zglxw",
+    "createdAt": "2026-12-28T07:56:08.084Z",
+    "updatedAt": "2026-12-28T07:56:08.084Z",
+    "hash": "da5c7363f8ee94d5d4d9a6635edb3b88bc48413bd90aaacdb88fb69e7c0fce50",
+    "text": "<|user|> Jelaskan konsep slint (javascript) <|assistant|> system. The UI design should be compiled to machine code and provide flexibility that only a native application can offer: Access full operating system APIs, utilize all CPU and GPU cores, connect to any peripheral. Beyond the design goals, here’s what makes <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-slint-ui-slint",
+    "license": "NOASSERTION",
+    "charCount": 324
   }
 ]
