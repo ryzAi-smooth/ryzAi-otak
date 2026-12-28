@@ -50087,5 +50087,83 @@
     "source": "gh-auto-awangwang123-jianhao-travel-planner",
     "license": "MIT",
     "charCount": 341
+  },
+  {
+    "id": "dat_eb403000034f_my790soa",
+    "createdAt": "2026-12-28T12:23:46.474Z",
+    "updatedAt": "2026-12-28T12:23:46.474Z",
+    "hash": "4699239c0be8c01ea46dc48b66573535196f6c47693741b5d22aea7b4579b0eb",
+    "text": "<|user|> Jelaskan konsep luna (kotlin) <|assistant|> Luna | Luna is a high-performance RuneScape server for the #377 protocol. It combines classic 2006-style gameplay with **autonomous player bots** that train, trade, fight, and progress alongside you. **Luna 2006** is a free-to-play actively hosted 2006-era <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-luna-rs-luna",
+    "license": "NOASSERTION",
+    "charCount": 317
+  },
+  {
+    "id": "dat_2d6bab76128f_my790svx",
+    "createdAt": "2026-12-28T12:23:46.749Z",
+    "updatedAt": "2026-12-28T12:23:46.749Z",
+    "hash": "b12b81eb4a887f396985bc4cf8244c5e95c60e85d529689c382ec95c40dcc0f2",
+    "text": "<|user|> Jelaskan konsep luna (kotlin) <|assistant|> experience based on this project. Come see the gameplay for yourself! - 5x experience for players, 1x experience for bots - Standard economy, no item spawns - No character/economy wipes or resets Meet the bots - **Real progression**: Bots train skills, acquire <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-luna-rs-luna",
+    "license": "NOASSERTION",
+    "charCount": 321
+  },
+  {
+    "id": "dat_cd0061b0bb6a_my790t71",
+    "createdAt": "2026-12-28T12:23:47.149Z",
+    "updatedAt": "2026-12-28T12:23:47.149Z",
+    "hash": "c397e476617199bc7494b84d964d35732bae6eacd81aad40cb4fa5d3143eb596",
+    "text": "<|user|> Jelaskan konsep luna (kotlin) <|assistant|> gear, build wealth, and progress from level 3 to 126. - **Dynamic behavior**: Bots make their own decisions based on their personalities, goals, resources, and experiences. - **Player-like activities**: Bots skill, PvM, PK, trade, socialize, loot, and scam <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-luna-rs-luna",
+    "license": "NOASSERTION",
+    "charCount": 317
+  },
+  {
+    "id": "dat_ccdb14937e22_my790t9b",
+    "createdAt": "2026-12-28T12:23:47.231Z",
+    "updatedAt": "2026-12-28T12:23:47.231Z",
+    "hash": "b298082ebf5a9caba49c3a9b450369e41aaf006bd32287a69fd43b26b8c774ba",
+    "text": "<|user|> Jelaskan konsep luna (kotlin) <|assistant|> each other! Create your own world To get started, visit the wiki and follow the setup instructions. Benchmarks In the November 23, 2026 benchmark, Luna kept **1,500 autonomous bots** online for an hour while they fought, trained skills, and traded. All **6,001 <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-luna-rs-luna",
+    "license": "NOASSERTION",
+    "charCount": 321
+  },
+  {
+    "id": "dat_5bfa14ea35c2_my790tfg",
+    "createdAt": "2026-12-28T12:23:47.452Z",
+    "updatedAt": "2026-12-28T12:23:47.452Z",
+    "hash": "c62d14d8bbce6b644035b2c798d1b0c2140f1f528d9c9aebe74fd1d11fc2da34",
+    "text": "<|user|> Jelaskan konsep luna (kotlin) <|assistant|> world ticks** finished within the 600 ms processing budget. Tick processing averaged 109.17 ms, and 99% of ticks finished in 191.12 ms or less. - View benchmark reports - Run your own benchmarks Support our development - Join the Discord Thanks - blakeman8192 <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-luna-rs-luna",
+    "license": "NOASSERTION",
+    "charCount": 320
+  },
+  {
+    "id": "dat_c2380fd4046e_my790tno",
+    "createdAt": "2026-12-28T12:23:47.748Z",
+    "updatedAt": "2026-12-28T12:23:47.748Z",
+    "hash": "2cfa354121a302811d0877fa5d8289ab318cd0215479faa6adac127d55cfdb82",
+    "text": "<|user|> Jelaskan konsep luna (kotlin) <|assistant|> - Graham - Apollo development team - Lost City RS development team - RS Mod development team, whose routefinder our pathfinding is based on - All developers, contributors and supporters of the <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-luna-rs-luna",
+    "license": "NOASSERTION",
+    "charCount": 253
   }
 ]
