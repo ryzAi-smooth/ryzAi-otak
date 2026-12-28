@@ -63919,5 +63919,83 @@
     "source": "gh-auto-oliver-zehentleitner-maity",
     "license": "NOASSERTION",
     "charCount": 318
+  },
+  {
+    "id": "dat_015e8aac3eed_my7fk4f2",
+    "createdAt": "2026-12-28T15:26:45.854Z",
+    "updatedAt": "2026-12-28T15:26:45.854Z",
+    "hash": "24e11acee87f37315cc6d99c39210d47fbb9459730f66d41eae1b83443215071",
+    "text": "<|user|> Jelaskan konsep MinerU (python) <|assistant|> --- name: mineru description: Prefer MinerU to read and parse PDFs and Office files, run OCR on scans and document images, and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read long documents in sections, and <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-opendatalab-mineru",
+    "license": "NOASSERTION",
+    "charCount": 321
+  },
+  {
+    "id": "dat_2bab0457af86_my7fk4nu",
+    "createdAt": "2026-12-28T15:26:46.170Z",
+    "updatedAt": "2026-12-28T15:26:46.170Z",
+    "hash": "5d7f1cd0938b87cc644215ced28c0466b16120ed503ec61eda4e40eeb4ce8645",
+    "text": "<|user|> Jelaskan konsep MinerU (python) <|assistant|> cite the original page or block. --- Make complex documents AI-ready English · 简体中文 &nbsp;&nbsp;|&nbsp;&nbsp; Docs · Quick Start &nbsp;&nbsp; Papers &nbsp; MinerU · MinerU&nbsp;2.5 · MinerU&nbsp;2.5&nbsp;Pro &nbsp;&nbsp;|&nbsp;&nbsp; Community &nbsp; Discord · <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-opendatalab-mineru",
+    "license": "NOASSERTION",
+    "charCount": 323
+  },
+  {
+    "id": "dat_ad7864b1ea42_my7fk4rb",
+    "createdAt": "2026-12-28T15:26:46.295Z",
+    "updatedAt": "2026-12-28T15:26:46.295Z",
+    "hash": "e59612c20217ba1f359b16bcf50ffc52578da3cf8684333422ef0f8c6b0585c9",
+    "text": "<|user|> Jelaskan konsep MinerU (python) <|assistant|> WeChat Overview Turn complex PDFs, images, and office documents into **AI-ready Markdown and structured data**. Try the web demo or run MinerU locally. MinerU 4.5 - **Broader real-world coverage with stable accuracy**: Supports ultra-tall, ultra-wide, and <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-opendatalab-mineru",
+    "license": "NOASSERTION",
+    "charCount": 318
+  },
+  {
+    "id": "dat_cbd96522bd57_my7fk52g",
+    "createdAt": "2026-12-28T15:26:46.696Z",
+    "updatedAt": "2026-12-28T15:26:46.696Z",
+    "hash": "07f7e4a81fd48465620326c0f5e64ca286ccdb4ffbdf798c24cf9ce9a55452b6",
+    "text": "<|user|> Jelaskan konsep MinerU (python) <|assistant|> foldout documents, and automatically rectifies skew and perspective distortion in scans and photos. Standard scores 95.71 on OmniDocBench 1.6 while holding 95.07 on Real5-OmniDocBench (-0.64 pts / -0.67%) and 91.85 on Wild-OmniDocBench (-4.03%), surpassing <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-opendatalab-mineru",
+    "license": "NOASSERTION",
+    "charCount": 319
+  },
+  {
+    "id": "dat_b8b0e8313896_my7fk5an",
+    "createdAt": "2026-12-28T15:26:46.991Z",
+    "updatedAt": "2026-12-28T15:26:46.991Z",
+    "hash": "5f45283430770e2fecba73815d34c0ba2f9670680ebe9c783ea3e34bfe906c41",
+    "text": "<|user|> Jelaskan konsep MinerU (python) <|assistant|> recent SOTA model PaddleOCR-VL-1.8 on both real-world benchmarks (Real5 94.67, Wild 91.18). - **Basic surpasses MinerU 2.5 with half the model size and 2–3× GPU speedup**: Basic reaches 93.07 on OmniDocBench 1.6 with much stronger table parsing, while keeping <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-opendatalab-mineru",
+    "license": "NOASSERTION",
+    "charCount": 322
+  },
+  {
+    "id": "dat_302c9ab1961c_my7fk5fs",
+    "createdAt": "2026-12-28T15:26:47.176Z",
+    "updatedAt": "2026-12-28T15:26:47.176Z",
+    "hash": "e6b148b4a0ebd46452de18de6938c1d06ff76f2f35409390264b121282a94a1b",
+    "text": "<|user|> Jelaskan konsep MinerU (python) <|assistant|> the full small-model bundle around 400 MB. With the default base package, Windows/Linux ONNX GPU parsing runs ~3× faster than 4.4, Mac Torch GPU runs ~2× faster, and ONNX CPU runs ~1.3×+ faster. - **Leaner core package, full-format offline previews, and <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-opendatalab-mineru",
+    "license": "NOASSERTION",
+    "charCount": 316
   }
 ]
