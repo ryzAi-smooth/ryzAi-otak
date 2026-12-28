@@ -91544,5 +91544,83 @@
     "source": "gh-auto-398894496-arch-krouter",
     "license": "MIT",
     "charCount": 308
+  },
+  {
+    "id": "dat_1d541295bfb1_my7wgwy4",
+    "createdAt": "2026-12-28T23:20:09.676Z",
+    "updatedAt": "2026-12-28T23:20:09.676Z",
+    "hash": "f1996850b1745b34cefe10b96157eb88d8b26ee4c00e77ff30d9948080563568",
+    "text": "<|user|> Jelaskan konsep hyprvim (bash) <|assistant|> 🌅 Overview **HyprVim** brings the power of Vim keybindings and motions to your Hyprland desktop environment. Think of it as a lightweight, system-wide Vim mode for all of your applications. --- > [!IMPORTANT] > HyprVim now targets Hyprland's Lua <|eos|>",
+    "split": "train",
+    "category": "bash",
+    "language": "en",
+    "source": "gh-auto-uhs-robert-hyprvim",
+    "license": "MIT",
+    "charCount": 308
+  },
+  {
+    "id": "dat_e590b0f30893_my7wgxdh",
+    "createdAt": "2026-12-28T23:20:10.229Z",
+    "updatedAt": "2026-12-28T23:20:10.229Z",
+    "hash": "f108caf00a31bb22e5d67f229e329d0b81aa813cca73e2573006d368f876211a",
+    "text": "<|user|> Jelaskan konsep hyprvim (bash) <|assistant|> plugin/configuration flow. > > If you still need the old Hyprland `.conf` format, use the `legacy-conf` branch. New features and fixes target the Lua version. ✨ Features > **📚 Full Reference:** For a complete, searchable reference of all features, visit the <|eos|>",
+    "split": "train",
+    "category": "bash",
+    "language": "en",
+    "source": "gh-auto-uhs-robert-hyprvim",
+    "license": "MIT",
+    "charCount": 320
+  },
+  {
+    "id": "dat_dc1f5f114c86_my7wgxoi",
+    "createdAt": "2026-12-28T23:20:10.626Z",
+    "updatedAt": "2026-12-28T23:20:10.626Z",
+    "hash": "51af91f01fbf165922cc931fcf840a9c4ec2ee3b5dc61ebcda655e15da61cfbb",
+    "text": "<|user|> Jelaskan konsep hyprvim (bash) <|assistant|> Guide. > > **📰 Latest News:** For the latest release information, visit the News. Built on Hyprland’s native submap system, uses standard GUI application keyboard shortcut macros to emulate Vim-style navigation and text editing. - **🚦 Vim Modes** - `NORMAL`, <|eos|>",
+    "split": "train",
+    "category": "bash",
+    "language": "en",
+    "source": "gh-auto-uhs-robert-hyprvim",
+    "license": "MIT",
+    "charCount": 322
+  },
+  {
+    "id": "dat_09c0b402a95d_my7wgy0f",
+    "createdAt": "2026-12-28T23:20:11.055Z",
+    "updatedAt": "2026-12-28T23:20:11.055Z",
+    "hash": "41439203d8f4abb9a1f6a8d1d1870cee6d1d0a1bd91b12d39b56a77131628c5e",
+    "text": "<|user|> Jelaskan konsep hyprvim (bash) <|assistant|> `INSERT`, `VISUAL`, `V-LINE`, `NAVIGATE`, and `COMMAND` modes - **📁 Navigate Mode** - Move around file explorers, menus and dropdowns, open (`l`) and go to the parent folder (`h`), select one by one (`SPACE`), and copy (`y`), cut (`x`), paste (`p`) and trash <|eos|>",
+    "split": "train",
+    "category": "bash",
+    "language": "en",
+    "source": "gh-auto-uhs-robert-hyprvim",
+    "license": "MIT",
+    "charCount": 321
+  },
+  {
+    "id": "dat_558157033cf1_my7wgyii",
+    "createdAt": "2026-12-28T23:20:11.706Z",
+    "updatedAt": "2026-12-28T23:20:11.706Z",
+    "hash": "c3a45d223e17406a5a874e72fb268b8802430511b459d9b2cc90a96409071462",
+    "text": "<|user|> Jelaskan konsep hyprvim (bash) <|assistant|> (`d`) files - **🎛️ Per-App Setting** - Turn HyprVim `off` in an app, or pick the mode that the shortcut enters there - **🧭 Navigation** - Character (`hjkl`), word (`w/b/e`), line (`0/$`), paragraph (`{}`), page (`Ctrl+d/u`), document (`gg/G`) - **✂️ <|eos|>",
+    "split": "train",
+    "category": "bash",
+    "language": "en",
+    "source": "gh-auto-uhs-robert-hyprvim",
+    "license": "MIT",
+    "charCount": 313
+  },
+  {
+    "id": "dat_d06915cb4419_my7wgyqo",
+    "createdAt": "2026-12-28T23:20:12.000Z",
+    "updatedAt": "2026-12-28T23:20:12.000Z",
+    "hash": "923bbb6d3f6caf49d5ac70bf03688a075938709e9ee4e20f762b4b71df876e26",
+    "text": "<|user|> Jelaskan konsep hyprvim (bash) <|assistant|> Operators** - Delete (`d`), change (`c`), yank (`y`) with motion and text object support - **📝 Text Objects** - Inner/around word (`iw/aw`), inner/around paragraph (`ip/ap`) - **🔢 Count Support** - Repeat motions, and operators on words and text objects <|eos|>",
+    "split": "train",
+    "category": "bash",
+    "language": "en",
+    "source": "gh-auto-uhs-robert-hyprvim",
+    "license": "MIT",
+    "charCount": 317
   }
 ]
