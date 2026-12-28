@@ -85733,5 +85733,83 @@
     "source": "gh-auto-ivanjosipovic-kubeui",
     "license": "MIT",
     "charCount": 323
+  },
+  {
+    "id": "dat_a52c40028735_my7sywcg",
+    "createdAt": "2026-12-28T21:42:10.240Z",
+    "updatedAt": "2026-12-28T21:42:10.240Z",
+    "hash": "55315fd47eadd645dfdb90520d7fb1ebc5194816c51f5d8273cebd170f9f27de",
+    "text": "<|user|> Jelaskan konsep cats (rest-api) <|assistant|> **CATS helps teams catch API regressions before they disrupt customer workflows or break partner integrations.** Use the OpenAPI spec you already maintain to expand test coverage without writing each case by hand. In CI, compare against a saved baseline to <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-endava-cats",
+    "license": "Apache-2.0",
+    "charCount": 319
+  },
+  {
+    "id": "dat_ec311e8d848f_my7sywk0",
+    "createdAt": "2026-12-28T21:42:10.512Z",
+    "updatedAt": "2026-12-28T21:42:10.512Z",
+    "hash": "a422ce30ea7b4a6c6156b8d094fbfb4fa746728d091f8a2ecbc5c2ff3280957b",
+    "text": "<|user|> Jelaskan konsep cats (rest-api) <|assistant|> flag new failures. When a check fails, the report shows the request that triggered it so developers can reproduce the problem. CATS (Contract API Testing and Security) generates deterministic negative, boundary, and security tests for REST APIs from OpenAPI <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-endava-cats",
+    "license": "Apache-2.0",
+    "charCount": 320
+  },
+  {
+    "id": "dat_6fc59a935712_my7sywq0",
+    "createdAt": "2026-12-28T21:42:10.728Z",
+    "updatedAt": "2026-12-28T21:42:10.728Z",
+    "hash": "9bdbc3d893ecbd0a72f200eab17db82f77943cf4ce5704c318883a2603c7a571",
+    "text": "<|user|> Jelaskan konsep cats (rest-api) <|assistant|> 3.0 or 3.1. It applies the same test rules across services and covers edge cases developers and coding agents can miss. Keep the spec, configuration, and seed fixed to repeat test generation. Generated dates and times still follow the current time, so APIs <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-endava-cats",
+    "license": "Apache-2.0",
+    "charCount": 319
+  },
+  {
+    "id": "dat_f86eb179bf83_my7sywy5",
+    "createdAt": "2026-12-28T21:42:11.021Z",
+    "updatedAt": "2026-12-28T21:42:11.021Z",
+    "hash": "6cf2da17892d489d616c2a0d139951697fcdd0779fa2019a6d6e0be87b6208b0",
+    "text": "<|user|> Jelaskan konsep cats (rest-api) <|assistant|> that reject expired dates keep accepting them. Quick Start · Terminal UI · Reports and CI · Documentation In this run, the order endpoint accepts a quantity of `0` and returns `201`, and two inputs crash the API with `500` errors. CATS flags all three, and <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-endava-cats",
+    "license": "Apache-2.0",
+    "charCount": 319
+  },
+  {
+    "id": "dat_3cb920e1918a_my7syx6o",
+    "createdAt": "2026-12-28T21:42:11.328Z",
+    "updatedAt": "2026-12-28T21:42:11.328Z",
+    "hash": "4032085a10fd5a58aa72894703cb98feb314be4bd864810aee54e099199197fc",
+    "text": "<|user|> Jelaskan konsep cats (rest-api) <|assistant|> `cats replay --errors` re-runs the failed tests to reproduce them. **Upgrading from 15.x?** CATS 16.0.0 changes project configuration, CLI flags, and report formats. See the 16.0.0 migration guide. Quick Start Install with Homebrew on macOS or Linux. ```sh <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-endava-cats",
+    "license": "Apache-2.0",
+    "charCount": 319
+  },
+  {
+    "id": "dat_5773e786e718_my7syxi0",
+    "createdAt": "2026-12-28T21:42:11.736Z",
+    "updatedAt": "2026-12-28T21:42:11.736Z",
+    "hash": "4ef999af6e65e288ebaeec2d3ee01fc2039d19b0accf3910eeac216740c0c8a2",
+    "text": "<|user|> Jelaskan konsep cats (rest-api) <|assistant|> brew tap endava/tap brew install cats ``` Native binaries and `cats.jar` (Java 25+) are available from GitHub Releases. See the installation guide for setup and source builds. Start with the `quick` profile. Point it at your OpenAPI file and a local or staging <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-endava-cats",
+    "license": "Apache-2.0",
+    "charCount": 323
   }
 ]
