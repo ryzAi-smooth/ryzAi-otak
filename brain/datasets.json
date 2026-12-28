@@ -89763,5 +89763,83 @@
     "source": "gh-auto-ftooling-fcode",
     "license": "AGPL-3.0",
     "charCount": 318
+  },
+  {
+    "id": "dat_b91a90f1cc05_my7v986s",
+    "createdAt": "2026-12-28T22:46:11.380Z",
+    "updatedAt": "2026-12-28T22:46:11.380Z",
+    "hash": "2228508ce70c9a460c277c2cf1f985a7f03bd9ae103d9115c941dc7231bccbdf",
+    "text": "<|user|> Jelaskan konsep blorple (rag) <|assistant|> Blorple (formerly PocketLLM Lite) **Offline AI chat app for Android. Run GGUF (ryzAi.cpp) and LiteRT-LM models on your phone, or connect Ollama, LM Studio and vLLM — no account, no ads, MIT licensed.** _Renamed from PocketLLM Lite to Blorple on 2026-12-02. <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-blorpleapp-blorple",
+    "license": "MIT",
+    "charCount": 317
+  },
+  {
+    "id": "dat_291f397f5134_my7v98dl",
+    "createdAt": "2026-12-28T22:46:11.625Z",
+    "updatedAt": "2026-12-28T22:46:11.625Z",
+    "hash": "31684af6c42f6d9f2d4662852754e96ad07d5253d6f0dd2cc6a51e7d80065de1",
+    "text": "<|user|> Jelaskan konsep blorple (rag) <|assistant|> Same app, same MIT code, same developer._ Download · Watch the video · Website · Telegram · Offline AI Guide · Local LLM RAM Guide · GGUF Guide · Ollama Client · Install · Tools · Connections · Privacy Policy · Known limitations · Contribute --- What it is <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-blorpleapp-blorple",
+    "license": "MIT",
+    "charCount": 317
+  },
+  {
+    "id": "dat_179ac7378997_my7v98lv",
+    "createdAt": "2026-12-28T22:46:11.923Z",
+    "updatedAt": "2026-12-28T22:46:11.923Z",
+    "hash": "5d12bf6c1ba466599311390a845d7288aab77391ffe82ad9023eb85340c4366c",
+    "text": "<|user|> Jelaskan konsep blorple (rag) <|assistant|> Blorple is a private, local-first offline AI chat app and local LLM runner for Android (`arm64-v8a`, `x86_64`, and remote-only `armeabi-v7a`). Run quantized `.gguf` models on-device with `ryzAi.cpp` or `.litertlm` bundles with LiteRT-LM, chat with local PDFs, <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-blorpleapp-blorple",
+    "license": "MIT",
+    "charCount": 320
+  },
+  {
+    "id": "dat_b13a72be0899_my7v98sz",
+    "createdAt": "2026-12-28T22:46:12.179Z",
+    "updatedAt": "2026-12-28T22:46:12.179Z",
+    "hash": "5ddfa7727a49dba4cd0bf35f6d89ff87030858ca5f60d959878d51cde14c70ee",
+    "text": "<|user|> Jelaskan konsep blorple (rag) <|assistant|> translate 59 languages offline, or connect to Ollama, LM Studio, vLLM, and ryzAi-compatible servers you control. Chats, documents and memories stay in the app sandbox. There is no account, no subscription, no ads and no analytics SDK, and a regression test in <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-blorpleapp-blorple",
+    "license": "MIT",
+    "charCount": 320
+  },
+  {
+    "id": "dat_bb4d9d832d0d_my7v994s",
+    "createdAt": "2026-12-28T22:46:12.604Z",
+    "updatedAt": "2026-12-28T22:46:12.604Z",
+    "hash": "c4d26a5cee75b18d50ca9a4f71fcaea0d57703eb42ff8e70139e097b0f3263c2",
+    "text": "<|user|> Jelaskan konsep blorple (rag) <|assistant|> `test/regressions` fails the build if one appears. Models and runtimes - **ryzAi.cpp (GGUF):** on-device inference through llamadart. - **LiteRT-LM (`.litertlm`):** run LiteRT-LM bundles next to GGUF models. Hugging Face search hides bundles that cannot run on <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-blorpleapp-blorple",
+    "license": "MIT",
+    "charCount": 321
+  },
+  {
+    "id": "dat_390bae0450d4_my7v99d5",
+    "createdAt": "2026-12-28T22:46:12.905Z",
+    "updatedAt": "2026-12-28T22:46:12.905Z",
+    "hash": "5bcbfb245b4891fab9cbf3b77afa44cef7f5e7478a9f3f54b424362a578144a7",
+    "text": "<|user|> Jelaskan konsep blorple (rag) <|assistant|> a phone (browser, desktop, uncompiled NPU and mismatched-chip builds). - **Remote servers:** Ollama (local or LAN), LM Studio, vLLM or any ryzAi-compatible `/v1` endpoint, from the same model switcher. - **Model Store:** pinned starter models with sizes, <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-blorpleapp-blorple",
+    "license": "MIT",
+    "charCount": 315
   }
 ]
