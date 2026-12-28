@@ -90699,5 +90699,83 @@
     "source": "gh-auto-ffroliva-gflow-cli",
     "license": "MIT",
     "charCount": 323
+  },
+  {
+    "id": "dat_6befe6f73283_my7vvxis",
+    "createdAt": "2026-12-28T23:03:50.644Z",
+    "updatedAt": "2026-12-28T23:03:50.644Z",
+    "hash": "50874e6f4f07ee05fb1dc52c61a4ae9602ceb66df0108dc08869288cb1a4cec6",
+    "text": "<|user|> Jelaskan konsep tv-maniac (kotlin) <|assistant|> TvManiac **TvManiac** is a personalized entertainment tracking and recommendation Multiplatform app (Android & iOS) for tracking TV Shows. By utilizing TMDB, Trakt and Simkl, you can discover shows, manage your watchlist, track watch progress, and get <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-thomas-kioko-tv-maniac",
+    "license": "Apache-2.0",
+    "charCount": 317
+  },
+  {
+    "id": "dat_d61ccb6eb113_my7vvxsp",
+    "createdAt": "2026-12-28T23:03:51.001Z",
+    "updatedAt": "2026-12-28T23:03:51.001Z",
+    "hash": "d272c41a0d07845e820bad74d5fd07b28323ca49ed9370b99fa4d2310141e81d",
+    "text": "<|user|> Jelaskan konsep tv-maniac (kotlin) <|assistant|> personalized recommendations. | Android | iOS | ---| | > **Under Heavy Development** > > This is my playground for learning Kotlin Multiplatform. With that said, I'm sure it's filled with bugs crawling everywhere, and I'm probably doing a couple of things <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-thomas-kioko-tv-maniac",
+    "license": "Apache-2.0",
+    "charCount": 321
+  },
+  {
+    "id": "dat_1aa8359c6fac_my7vvyap",
+    "createdAt": "2026-12-28T23:03:51.649Z",
+    "updatedAt": "2026-12-28T23:03:51.649Z",
+    "hash": "aff233a79b7cc6cb017f9e3f627b8ff28b0eaf857dbc06abf6fd2b2af33e5b96",
+    "text": "<|user|> Jelaskan konsep tv-maniac (kotlin) <|assistant|> wrong. So a lot is changing, but that shouldn't stop you from checking it out. Find a screen or action in the Tv Maniac feature map. Install Download the latest APK from GitHub Releases. Join the open beta on Google Play or stay up to date with dev builds via <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-thomas-kioko-tv-maniac",
+    "license": "Apache-2.0",
+    "charCount": 325
+  },
+  {
+    "id": "dat_7987d5c097ea_my7vvyim",
+    "createdAt": "2026-12-28T23:03:51.934Z",
+    "updatedAt": "2026-12-28T23:03:51.934Z",
+    "hash": "a7ce599b4f64605f620ea82ab3eff3edbfdfa8e7ae1911401e9b24ce2976438a",
+    "text": "<|user|> Jelaskan konsep tv-maniac (kotlin) <|assistant|> Firebase: --- Getting Started Requirements - Zulu Java 21 - Latest Android Studio - KMM Plugin API Keys The app requires TMDB, Trakt, and Simkl API credentials, and two Sentry DSNs that can stay blank. See docs/setup.md for detailed instructions. The setup <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-thomas-kioko-tv-maniac",
+    "license": "Apache-2.0",
+    "charCount": 322
+  },
+  {
+    "id": "dat_31c5c117a64c_my7vvyos",
+    "createdAt": "2026-12-28T23:03:52.156Z",
+    "updatedAt": "2026-12-28T23:03:52.156Z",
+    "hash": "db7788862eb5a875992f3955bffa4b5765d9ec977583fa56e18126a5483e5b07",
+    "text": "<|user|> Jelaskan konsep tv-maniac (kotlin) <|assistant|> script below creates `local.properties` from `local.properties.template`, which lists every key. Fill in a value for each one. Setup & Build One command sets up everything. It is idempotent and platform-aware: full setup including iOS on macOS, Android-only on <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-thomas-kioko-tv-maniac",
+    "license": "Apache-2.0",
+    "charCount": 326
+  },
+  {
+    "id": "dat_ff77b31f1cc0_my7vvyx0",
+    "createdAt": "2026-12-28T23:03:52.452Z",
+    "updatedAt": "2026-12-28T23:03:52.452Z",
+    "hash": "5e511cfb1b6ae0f2bf7f5a0b6d23ae21b808260d31ac04208de2eeef71042159",
+    "text": "<|user|> Jelaskan konsep tv-maniac (kotlin) <|assistant|> Linux/Windows (iOS needs a Mac). ```bash ./scripts/setup.sh ``` See docs/setup.md for what it installs and the manual steps. **Android:** ```bash ./gradlew :app:assembleDebug ``` **iOS (macOS only):** Run `./scripts/setup.sh` once, then open <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-thomas-kioko-tv-maniac",
+    "license": "Apache-2.0",
+    "charCount": 307
   }
 ]
