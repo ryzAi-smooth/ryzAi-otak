@@ -74891,5 +74891,83 @@
     "source": "gh-auto-pugyy-dxkjailbreak",
     "license": "MIT",
     "charCount": 329
+  },
+  {
+    "id": "dat_dab1c1d85353_my7nb33t",
+    "createdAt": "2026-12-28T19:03:41.177Z",
+    "updatedAt": "2026-12-28T19:03:41.177Z",
+    "hash": "e71e9ea5896f06f9655f228deca67547c2e0aa4d29fe37102b97fbd2deab8c83",
+    "text": "<|user|> Jelaskan konsep Voimathor (kotlin) <|assistant|> **Makes your AYN Thor feel less like Android, and more like a console. Looked after by one small seal.** Voimathor is built on Better Dual Screen Assistant by stormpanda, PULSE by keiretrogaming and SleepManager by Baggio94, and uses code from all three. <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-azijnwater-voimathor",
+    "license": "GPL-3.0",
+    "charCount": 320
+  },
+  {
+    "id": "dat_0b6fe1c659f0_my7nb3di",
+    "createdAt": "2026-12-28T19:03:41.526Z",
+    "updatedAt": "2026-12-28T19:03:41.526Z",
+    "hash": "e5b999ec1d99de32fcc6e8ca487dedb14da9f646aeb4ee93a856e4ff36d22f29",
+    "text": "<|user|> Jelaskan konsep Voimathor (kotlin) <|assistant|> stormpanda has given permission to use theirs. &nbsp; &nbsp; Voimathor replaces the Thor's stock bottom panel and takes care of everything around it: how hard the Thor works, how loud the fan gets, what happens while the screen is off, and how the stick lights <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-azijnwater-voimathor",
+    "license": "GPL-3.0",
+    "charCount": 326
+  },
+  {
+    "id": "dat_f399b770af98_my7nb3kx",
+    "createdAt": "2026-12-28T19:03:41.793Z",
+    "updatedAt": "2026-12-28T19:03:41.793Z",
+    "hash": "2d888cef5dff6fbd719dc215bd1ce6454e4052a279666989768b7eab468a8925",
+    "text": "<|user|> Jelaskan konsep Voimathor (kotlin) <|assistant|> glow. One app, one setup, and Voima to walk you through it. **Tell us what you think on Discord.** It's the quickest way to get help, and where new ideas start. **One app instead of three:** it does the jobs of a bottom-panel app, a power and fan app, and a <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-azijnwater-voimathor",
+    "license": "GPL-3.0",
+    "charCount": 323
+  },
+  {
+    "id": "dat_943bd43ac32a_my7nb3sq",
+    "createdAt": "2026-12-28T19:03:42.074Z",
+    "updatedAt": "2026-12-28T19:03:42.074Z",
+    "hash": "3edb884598d82c443b55aeab075624ea4eca0d8e05f9a93720cd159a46510474",
+    "text": "<|user|> Jelaskan konsep Voimathor (kotlin) <|assistant|> sleep app, so you can uninstall those. The apps it started from are under Where Voimathor comes from. Why bother - **Only the power a game needs.** Auto aims for your frame target instead of guessing. In our tests, Breath of the Wild at 60 FPS used 11 % less <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-azijnwater-voimathor",
+    "license": "GPL-3.0",
+    "charCount": 324
+  },
+  {
+    "id": "dat_641064a02c8e_my7nb41c",
+    "createdAt": "2026-12-28T19:03:42.384Z",
+    "updatedAt": "2026-12-28T19:03:42.384Z",
+    "hash": "ddeb758f409f97e9cc668ee258e55720a7dacd5d7b4880f0c9fa2c1c04fda3b6",
+    "text": "<|user|> Jelaskan konsep Voimathor (kotlin) <|assistant|> power than on AYN's High Performance. - **A quieter fan.** Fan curves made for handheld play, with safety guards that step in when the Thor gets hot while you play. - **An FPS counter you can trust.** AYN's counter is known for showing 60 when the game isn't <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-azijnwater-voimathor",
+    "license": "GPL-3.0",
+    "charCount": 324
+  },
+  {
+    "id": "dat_cc1e1562561a_my7nb45u",
+    "createdAt": "2026-12-28T19:03:42.546Z",
+    "updatedAt": "2026-12-28T19:03:42.546Z",
+    "hash": "a740473772d1879dad6695bbeada5051c5a560297f57d693df6b3ac4ef74de9b",
+    "text": "<|user|> Jelaskan konsep Voimathor (kotlin) <|assistant|> there. Voimathor counts the game's own frames. - **A bottom panel that's yours.** Drag everything where you want it, in your own colors and font, with music controls and instant replay on a button hold. - **A keyboard and touchpad.** The bottom screen becomes <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-azijnwater-voimathor",
+    "license": "GPL-3.0",
+    "charCount": 325
   }
 ]
