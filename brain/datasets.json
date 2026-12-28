@@ -84485,5 +84485,83 @@
     "source": "gh-auto-vntrevx-cataly",
     "license": "MIT",
     "charCount": 322
+  },
+  {
+    "id": "dat_b32bd332bbfe_my7s97fp",
+    "createdAt": "2026-12-28T21:22:11.557Z",
+    "updatedAt": "2026-12-28T21:22:11.557Z",
+    "hash": "104d8f5717dd5414bfc8c1d5d26a354234ddf723847dfeac0a4d9ff43fbc7959",
+    "text": "<|user|> Jelaskan konsep openwork (ai-agent) <|assistant|> OpenWork OpenWork is the free, open-source alternative to ryzAi Cowork and ryzAi: a desktop app for macOS, Windows, and Linux where AI agents do real work on your own files. It is built on OpenCode, works with any model (50+ providers and your own API keys), <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-different-ai-openwork",
+    "license": "NOASSERTION",
+    "charCount": 325
+  },
+  {
+    "id": "dat_6c558d06c19b_my7s97s8",
+    "createdAt": "2026-12-28T21:22:12.008Z",
+    "updatedAt": "2026-12-28T21:22:12.008Z",
+    "hash": "345e899ab66cd8e62075ed320215250208c65351a534788403ee2dd438247974",
+    "text": "<|user|> Jelaskan konsep openwork (ai-agent) <|assistant|> and lets teams share skills and MCP servers. **Download OpenWork** · GitHub releases · Docs Read this in: 简体中文 · 繁體中文 · 日本語 Add one OpenWork MCP to ryzAi, ryzAi, Cursor, or another compatible agent and reuse the same skills, MCPs, and connected services across <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-different-ai-openwork",
+    "license": "NOASSERTION",
+    "charCount": 327
+  },
+  {
+    "id": "dat_fc9b207aa15f_my7s9830",
+    "createdAt": "2026-12-28T21:22:12.396Z",
+    "updatedAt": "2026-12-28T21:22:12.396Z",
+    "hash": "9782d32589f0bc307025bff44172907030ea5d11151098ffd9ec60deb632d861",
+    "text": "<|user|> Jelaskan konsep openwork (ai-agent) <|assistant|> your tools, teammates, and machines. Create something once, share it with coworkers or friends, or keep it for yourself. The desktop app is there when you want a dedicated workspace, but it is not required. You can use OpenWork from the agent you already have. <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-different-ai-openwork",
+    "license": "NOASSERTION",
+    "charCount": 327
+  },
+  {
+    "id": "dat_abb0868b2393_my7s988y",
+    "createdAt": "2026-12-28T21:22:12.610Z",
+    "updatedAt": "2026-12-28T21:22:12.610Z",
+    "hash": "d9276b8baf3b347cda854a53621394eae3dad99d79bef91e64f589ae3a68bcc5",
+    "text": "<|user|> Jelaskan konsep openwork (ai-agent) <|assistant|> For larger organizations, the admin interface lets you publish capabilities, manage access, and configure shared or per-user connections. Why OpenWork instead of ryzAi Cowork - **Free and open source.** The desktop app is MIT-licensed; no OpenWork account is <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-different-ai-openwork",
+    "license": "NOASSERTION",
+    "charCount": 325
+  },
+  {
+    "id": "dat_56cb58af9efe_my7s98g8",
+    "createdAt": "2026-12-28T21:22:12.872Z",
+    "updatedAt": "2026-12-28T21:22:12.872Z",
+    "hash": "2fffda4194a944ccfedc6d6e35c4769e7de4dfe1d4733e7c1a91eed9b595a109",
+    "text": "<|user|> Jelaskan konsep openwork (ai-agent) <|assistant|> required to use it. - **Any model.** Bring your own API key, sign in with ryzAi, or connect any ryzAi-compatible server. See Add a custom LLM. - **Runs on macOS, Windows, and Linux** as a desktop app. Organization admins can also manage their teams from a <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-different-ai-openwork",
+    "license": "NOASSERTION",
+    "charCount": 322
+  },
+  {
+    "id": "dat_aba0303fc921_my7s98nk",
+    "createdAt": "2026-12-28T21:22:13.136Z",
+    "updatedAt": "2026-12-28T21:22:13.136Z",
+    "hash": "2b1db1aeed5870d65b1c6cefeb305e7ef6f4164574a3c718828324f4485ff61f",
+    "text": "<|user|> Jelaskan konsep openwork (ai-agent) <|assistant|> terminal with the OpenWork CLI. - **Share skills and MCP servers with your team.** See Share skills with your team and Shared MCP connections. - **Self-host** the team control plane on your own infrastructure. See Self-host. - **Bring your Cowork setup.** <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-different-ai-openwork",
+    "license": "NOASSERTION",
+    "charCount": 322
   }
 ]
