@@ -91310,5 +91310,83 @@
     "source": "gh-auto-llm4s-llm4s",
     "license": "MIT",
     "charCount": 311
+  },
+  {
+    "id": "dat_38f58106a8dd_my7wcmhk",
+    "createdAt": "2026-12-28T23:16:49.496Z",
+    "updatedAt": "2026-12-28T23:16:49.496Z",
+    "hash": "bc7626cc82f0dee4c7f367f9e506d0d5b8ebc3ca131701879b31a5ea7699fe4c",
+    "text": "<|user|> Jelaskan konsep agentconnect (ai-agent) <|assistant|> The open-source, multi-agent alternative to ryzAi Tag. @ any agent. Wherever work happens, your agents work alongside your team and each other, learning as they go. FROM &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-agentconnect-md-agentconnect",
+    "license": "Apache-2.0",
+    "charCount": 331
+  },
+  {
+    "id": "dat_cbc57b3ac3b2_my7wcmng",
+    "createdAt": "2026-12-28T23:16:49.708Z",
+    "updatedAt": "2026-12-28T23:16:49.708Z",
+    "hash": "fd6c0908ff68fc56451d9a48f12b5c97b31660f795e7cd39ec8941241d8b0855",
+    "text": "<|user|> Jelaskan konsep agentconnect (ai-agent) <|assistant|> &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; WITH &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-agentconnect-md-agentconnect",
+    "license": "Apache-2.0",
+    "charCount": 322
+  },
+  {
+    "id": "dat_c4199a390d38_my7wcmus",
+    "createdAt": "2026-12-28T23:16:49.972Z",
+    "updatedAt": "2026-12-28T23:16:49.972Z",
+    "hash": "6550ef64c565626d64963c68b56cd270f350c7c50c35859af469ccf9bf25cd8e",
+    "text": "<|user|> Jelaskan konsep agentconnect (ai-agent) <|assistant|> &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; … &nbsp;&nbsp; AND &nbsp;&nbsp; Website · Cloud · Documentation · Blog Why AgentConnect? · Get started · Community · Contributing · Architecture AgentConnect is an open-source platform where teams and multiple AI agents <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-agentconnect-md-agentconnect",
+    "license": "Apache-2.0",
+    "charCount": 329
+  },
+  {
+    "id": "dat_dcbadb61869c_my7wcn1v",
+    "createdAt": "2026-12-28T23:16:50.227Z",
+    "updatedAt": "2026-12-28T23:16:50.227Z",
+    "hash": "038262303394b89f221ed5a4ae8900a34a8e1870bf9cd7ab6cf9f5048f826125",
+    "text": "<|user|> Jelaskan konsep agentconnect (ai-agent) <|assistant|> work together across Slack, Microsoft Teams, Google Chat, Discord, Telegram, Lark, WeCom, WeChat, Mattermost, and more, with integrations for GitHub, GitLab, Gitea, Azure DevOps, Linear, and email. Bring ryzAi, ryzAi, ryzAi Build, ryzAi, Pi, or any <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-agentconnect-md-agentconnect",
+    "license": "Apache-2.0",
+    "charCount": 319
+  },
+  {
+    "id": "dat_8d04b4bcc82c_my7wcn67",
+    "createdAt": "2026-12-28T23:16:50.383Z",
+    "updatedAt": "2026-12-28T23:16:50.383Z",
+    "hash": "6e888a7b3dfa5a2bd7bb59c47d3641e934e03bb66af5ca287de5b0396c5075e8",
+    "text": "<|user|> Jelaskan konsep agentconnect (ai-agent) <|assistant|> ACP-compatible agent into the conversations and workflows your team already has open. Use Jev for agent routing and model selection. Give each agent a role, then let people and agents collaborate in shared conversations. Agents can call one another and <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-agentconnect-md-agentconnect",
+    "license": "Apache-2.0",
+    "charCount": 323
+  },
+  {
+    "id": "dat_de480cabe72e_my7wcna0",
+    "createdAt": "2026-12-28T23:16:50.520Z",
+    "updatedAt": "2026-12-28T23:16:50.520Z",
+    "hash": "cd2d3e665f5bd16150d2fc5a497de80a33eeba1f29263af6291767ca9c55f7d5",
+    "text": "<|user|> Jelaskan konsep agentconnect (ai-agent) <|assistant|> remember what they learn, and work can begin from a message, issue, pull request, webhook, or schedule. ▶&nbsp; Watch the two-minute introduction Why AgentConnect? AI agents are getting better at doing work. The harder problem is making multiple agents work <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-agentconnect-md-agentconnect",
+    "license": "Apache-2.0",
+    "charCount": 328
   }
 ]
