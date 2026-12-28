@@ -29092,5 +29092,83 @@
     "source": "gh-auto-sam-dumont-immich-memories",
     "license": "MIT",
     "charCount": 328
+  },
+  {
+    "id": "dat_b635356063d8_my6zdw0v",
+    "createdAt": "2026-12-28T07:54:01.183Z",
+    "updatedAt": "2026-12-28T07:54:01.183Z",
+    "hash": "a83dcaab1ce7001f500a08972151b71373a8d4d2ad879f62813191a2dd510279",
+    "text": "<|user|> Jelaskan konsep get-brolls (ffmpeg) <|assistant|> English · Português GET B-ROLLS Find the exact B-roll for each line of your script. The video engineer's AI video editing tool. Works with any AI agent and any editor. An open source toolkit for AI agents. It finds the real shots each line talks about, cuts <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-engenheirodevideo-get-brolls",
+    "license": "AGPL-3.0",
+    "charCount": 324
+  },
+  {
+    "id": "dat_edd40d353dbe_my6zdwio",
+    "createdAt": "2026-12-28T07:54:01.824Z",
+    "updatedAt": "2026-12-28T07:54:01.824Z",
+    "hash": "eb851f36accfe7763f1091cec671fcb937dcdde22db54c65780fb44c06a9c57e",
+    "text": "<|user|> Jelaskan konsep get-brolls (ffmpeg) <|assistant|> only the exact moment and files every clip in the right folder, with source and credits. It feels like magic because of what is under the hood: versioned data schemas that keep scripts, clips, clients and projects organized, so your agent knows what exists, <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-engenheirodevideo-get-brolls",
+    "license": "AGPL-3.0",
+    "charCount": 324
+  },
+  {
+    "id": "dat_331c79a50a6c_my6zdwoc",
+    "createdAt": "2026-12-28T07:54:02.028Z",
+    "updatedAt": "2026-12-28T07:54:02.028Z",
+    "hash": "de07d869f01ef80e6255aa26f6b3620711a3c2112d977705941205a3cf90efb4",
+    "text": "<|user|> Jelaskan konsep get-brolls (ffmpeg) <|assistant|> where it is and what comes next. Created by Bruno Moreira 🇧🇷 (@zbrunomoreira) Featured and independent analyses #9 of 33 in Deduped's Best AI repos for Content in 2026 , as of December 2026. Every step with screens, a live demo and all the commands. Start <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-engenheirodevideo-get-brolls",
+    "license": "AGPL-3.0",
+    "charCount": 324
+  },
+  {
+    "id": "dat_d9f5c0bbaca6_my6zdwtm",
+    "createdAt": "2026-12-28T07:54:02.218Z",
+    "updatedAt": "2026-12-28T07:54:02.218Z",
+    "hash": "09eddf8f875e1aa2a703a200eb583d2157d3747a19ee95e3fe6bb24cb92bd503",
+    "text": "<|user|> Jelaskan konsep get-brolls (ffmpeg) <|assistant|> there, then come back here to install. How it works · Best of 2.6 · Quick start · Any agent, any editor · Installation · Documentation · Manual and tutorial · Full guide How to find B-roll for each line of a script You describe what the video needs. The agent <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-engenheirodevideo-get-brolls",
+    "license": "AGPL-3.0",
+    "charCount": 326
+  },
+  {
+    "id": "dat_ac025f3a5102_my6zdx0n",
+    "createdAt": "2026-12-28T07:54:02.471Z",
+    "updatedAt": "2026-12-28T07:54:02.471Z",
+    "hash": "625898e1f8a7654f5c56dbd56dcd802deedd4fee8f9ee33b4fabaaba2076321a",
+    "text": "<|user|> Jelaskan konsep get-brolls (ffmpeg) <|assistant|> finds the real footage, picks the exact moment and leaves every clip in the right folder, ready for your editor. The same path in eight steps, like an editing workflow: ingest, selection, client approval and delivery. 1. **Check** that the machine is ready <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-engenheirodevideo-get-brolls",
+    "license": "AGPL-3.0",
+    "charCount": 323
+  },
+  {
+    "id": "dat_0d257a7a721b_my6zdx72",
+    "createdAt": "2026-12-28T07:54:02.702Z",
+    "updatedAt": "2026-12-28T07:54:02.702Z",
+    "hash": "10f9d7ed4eb3c57c20c40c61356f59ee2e4dd6b60f57f0f64b251deedbbb49c5",
+    "text": "<|user|> Jelaskan konsep get-brolls (ffmpeg) <|assistant|> (`doctor`). 2. **Plan** the video: channel rules (`RULES.md`), a per-beat plan (`BRIEF.md`) or the script (`ROTEIRO.md`). 3. **Search** for candidates. Nothing is downloaded yet. 4. **Preview** as a GIF and contact sheet, and build the Storyboard. 5. <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-engenheirodevideo-get-brolls",
+    "license": "AGPL-3.0",
+    "charCount": 317
   }
 ]
