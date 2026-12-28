@@ -57289,5 +57289,83 @@
     "source": "gh-auto-arcreel-arcreel",
     "license": "AGPL-3.0",
     "charCount": 213
+  },
+  {
+    "id": "dat_f7ec619829e6_my7cbpok",
+    "createdAt": "2026-12-28T13:56:14.660Z",
+    "updatedAt": "2026-12-28T13:56:14.660Z",
+    "hash": "65a846163f7570a9e93bb2e92eafa6fd4c0bf1487c65c432a294e6e9172e9352",
+    "text": "<|user|> Jelaskan konsep JellyfinUpscalerPlugin (ffmpeg) <|assistant|> Community plugin for Jellyfin 12 · .NET 10 AI-assisted development with ryzAi, ryzAi and ryzAi Project website &amp; Ask AI · Installation · Models · Hardware · Support Makes films and series sharper with AI. Either in advance: the server writes a larger copy <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-kuschel-code-jellyfinupscalerplugin",
+    "license": "MIT",
+    "charCount": 338
+  },
+  {
+    "id": "dat_8f1f010ff160_my7cbq2u",
+    "createdAt": "2026-12-28T13:56:15.174Z",
+    "updatedAt": "2026-12-28T13:56:15.174Z",
+    "hash": "3ca4a4b1b74cce41c3ddb85713f7234336fa1dd112cae398461886935e9f9476",
+    "text": "<|user|> Jelaskan konsep JellyfinUpscalerPlugin (ffmpeg) <|assistant|> next to the original, and every device can play it. Or while you watch in the browser. The original file is never changed. > [!TIP] > **Something not working?** Paste your log on the website. It names the cause, the log line that proves it and the steps to fix <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-kuschel-code-jellyfinupscalerplugin",
+    "license": "MIT",
+    "charCount": 339
+  },
+  {
+    "id": "dat_ce93d9c40cf5_my7cbq4t",
+    "createdAt": "2026-12-28T13:56:15.245Z",
+    "updatedAt": "2026-12-28T13:56:15.245Z",
+    "hash": "7917fce8e3b0a63a69c3c0608f0dba1569271523cec706066831ecfbd1202d55",
+    "text": "<|user|> Jelaskan konsep JellyfinUpscalerPlugin (ffmpeg) <|assistant|> it, in English or German. You can also ask questions, by keyboard or microphone. Choose a release Version Installation Latest version v1.8.3.44 Installation guide · Release notes For Jellyfin 12. Install it from the Jellyfin catalog to get updates. For <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-kuschel-code-jellyfinupscalerplugin",
+    "license": "MIT",
+    "charCount": 331
+  },
+  {
+    "id": "dat_032d15da4dd4_my7cbqbp",
+    "createdAt": "2026-12-28T13:56:15.493Z",
+    "updatedAt": "2026-12-28T13:56:15.493Z",
+    "hash": "c4da13aeb227308eb9e34ca55da23903b40e2677d5da6c23d6a8e54ec3a92f95",
+    "text": "<|user|> Jelaskan konsep JellyfinUpscalerPlugin (ffmpeg) <|assistant|> Jellyfin 10.11 use version 1.8.3.31. What it does - **Films in the library.** A nightly scan or the queue makes a larger copy, `film_upscaled.mkv`, next to the original. Sound, subtitles and chapters are kept. HDR10 stays HDR10. - **While you watch.** A button <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-kuschel-code-jellyfinupscalerplugin",
+    "license": "MIT",
+    "charCount": 339
+  },
+  {
+    "id": "dat_48568dfd45a4_my7cbqj4",
+    "createdAt": "2026-12-28T13:56:15.760Z",
+    "updatedAt": "2026-12-28T13:56:15.760Z",
+    "hash": "f8edfc47ae0a52b3869465cc622463ad313ce6708a8dfcff113ee029fb3021c7",
+    "text": "<|user|> Jelaskan konsep JellyfinUpscalerPlugin (ffmpeg) <|assistant|> in the web player offers a fast sharpening filter, Anime4K for cartoons, a small AI model in the browser, or the AI on your server. - **The right model by itself.** Automatic mode looks at the film and at your hardware and says why it chose a model. 56 models <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-kuschel-code-jellyfinupscalerplugin",
+    "license": "MIT",
+    "charCount": 338
+  },
+  {
+    "id": "dat_82de601158a5_my7cbqnl",
+    "createdAt": "2026-12-28T13:56:15.921Z",
+    "updatedAt": "2026-12-28T13:56:15.921Z",
+    "hash": "ee0c9c3dac0dabf6f2e1eeb88cb8746f1c1868badbf502b3f664aec9eb65865f",
+    "text": "<|user|> Jelaskan konsep JellyfinUpscalerPlugin (ffmpeg) <|assistant|> are in the catalog, hundreds more can be added with one click. - **Your rules.** Choose libraries, an own model for each library, hours of the night, picture filters, and compare ten seconds of a film before you start. - **Posters and backdrops** can be <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-kuschel-code-jellyfinupscalerplugin",
+    "license": "MIT",
+    "charCount": 332
   }
 ]
