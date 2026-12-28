@@ -67975,5 +67975,83 @@
     "source": "gh-auto-yuluo-yx-typo",
     "license": "MIT",
     "charCount": 315
+  },
+  {
+    "id": "dat_47495edb08e0_my7imvwk",
+    "createdAt": "2026-12-28T16:52:53.636Z",
+    "updatedAt": "2026-12-28T16:52:53.636Z",
+    "hash": "3fe299f3caded61d047c6de1f4f5e352ca85298baa99554a6064ed85136c5883",
+    "text": "<|user|> Jelaskan konsep qinglong (javascript) <|assistant|> 青龙 简体中文 | English 支持 Python3、JavaScript、Shell、Typescript 的定时任务管理平台 Timed task management platform supporting Python3, JavaScript, Shell, Typescript [![npm version][npm-version-image]][npm-version-url] [![docker pulls][docker-pulls-image]][docker-pulls-url] <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-whyour-qinglong",
+    "license": "Apache-2.0",
+    "charCount": 325
+  },
+  {
+    "id": "dat_93813ced6e1b_my7imw7b",
+    "createdAt": "2026-12-28T16:52:54.023Z",
+    "updatedAt": "2026-12-28T16:52:54.023Z",
+    "hash": "62227a64ecc7f16cb0e4fd13063547df1ae4bbc2f0d4ee3e5035b709918b26c6",
+    "text": "<|user|> Jelaskan konsep qinglong (javascript) <|assistant|> [![docker stars][docker-stars-image]][docker-stars-url] [![docker image size][docker-image-size-image]][docker-image-size-url] [npm-version-image]: https://img.shields.io/npm/v/@whyour/qinglong?style=flat [npm-version-url]: <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-whyour-qinglong",
+    "license": "Apache-2.0",
+    "charCount": 292
+  },
+  {
+    "id": "dat_a3eb549413b3_my7imwhd",
+    "createdAt": "2026-12-28T16:52:54.385Z",
+    "updatedAt": "2026-12-28T16:52:54.385Z",
+    "hash": "84ccee5975d594c2f4654c74691e891ea7ad537dcb1a9c9959615ab02fd4bff6",
+    "text": "<|user|> Jelaskan konsep qinglong (javascript) <|assistant|> https://www.npmjs.com/package/@whyour/qinglong?activeTab=readme [docker-pulls-image]: https://img.shields.io/docker/pulls/whyour/qinglong?style=flat [docker-pulls-url]: https://hub.docker.com/r/whyour/qinglong [docker-stars-image]: <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-whyour-qinglong",
+    "license": "Apache-2.0",
+    "charCount": 300
+  },
+  {
+    "id": "dat_7c4554c9db34_my7imwz6",
+    "createdAt": "2026-12-28T16:52:55.026Z",
+    "updatedAt": "2026-12-28T16:52:55.026Z",
+    "hash": "0fba4fce269ff48b9965f7eb25136e8f1f8b7701936f37e68971adc31538aad5",
+    "text": "<|user|> Jelaskan konsep qinglong (javascript) <|assistant|> https://img.shields.io/docker/stars/whyour/qinglong?style=flat [docker-stars-url]: https://hub.docker.com/r/whyour/qinglong [docker-image-size-image]: https://img.shields.io/docker/image-size/whyour/qinglong?style=flat [docker-image-size-url]: <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-whyour-qinglong",
+    "license": "Apache-2.0",
+    "charCount": 312
+  },
+  {
+    "id": "dat_e81494d4d4d0_my7imx7d",
+    "createdAt": "2026-12-28T16:52:55.321Z",
+    "updatedAt": "2026-12-28T16:52:55.321Z",
+    "hash": "78ad88c3292bda833ff004ff3908a33ab71d08c94b4a6ea3885c5a4b339e93b9",
+    "text": "<|user|> Jelaskan konsep qinglong (javascript) <|assistant|> https://hub.docker.com/r/whyour/qinglong Demo / Issues / Telegram Channel / Buy Me a Coffee 演示 / 反馈 / Telegram 频道 / 打赏开发者 功能 - 支持多种脚本语言（python3、javaScript、shell、typescript） - 支持在线管理脚本、环境变量、配置文件 - 支持在线查看任务日志 - 支持秒级任务设置 - 支持系统级通知 - 支持暗黑模式 - 支持手机端操作 - 支持通过 远程 CLI <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-whyour-qinglong",
+    "license": "Apache-2.0",
+    "charCount": 329
+  },
+  {
+    "id": "dat_b54545930874_my7imxrj",
+    "createdAt": "2026-12-28T16:52:56.047Z",
+    "updatedAt": "2026-12-28T16:52:56.047Z",
+    "hash": "bae8aef5840f7727b0c1085dd79374ed8fc64df44d481f6ba74fc3c32cb85301",
+    "text": "<|user|> Jelaskan konsep qinglong (javascript) <|assistant|> 与 Agent Skill 管理面板 版本 docker `latest` 镜像是基于 `alpine` 构建，`debian` 镜像是基于 `debian-slim` 构建。如果需要使用 `alpine` 不支持的依赖，建议使用 `debian` 镜像 **⚠️ 重要提示**: 如果您需要以**非 root 用户**运行 Docker，请使用 `debian` 镜像。Alpine 的 `crond` 需要 root 权限。 ```bash docker pull whyour/qinglong:latest <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-whyour-qinglong",
+    "license": "Apache-2.0",
+    "charCount": 326
   }
 ]
