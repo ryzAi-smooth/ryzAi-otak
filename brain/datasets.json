@@ -70861,5 +70861,70 @@
     "source": "gh-auto-r0f1-datascience",
     "license": "CC0-1.0",
     "charCount": 325
+  },
+  {
+    "id": "dat_b216ab963e23_my7kasyk",
+    "createdAt": "2026-12-28T17:39:29.180Z",
+    "updatedAt": "2026-12-28T17:39:29.180Z",
+    "hash": "a7298041a05a53d2381ebab8b0531b346130b9aeddcfdfd72b409979ef12d221",
+    "text": "<|user|> Jelaskan konsep micronaut-openapi (rest-api) <|assistant|> Micronaut OpenAPI # This project allows generating OpenAPI 3.x (Swagger) specifications for a Micronaut application at compilation time. By moving the generation of OpenAPI specs into the compiler this project allows Micronaut applications to save on memory <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-micronaut-projects-micronaut-openapi",
+    "license": "Apache-2.0",
+    "charCount": 333
+  },
+  {
+    "id": "dat_1f5479049ed3_my7kat4p",
+    "createdAt": "2026-12-28T17:39:29.401Z",
+    "updatedAt": "2026-12-28T17:39:29.401Z",
+    "hash": "9fd06e74f2aeafd98330008479753e0595a4bf8b00e7b6567c418655f3803e3a",
+    "text": "<|user|> Jelaskan konsep micronaut-openapi (rest-api) <|assistant|> and avoid the need for costly computation at runtime unlike most implementations of OpenAPI which rely on processing to occur on the server. Documentation ## See the Documentation for more information. See the Snapshot Documentation for the latest development <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-micronaut-projects-micronaut-openapi",
+    "license": "Apache-2.0",
+    "charCount": 335
+  },
+  {
+    "id": "dat_b5c3fbcc2892_my7kata5",
+    "createdAt": "2026-12-28T17:39:29.597Z",
+    "updatedAt": "2026-12-28T17:39:29.597Z",
+    "hash": "fd102ca428d3cb240fa959cd824df014acda9b965b21278bce6af4bc1777ef87",
+    "text": "<|user|> Jelaskan konsep micronaut-openapi (rest-api) <|assistant|> version documentation. Examples You can generate example applications at https://launch.micronaut.io by selecting the `Add Feature` button and the `openapi` feature then generate! Snapshots and Releases Snapshots are automatically published to Sonatype <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-micronaut-projects-micronaut-openapi",
+    "license": "Apache-2.0",
+    "charCount": 328
+  },
+  {
+    "id": "dat_66119aa76521_my7katig",
+    "createdAt": "2026-12-28T17:39:29.896Z",
+    "updatedAt": "2026-12-28T17:39:29.896Z",
+    "hash": "4eac38af55095ca5b6f8a80b9dea4f6ad836e879e5b270e2d913886da4185994",
+    "text": "<|user|> Jelaskan konsep micronaut-openapi (rest-api) <|assistant|> Snapshots using GitHub Actions. See the documentation in the Micronaut Docs for how to configure your build to use snapshots. Releases are published to Maven Central via GitHub Actions. A release is performed with the following steps: * Publish the draft <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-micronaut-projects-micronaut-openapi",
+    "license": "Apache-2.0",
+    "charCount": 330
+  },
+  {
+    "id": "dat_5717e1f046a5_my7katra",
+    "createdAt": "2026-12-28T17:39:30.214Z",
+    "updatedAt": "2026-12-28T17:39:30.214Z",
+    "hash": "26892073867ce35f68a6db6fa90e2476adc81052f2fc4f587dd7311eac04bb9e",
+    "text": "<|user|> Jelaskan konsep micronaut-openapi (rest-api) <|assistant|> release. There should be already a draft release created, edit and publish it. The Git Tag should start with `v`. For example `v1.0.0`. * Monitor the Workflow to check it passed successfully. * <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-micronaut-projects-micronaut-openapi",
+    "license": "Apache-2.0",
+    "charCount": 269
   }
 ]
