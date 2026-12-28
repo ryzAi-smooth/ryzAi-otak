@@ -47370,5 +47370,83 @@
     "source": "gh-auto-repoprompt-repoprompt-ce",
     "license": "Apache-2.0",
     "charCount": 339
+  },
+  {
+    "id": "dat_f1a721146d32_my77nlm5",
+    "createdAt": "2026-12-28T11:45:31.181Z",
+    "updatedAt": "2026-12-28T11:45:31.181Z",
+    "hash": "7518dbbfe9c71b3b9e6c3888fc66f9c2d1676c15538af6c4db797631b9cc38c5",
+    "text": "<|user|> Jelaskan konsep OpenContracts (prompt-engineering) <|assistant|> OpenContracts (Demo) **The open-source document backend for legal AI.** Point OpenContracts at a repository of contracts, filings or statutes and get a programmable citation graph — parsing, permissions, human annotation, structured extraction, AI agents, and <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-open-source-legal-opencontracts",
+    "license": "MIT",
+    "charCount": 341
+  },
+  {
+    "id": "dat_ac2457f00574_my77nlsj",
+    "createdAt": "2026-12-28T11:45:31.411Z",
+    "updatedAt": "2026-12-28T11:45:31.411Z",
+    "hash": "c3f18554ea7026f661baabdb5ef9776cb31dfa212d9642c6bb8f480849f7fece",
+    "text": "<|user|> Jelaskan konsep OpenContracts (prompt-engineering) <|assistant|> a built-in MCP server, all behind one API. Self-hosted, MIT-licensed, and built for teams working at scale. > Same graph, three surfaces: a **GraphQL + REST API** for your apps, a **Model Context Protocol** server for your agents, and a **React UI** for your <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-open-source-legal-opencontracts",
+    "license": "MIT",
+    "charCount": 340
+  },
+  {
+    "id": "dat_db5450f01086_my77nm29",
+    "createdAt": "2026-12-28T11:45:31.761Z",
+    "updatedAt": "2026-12-28T11:45:31.761Z",
+    "hash": "ff7e5353a1f69a4066d8ccd25e1bd25ee5ce637c85b171daa1fc156fa9f21404",
+    "text": "<|user|> Jelaskan konsep OpenContracts (prompt-engineering) <|assistant|> -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-open-source-legal-opencontracts",
+    "license": "MIT",
+    "charCount": 342
+  },
+  {
+    "id": "dat_de1167d8f43d_my77nm3m",
+    "createdAt": "2026-12-28T11:45:31.810Z",
+    "updatedAt": "2026-12-28T11:45:31.810Z",
+    "hash": "4031b61b9c29d68533157b89681c38fc931c4a233332418d4d0f6a6d118dbbbf",
+    "text": "<|user|> Jelaskan konsep OpenContracts (prompt-engineering) <|assistant|> | | Backend coverage | Frontend coverage | Meta --- From documents to a citation graph — in about a minute Create a corpus, drop in your documents, and click **Set up**. That one click installs the intelligence bundle: agents describe and summarize every <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-open-source-legal-opencontracts",
+    "license": "MIT",
+    "charCount": 336
+  },
+  {
+    "id": "dat_c51aae68e31e_my77nmb6",
+    "createdAt": "2026-12-28T11:45:32.082Z",
+    "updatedAt": "2026-12-28T11:45:32.082Z",
+    "hash": "caa9eb957b1198f4c6bd647eb4124fa75df6bd2991b72ec8bcb5b2012120fc7e",
+    "text": "<|user|> Jelaskan konsep OpenContracts (prompt-engineering) <|assistant|> document, and the reference web starts weaving — every statutory citation detected, resolved, and drawn as an edge. By the end of the clip, 36 SEC filings are a navigable graph — wired to the Delaware General Corporation Law, the Securities Act, and the SEC <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-open-source-legal-opencontracts",
+    "license": "MIT",
+    "charCount": 339
+  },
+  {
+    "id": "dat_a8cb67dd0de8_my77nmg4",
+    "createdAt": "2026-12-28T11:45:32.260Z",
+    "updatedAt": "2026-12-28T11:45:32.260Z",
+    "hash": "200dbe85e282813fac9ee73ba159d344629b5adedda9f7a59f21ab7b83cee98e",
+    "text": "<|user|> Jelaskan konsep OpenContracts (prompt-engineering) <|assistant|> rules they cite, section by section. Law the library doesn't hold yet isn't dropped on the floor: it's tracked as a backlog, automatically, until you ingest it. Then explore it — and ask it questions Citations are highlighted inline on the filings themselves. <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-open-source-legal-opencontracts",
+    "license": "MIT",
+    "charCount": 341
   }
 ]
