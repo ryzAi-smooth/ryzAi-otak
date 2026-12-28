@@ -89100,5 +89100,83 @@
     "source": "gh-auto-onion-alien-onion-board",
     "license": "GPL-3.0",
     "charCount": 324
+  },
+  {
+    "id": "dat_2ff33e29ef17_my7ulrm5",
+    "createdAt": "2026-12-28T22:27:56.813Z",
+    "updatedAt": "2026-12-28T22:27:56.813Z",
+    "hash": "9db7ce46b9e6d2fe4cf70d3c5bb592d4d9aa285afc5cff6872bcc22778203b49",
+    "text": "<|user|> Jelaskan konsep stonks-cli (python) <|assistant|> stonks-cli Track your investment portfolio directly from the terminal. ![demo][demo-img] **Features:** - **Terminal dashboard (TUI)** -- live prices with auto-refresh - **Extended-hours quotes** -- PRE / AH / CLS session labels for US equities - **Candlestick <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-igoropaniuk-stonks-cli",
+    "license": "MIT",
+    "charCount": 326
+  },
+  {
+    "id": "dat_4bf85156220c_my7ulrso",
+    "createdAt": "2026-12-28T22:27:57.048Z",
+    "updatedAt": "2026-12-28T22:27:57.048Z",
+    "hash": "7a8fbfc99b0f2b377010da9bc95db6bfe3e9742eff7a3e617b0af03e4a7b4595",
+    "text": "<|user|> Jelaskan konsep stonks-cli (python) <|assistant|> chart screen** -- zoomable OHLC chart - **News feed panel** -- per-symbol headlines - **Stock detail screen** -- charts, earnings, analyst insights, key statistics - **Backtesting** -- simulate historical portfolio performance vs. a benchmark - **Watchlist** <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-igoropaniuk-stonks-cli",
+    "license": "MIT",
+    "charCount": 325
+  },
+  {
+    "id": "dat_c4f03b3c6b01_my7uls2d",
+    "createdAt": "2026-12-28T22:27:57.397Z",
+    "updatedAt": "2026-12-28T22:27:57.397Z",
+    "hash": "5da2c30c05a13b55706d9e1e99de3a5803812c3e57ba78fe81edad5817a088b8",
+    "text": "<|user|> Jelaskan konsep stonks-cli (python) <|assistant|> -- track symbols without a position; dimmed in the dashboard - **Cryptocurrency** -- `BTC-USD`-style symbols priced via CoinGecko - **Bonds** -- Treasuries priced from Treasury data, others at a manual price - **Multi-portfolio** -- side-by-side YAML files <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-igoropaniuk-stonks-cli",
+    "license": "MIT",
+    "charCount": 323
+  },
+  {
+    "id": "dat_4ef1143e616a_my7ulsa7",
+    "createdAt": "2026-12-28T22:27:57.679Z",
+    "updatedAt": "2026-12-28T22:27:57.679Z",
+    "hash": "0308940aca28a769b2ca2ac5e843cfbc273532495f759971fbf0deb01d4d7674",
+    "text": "<|user|> Jelaskan konsep stonks-cli (python) <|assistant|> with multiple `-p` flags - **Multi-currency** -- totals converted to a base currency using forex rates - **JSON output** -- `--json` on `show`, `detail` and `feed` for scripts Installation Requires Python 3.11 or newer. ```bash pipx install stonks-cli # <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-igoropaniuk-stonks-cli",
+    "license": "MIT",
+    "charCount": 320
+  },
+  {
+    "id": "dat_477ba79765b3_my7ulsgy",
+    "createdAt": "2026-12-28T22:27:57.922Z",
+    "updatedAt": "2026-12-28T22:27:57.922Z",
+    "hash": "4bdb8566aa2f59f90d0642dc6e82c567ab2565e2f98b1b49230934e4956d47cd",
+    "text": "<|user|> Jelaskan konsep stonks-cli (python) <|assistant|> recommended: keeps the tool isolated uv tool install stonks-cli # or with uv pip install stonks-cli # or with pip Homebrew (macOS / Linux) brew tap igoropaniuk/tap brew install stonks-cli ``` Quick start Try the dashboard with a sample portfolio; your own <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-igoropaniuk-stonks-cli",
+    "license": "MIT",
+    "charCount": 322
+  },
+  {
+    "id": "dat_8ecaabc89097_my7ulsoj",
+    "createdAt": "2026-12-28T22:27:58.195Z",
+    "updatedAt": "2026-12-28T22:27:58.195Z",
+    "hash": "b957982f935af0d929886eaa730e0fbf16137339b2f5fe77158c87650217f846",
+    "text": "<|user|> Jelaskan konsep stonks-cli (python) <|assistant|> files are not touched: ```bash stonks demo ``` Then build your own portfolio. It is saved to `~/.config/stonks/portfolio.yaml`: ```bash stonks add AAPL 10 150.00 # 10 shares at 150.00 stonks add ASML.AS 5 680.00 # Yahoo Finance tickers; .AS is Amsterdam stonks <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-igoropaniuk-stonks-cli",
+    "license": "MIT",
+    "charCount": 327
   }
 ]
