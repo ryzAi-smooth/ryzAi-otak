@@ -48488,5 +48488,83 @@
     "source": "gh-auto-cauliflowermossgrape-idrive7-apps",
     "license": "MIT",
     "charCount": 327
+  },
+  {
+    "id": "dat_f25fa73a9ba5_my783rmk",
+    "createdAt": "2026-12-28T11:58:05.468Z",
+    "updatedAt": "2026-12-28T11:58:05.468Z",
+    "hash": "7c4f926e2698810304503ab3f6c718fb5dcfbddb3c306e7c26a3ab36a69b8602",
+    "text": "<|user|> Jelaskan konsep cella (nodejs) <|assistant|> Cella Template to build web apps with sync engine for offline and realtime use. Postgres, openapi & react-query are foundational layers. Website · Prerelease · MIT license Contents - Quickstart - Architecture Requirements Node.js 26, pnpm 11, Docker. <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-cellajs-cella",
+    "license": "MIT",
+    "charCount": 312
+  },
+  {
+    "id": "dat_ca9b5edf6c5c_my783rsa",
+    "createdAt": "2026-12-28T11:58:05.674Z",
+    "updatedAt": "2026-12-28T11:58:05.674Z",
+    "hash": "e723b028f5af9082f31c6e91b51d3a3cae980fc0666aefbe0bac486778be9462",
+    "text": "<|user|> Jelaskan konsep cella (nodejs) <|assistant|> Recommended: gh cli Create app For the best experience **do not** clone or copy this repo. Use the create CLI: ```bash pnpm create @cellajs/cella ``` Then read the Quickstart. AI policy / disclaimer Last updated Dec 11, 2026 Cella began in December 2023 as a <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-cellajs-cella",
+    "license": "MIT",
+    "charCount": 320
+  },
+  {
+    "id": "dat_43256012abda_my783rxs",
+    "createdAt": "2026-12-28T11:58:05.872Z",
+    "updatedAt": "2026-12-28T11:58:05.872Z",
+    "hash": "8f2cd0b152709e9b99af26c0bd836a56b65136f1c6615464d9d86e82c229e1e5",
+    "text": "<|user|> Jelaskan konsep cella (nodejs) <|assistant|> side project to modernize our own web apps. AI agents help us write most new code and docs from early 2026. Lots of code and all decisions are made by humans. That said, you can consider this project to be using AI beyond code assistance: to iterate more <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-cellajs-cella",
+    "license": "MIT",
+    "charCount": 316
+  },
+  {
+    "id": "dat_bd46af88436d_my783s5q",
+    "createdAt": "2026-12-28T11:58:06.158Z",
+    "updatedAt": "2026-12-28T11:58:06.158Z",
+    "hash": "bb5631f3eabf06b385a43f76ee47a853a9328e5bb72a18f7c1df0154ab8c75b7",
+    "text": "<|user|> Jelaskan konsep cella (nodejs) <|assistant|> quickly until we approach v1. Our AI policy is about requiring full understanding and reviewing. We do this in two ways: required reviews before a PR is merged (the best but not enforced pre-v1) and for all files separately. Source files and docs have a line <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-cellajs-cella",
+    "license": "MIT",
+    "charCount": 320
+  },
+  {
+    "id": "dat_dd9953719999_my783sad",
+    "createdAt": "2026-12-28T11:58:06.325Z",
+    "updatedAt": "2026-12-28T11:58:06.325Z",
+    "hash": "9a1f4910751d5583b11a329ae68041a2b4af74d9eadf958a5af666e211dad439",
+    "text": "<|user|> Jelaskan konsep cella (nodejs) <|assistant|> like this: ```ts // review:unreviewed ``` or ```ts // review:reviewed by:flipvanhaaren (2026-12-11, b064bea7) ``` As a reviewer you fill in the review status: `unreviewed`, `partly` or `reviewed`. Name of reviewer, date and fingerprint of file get stamped <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-cellajs-cella",
+    "license": "MIT",
+    "charCount": 317
+  },
+  {
+    "id": "dat_9aa9a9ab508c_my783sf5",
+    "createdAt": "2026-12-28T11:58:06.497Z",
+    "updatedAt": "2026-12-28T11:58:06.497Z",
+    "hash": "223944b2c731a588fc143da6a2ea709b3c590b4180238ccc2229b2ef0543dabb",
+    "text": "<|user|> Jelaskan konsep cella (nodejs) <|assistant|> during commit if you replace unreviewed with partly or reviewed. Reviewed so far: 353 files fully and 0 partly out of about 3,400 (10%), 330 changed since review | Package | Files | Reviewed | Partly | Share | Changed since | --: --: --: | | frontend | 1,510 | <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-cellajs-cella",
+    "license": "MIT",
+    "charCount": 322
   }
 ]
