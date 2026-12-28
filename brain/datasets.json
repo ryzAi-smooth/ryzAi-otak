@@ -78752,5 +78752,83 @@
     "source": "gh-auto-gosudrm-ttv-ab",
     "license": "NOASSERTION",
     "charCount": 326
+  },
+  {
+    "id": "dat_7eb09bb3426f_my7p63kb",
+    "createdAt": "2026-12-28T19:55:47.723Z",
+    "updatedAt": "2026-12-28T19:55:47.723Z",
+    "hash": "27b4b9ea6176581ca307439e6ec65e96662b2ae1e544c3b7e6321ba0a8e0818d",
+    "text": "<|user|> Jelaskan konsep NecroAtomicBot (javascript) <|assistant|> **Welcome to the All-New NecroAtomic Bot** #### NecroAtomic Bot is a multipurpose bot made to cut the plethora of bots that exist on discord servers, it encapsulates a ton of features into one powerful bot made by a user for users. Currently their exists nine <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-siris2314-necroatomicbot",
+    "license": "open-source",
+    "charCount": 334
+  },
+  {
+    "id": "dat_ef7ddd7f7960_my7p63p1",
+    "createdAt": "2026-12-28T19:55:47.893Z",
+    "updatedAt": "2026-12-28T19:55:47.893Z",
+    "hash": "80bedd91837dfa41aff5172c8de3f0dc1c362d7b4eb7e01f2ff2a978ff843c69",
+    "text": "<|user|> Jelaskan konsep NecroAtomicBot (javascript) <|assistant|> category of commands: - Moderation: Server Moderation and Setup Commands(Will be split into a new category called Server Setup at a later date) - Fun: Fun commands that users can play around with - Levels: Commands for the leveling system - Utility: Utility <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-siris2314-necroatomicbot",
+    "license": "open-source",
+    "charCount": 332
+  },
+  {
+    "id": "dat_29c874c0f711_my7p63yo",
+    "createdAt": "2026-12-28T19:55:48.240Z",
+    "updatedAt": "2026-12-28T19:55:48.240Z",
+    "hash": "db7fd56db33617ff8e8a4ad1a45e6856dfd41d3d00ed2554ad9cec890df875e7",
+    "text": "<|user|> Jelaskan konsep NecroAtomicBot (javascript) <|assistant|> commands for users, i.e. serverinfo, whois(user information) - Images: Powerful image manipulation commands - Gameinfo: Game information commands,currently only Genshin Impact and League Commands Available - Music: Plays YouTube, Spotify and SoundCloud links <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-siris2314-necroatomicbot",
+    "license": "open-source",
+    "charCount": 333
+  },
+  {
+    "id": "dat_f90d2255114e_my7p647k",
+    "createdAt": "2026-12-28T19:55:48.560Z",
+    "updatedAt": "2026-12-28T19:55:48.560Z",
+    "hash": "25fde0df4ff504ce923e6f0875ef5f86caed9b7d06dc145466519b7008daf481",
+    "text": "<|user|> Jelaskan konsep NecroAtomicBot (javascript) <|assistant|> in voice channels, with queues, lyrics and buttons Please contact us if you would like any features you would like added to the bot! &nbsp; Add the bot now~! Add NecroAtomic to your server: https://dsc.gg/necroatomic If you have any questions about the Bot, <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-siris2314-necroatomicbot",
+    "license": "open-source",
+    "charCount": 332
+  },
+  {
+    "id": "dat_d906d62b56e0_my7p64lj",
+    "createdAt": "2026-12-28T19:55:49.063Z",
+    "updatedAt": "2026-12-28T19:55:49.063Z",
+    "hash": "9f273eefc0b3a3babadff14c407726e5a379cc317ef5121b719b50bb7a78da1d",
+    "text": "<|user|> Jelaskan konsep NecroAtomicBot (javascript) <|assistant|> feel free to join our support server for help: https://discord.gg/SZBpAHvyGX &nbsp; We are open source! NecroAtomic is open source and is always looking for developers to collab and improve the bot. Feel free to help out and change anything! &nbsp; Run your <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-siris2314-necroatomicbot",
+    "license": "open-source",
+    "charCount": 332
+  },
+  {
+    "id": "dat_41a057095019_my7p64r0",
+    "createdAt": "2026-12-28T19:55:49.260Z",
+    "updatedAt": "2026-12-28T19:55:49.260Z",
+    "hash": "d9e86e9243ba8cd69f497eb83f601c9e3060bbbc58841031aa98b5414c9c1b8e",
+    "text": "<|user|> Jelaskan konsep NecroAtomicBot (javascript) <|assistant|> own copy You need Node.js 22 or newer and MongoDB, or just Docker. ```sh cp example.env .env # then fill in the bot token docker compose up -d --build ``` **docs/HOSTING.md** explains every step, including how to keep the bot online for free. After changing a <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-siris2314-necroatomicbot",
+    "license": "open-source",
+    "charCount": 334
   }
 ]
