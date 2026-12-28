@@ -88541,5 +88541,83 @@
     "source": "gh-auto-kjarni-ai-kjarni",
     "license": "Apache-2.0",
     "charCount": 313
+  },
+  {
+    "id": "dat_3cddaa9bf768_my7u79dj",
+    "createdAt": "2026-12-28T22:16:39.991Z",
+    "updatedAt": "2026-12-28T22:16:39.991Z",
+    "hash": "07085703dc555b3da0c90006b71c3943d3a1e0685cc118ccbb5e77a43fe5852e",
+    "text": "<|user|> Jelaskan konsep polanon (rag) <|assistant|> polanon **English** | Polski **Reversible PII masking for LLM calls, Polish-first.** Mask personal data before a prompt leaves your network, send only tokens to the model, and put the originals back into its answer, even while it streams. Pure Python: the <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-boromat-polanon",
+    "license": "MIT",
+    "charCount": 316
+  },
+  {
+    "id": "dat_c8ccd5dbe536_my7u79kf",
+    "createdAt": "2026-12-28T22:16:40.239Z",
+    "updatedAt": "2026-12-28T22:16:40.239Z",
+    "hash": "ca0b99b6bfa860a9d879ad20ae7b5c0f8a0b442545c5c7600d93070e1f063f0c",
+    "text": "<|user|> Jelaskan konsep polanon (rag) <|assistant|> standard library is the whole core. Written about us **Without writing code**, with the gateway in Docker. ryzAi, n8n, Open WebUI, LibreChat, Hermes Agent and any other tool that speaks the ryzAi or ryzAi API keep working as they did, and every call is masked <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-boromat-polanon",
+    "license": "MIT",
+    "charCount": 320
+  },
+  {
+    "id": "dat_3d97ae88987e_my7u79qq",
+    "createdAt": "2026-12-28T22:16:40.466Z",
+    "updatedAt": "2026-12-28T22:16:40.466Z",
+    "hash": "9b032dd22f9b7e536470ae9c169b3a75d3985c1cd85c3d674aa3eeccaad443d5",
+    "text": "<|user|> Jelaskan konsep polanon (rag) <|assistant|> before it leaves: ```bash export POLANON_UPSTREAM_KEY=sk-... # your provider's key export POLANON_GATEWAY_KEY=$(openssl rand -hex 16) # the key your tools will send docker run --rm -p 127.0.0.1:8787:8787 -e POLANON_UPSTREAM_KEY -e POLANON_GATEWAY_KEY \\ <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-boromat-polanon",
+    "license": "MIT",
+    "charCount": 313
+  },
+  {
+    "id": "dat_7ff2420c97a9_my7u79xt",
+    "createdAt": "2026-12-28T22:16:40.721Z",
+    "updatedAt": "2026-12-28T22:16:40.721Z",
+    "hash": "e42aca3668b6fb97d84e041a95f923763ea78a327af7fab722c7370cb2121256",
+    "text": "<|user|> Jelaskan konsep polanon (rag) <|assistant|> ghcr.io/boromat/polanon-gateway:0.6 --upstream https://api.ryzAi.com/v1 ``` Then give the tool `http://127.0.0.1:8787/v1` as its base URL and the value of `POLANON_GATEWAY_KEY` as its API key. One gateway serves one provider: for ryzAi start another with <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-boromat-polanon",
+    "license": "MIT",
+    "charCount": 315
+  },
+  {
+    "id": "dat_04de17f99c4b_my7u7a50",
+    "createdAt": "2026-12-28T22:16:40.980Z",
+    "updatedAt": "2026-12-28T22:16:40.980Z",
+    "hash": "b1467cd4386bd7d9a3ab8ba3ee4f1481ee70e5dc410e10637dec837150e6ec4f",
+    "text": "<|user|> Jelaskan konsep polanon (rag) <|assistant|> `--upstream https://api.ryzAi.com/v1`, an ryzAi key and `-p 127.0.0.1:8788:8787`, then run `ANTHROPIC_BASE_URL=http://127.0.0.1:8788 ANTHROPIC_API_KEY=$POLANON_GATEWAY_KEY ryzAi`. Every tool, the gateway without Docker, and what it does with a call are in the <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-boromat-polanon",
+    "license": "MIT",
+    "charCount": 320
+  },
+  {
+    "id": "dat_fcac98e7f679_my7u7a9g",
+    "createdAt": "2026-12-28T22:16:41.140Z",
+    "updatedAt": "2026-12-28T22:16:41.140Z",
+    "hash": "732161ebb49310608485524db3fe857dbec82c7b7a6f1da059757f821a4a0bec",
+    "text": "<|user|> Jelaskan konsep polanon (rag) <|assistant|> gateway's section. **In Python**, in your own code: mask a text, send it, restore the answer. ```bash pip install polanon ``` ```python from polanon import Anonymizer, default_guards anonymizer = Anonymizer(default_guards(with_ner=False)) result = <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-boromat-polanon",
+    "license": "MIT",
+    "charCount": 308
   }
 ]
