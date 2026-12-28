@@ -78128,5 +78128,83 @@
     "source": "gh-auto-adriannoes-awesome-agentic-ai",
     "license": "MIT",
     "charCount": 343
+  },
+  {
+    "id": "dat_04d43e74ae62_my7otwgc",
+    "createdAt": "2026-12-28T19:46:18.636Z",
+    "updatedAt": "2026-12-28T19:46:18.636Z",
+    "hash": "b2dc9ca61fbaad131f48b50477206fd1927c22dad07a1faff8de54c8aac7a361",
+    "text": "<|user|> Jelaskan konsep trekker (prompt-engineering) <|assistant|> Trekker A small CLI issue tracker for AI coding agents. Tasks, epics, dependencies, and comments go into a SQLite file in your project, and `trekker serve` shows them on a local board. No hosted service, no account. Why Trekker Coding agents forget everything <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-obsfx-trekker",
+    "license": "MIT",
+    "charCount": 335
+  },
+  {
+    "id": "dat_c941f0425abb_my7otwl7",
+    "createdAt": "2026-12-28T19:46:18.812Z",
+    "updatedAt": "2026-12-28T19:46:18.812Z",
+    "hash": "3aef340df16783db438040b753a92dbd59b49454dc44104a4db581a633bd99b0",
+    "text": "<|user|> Jelaskan konsep trekker (prompt-engineering) <|assistant|> between sessions. Give them a task list they can read and update and they stay on track: they pick up where the last session left off, see what is blocked, and leave notes for the next one. I used beads for this for a while. It worked, but the codebase grew <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-obsfx-trekker",
+    "license": "MIT",
+    "charCount": 333
+  },
+  {
+    "id": "dat_2812b2c3070d_my7otwt0",
+    "createdAt": "2026-12-28T19:46:19.092Z",
+    "updatedAt": "2026-12-28T19:46:19.092Z",
+    "hash": "e4169925eca531938cab3775667e928b1bcafefd469d2a9fb42ede84f80e8e5e",
+    "text": "<|user|> Jelaskan konsep trekker (prompt-engineering) <|assistant|> fast without much care, and I had doubts about where it was heading and about its security. A task tracker is a simple thing and shouldn't need thousands of lines of code, so I wrote this one. I built it with AI help, but for my own daily work, so I care that <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-obsfx-trekker",
+    "license": "MIT",
+    "charCount": 335
+  },
+  {
+    "id": "dat_117fe0fe995c_my7otwyd",
+    "createdAt": "2026-12-28T19:46:19.285Z",
+    "updatedAt": "2026-12-28T19:46:19.285Z",
+    "hash": "bd04e364588331dfadd18b059b4b72f6572e64603f941624ad4170c79c2c593d",
+    "text": "<|user|> Jelaskan konsep trekker (prompt-engineering) <|assistant|> it works. Install Trekker runs on Bun (it uses `bun:sqlite`), so install Bun first, even if you use npm: ```bash curl -fsSL https://bun.sh/install | bash bun install -g @obsfx/trekker # or: npm install -g @obsfx/trekker ``` Quick start ```bash trekker init <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-obsfx-trekker",
+    "license": "MIT",
+    "charCount": 332
+  },
+  {
+    "id": "dat_b54e71be51ab_my7otx4x",
+    "createdAt": "2026-12-28T19:46:19.521Z",
+    "updatedAt": "2026-12-28T19:46:19.521Z",
+    "hash": "26f3242ce5337e016f76b473fdfa68b5b2d25e20662596689264e6498dbdf15c",
+    "text": "<|user|> Jelaskan konsep trekker (prompt-engineering) <|assistant|> trekker epic create -t \"User authentication\" trekker task create -t \"Create the users table\" -e EPIC-1 -p 1 trekker task create -t \"Build the login endpoint\" -e EPIC-1 trekker dep add TREK-2 TREK-1 # login waits for the table trekker ready # what can I work on <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-obsfx-trekker",
+    "license": "MIT",
+    "charCount": 336
+  },
+  {
+    "id": "dat_0e27cb6a784d_my7otx7f",
+    "createdAt": "2026-12-28T19:46:19.611Z",
+    "updatedAt": "2026-12-28T19:46:19.611Z",
+    "hash": "9176677f8f1ee99c51e6c206f2a2e20d20c33002e310fe4ead0cd9b0ba6a87c6",
+    "text": "<|user|> Jelaskan konsep trekker (prompt-engineering) <|assistant|> now? trekker task update TREK-1 -s in_progress trekker comment add TREK-1 -a \"ryzAi\" -c \"Summary: tabl ```text $ trekker ready 1 ready task (page 1, 50 per page) TREK-1 | P1 | Create the users table (EPIC-1) -> unblocks TREK-2 | todo | P2 | Build the login <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-obsfx-trekker",
+    "license": "MIT",
+    "charCount": 332
   }
 ]
