@@ -46668,5 +46668,83 @@
     "source": "gh-auto-kirill-markin-flashcards-open-source-app",
     "license": "MIT",
     "charCount": 342
+  },
+  {
+    "id": "dat_53c360c1e584_my77h12z",
+    "createdAt": "2026-12-28T11:40:24.635Z",
+    "updatedAt": "2026-12-28T11:40:24.635Z",
+    "hash": "b6142921a96b20ea43fc0e3eb8a735d13874d4e04fd84edd56922e3389a987fe",
+    "text": "<|user|> Jelaskan konsep Patch-Bundle-Registry (rest-api) <|assistant|> Patch Bundle Registry Find community patches for your favorite Android apps. **Browse the catalog** · Try the API · API reference · Suggest a source --- Patch Bundle Registry brings ReVanced, Morphe, and Reseam patch sources together in one searchable catalog. <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-jman-github-patch-bundle-registry",
+    "license": "Unlicense",
+    "charCount": 340
+  },
+  {
+    "id": "dat_814d32f5f132_my77h1fj",
+    "createdAt": "2026-12-28T11:40:25.087Z",
+    "updatedAt": "2026-12-28T11:40:25.087Z",
+    "hash": "2fb0faceb8b24355951751528a7c8bb7de8ecfd57e4679c918af77d20db4313f",
+    "text": "<|user|> Jelaskan konsep Patch-Bundle-Registry (rest-api) <|assistant|> Explore available patches, check app compatibility, and find the right bundle for your manager. Find your patches - **Search** by source, patch name, or description. - **Check compatibility** with the package filter. Use an app's package name, such as <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-jman-github-patch-bundle-registry",
+    "license": "Unlicense",
+    "charCount": 331
+  },
+  {
+    "id": "dat_9b19891175bd_my77h1ox",
+    "createdAt": "2026-12-28T11:40:25.425Z",
+    "updatedAt": "2026-12-28T11:40:25.425Z",
+    "hash": "f2e59b11c9a1336d4643c3c76ac5add61bf2fde25a562a9621ef4e4fe2f7467d",
+    "text": "<|user|> Jelaskan konsep Patch-Bundle-Registry (rest-api) <|assistant|> `com.google.android.youtube`, an app-version fragment such as `19.16`, or an exact combination: `com.google.android.youtube@19.16.39`. - **Choose a release** using the source, version, bundle format, and release filters. - **Explore a bundle** to read its <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-jman-github-patch-bundle-registry",
+    "license": "Unlicense",
+    "charCount": 335
+  },
+  {
+    "id": "dat_5bae2fe38ca5_my77h1uu",
+    "createdAt": "2026-12-28T11:40:25.638Z",
+    "updatedAt": "2026-12-28T11:40:25.638Z",
+    "hash": "dac7945ed0a88f2b2b1034f0974c67cfde5597254ea7790b5d48e92c2e2c5272",
+    "text": "<|user|> Jelaskan konsep Patch-Bundle-Registry (rest-api) <|assistant|> changelog and patch list. - **Browse Apps** to see app names, package names, icons, and compatible bundles across matching releases. Names and icons come from cached F-Droid and IzzyOnDroid JSON indexes, then regional Google Play listings; unlisted apps use <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-jman-github-patch-bundle-registry",
+    "license": "Unlicense",
+    "charCount": 337
+  },
+  {
+    "id": "dat_b42165815bf0_my77h24s",
+    "createdAt": "2026-12-28T11:40:25.996Z",
+    "updatedAt": "2026-12-28T11:40:25.996Z",
+    "hash": "8c96af76fa6860884136a366f4235d1194e8cd4f47478db69876cf9a66a1082d",
+    "text": "<|user|> Jelaskan konsep Patch-Bundle-Registry (rest-api) <|assistant|> their package names. Switch between list and grid views to browse the way you prefer. The address bar follows your tab, filters, and open app or bundle. Copy that URL to share the same view, including a bundle's changelog or historical version. Browser Back <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-jman-github-patch-bundle-registry",
+    "license": "Unlicense",
+    "charCount": 337
+  },
+  {
+    "id": "dat_c1ea28e27f57_my77h2im",
+    "createdAt": "2026-12-28T11:40:26.494Z",
+    "updatedAt": "2026-12-28T11:40:26.494Z",
+    "hash": "4fd52eff56a41326e880eaaf38ec54cb93788701c766d1dc574407773431eead",
+    "text": "<|user|> Jelaskan konsep Patch-Bundle-Registry (rest-api) <|assistant|> and Forward restore previous tabs and details. Add a bundle to your manager 1. Open the catalog and find a source. 2. Choose a bundle format your manager supports. 3. Click **Copy remote bundle URL** and paste it into your manager's patch source settings. For <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-jman-github-patch-bundle-registry",
+    "license": "Unlicense",
+    "charCount": 339
   }
 ]
