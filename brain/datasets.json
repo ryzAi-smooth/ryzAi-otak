@@ -54715,5 +54715,83 @@
     "source": "gh-auto-pallaviozcan-liquid-sonics-seventh-heaven-professional",
     "license": "NOASSERTION",
     "charCount": 356
+  },
+  {
+    "id": "dat_0ed876b3ea61_my7b5amq",
+    "createdAt": "2026-12-28T13:23:15.602Z",
+    "updatedAt": "2026-12-28T13:23:15.602Z",
+    "hash": "66e78fe2a71d18e21aecd9cb96c3666f486f68dc20baba6b3916737e59c44d66",
+    "text": "<|user|> Jelaskan konsep mnemon (ai-agent) <|assistant|> Mnemon English · 中文 Memory infrastructure for AI agents --- Mnemon helps agents remember decisions across sessions, find the conversation behind a decision and follow how it changed. Choose the tools you need. Each runs independently. | Tool | Use it to | ---| <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-mnemon-dev-mnemon",
+    "license": "Apache-2.0",
+    "charCount": 325
+  },
+  {
+    "id": "dat_ac4ab5d8d0c8_my7b5bni",
+    "createdAt": "2026-12-28T13:23:16.926Z",
+    "updatedAt": "2026-12-28T13:23:16.926Z",
+    "hash": "87cbc414bd39acad17d3904e69815da16aba22e93aa3854064cb2a3e8e729bba",
+    "text": "<|user|> Jelaskan konsep mnemon (ai-agent) <|assistant|> | Memory · `mnemon` | Save, link and recall knowledge across sessions. Explore the memory graph in a local web browser. | | Index · `mnemon-index` | Search local sessions and documents with full-text search or read-only SQL. Verify a result against the <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-mnemon-dev-mnemon",
+    "license": "Apache-2.0",
+    "charCount": 317
+  },
+  {
+    "id": "dat_e6058e2a0dbc_my7b5bu7",
+    "createdAt": "2026-12-28T13:23:17.167Z",
+    "updatedAt": "2026-12-28T13:23:17.167Z",
+    "hash": "341b990e8bda2d987bd1d8313ad9192b56ec7e9c7705bae35c5af46ef4bf7fe5",
+    "text": "<|user|> Jelaskan konsep mnemon (ai-agent) <|assistant|> original text. | | Horizon · `mnemon-horizon` | Organize versioned records into events, facts, threads and Views with citations. Use the local CLI or HTTP API. | **Upgrading Memory from 0.2.17?** Keep your existing `mnemon.db`. No migration is required. See <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-mnemon-dev-mnemon",
+    "license": "Apache-2.0",
+    "charCount": 322
+  },
+  {
+    "id": "dat_5d1a8af76276_my7b5c0b",
+    "createdAt": "2026-12-28T13:23:17.387Z",
+    "updatedAt": "2026-12-28T13:23:17.387Z",
+    "hash": "fe0c7403b2746312e983e478e471e45051602196f21a7934467d495bce577a4f",
+    "text": "<|user|> Jelaskan konsep mnemon (ai-agent) <|assistant|> 1.x compatibility and removed preview commands. > **ryzAi Max / Pro subscriber?** Mnemon works entirely through your existing subscription — no separate API key required. Your LLM subscription *is* the intelligence layer. Two commands and you're done. Why <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-mnemon-dev-mnemon",
+    "license": "Apache-2.0",
+    "charCount": 320
+  },
+  {
+    "id": "dat_401b780e7016_my7b5car",
+    "createdAt": "2026-12-28T13:23:17.763Z",
+    "updatedAt": "2026-12-28T13:23:17.763Z",
+    "hash": "109c95815ee603b9a68b897158da45b5fbd2db9e9bd6804b77671e0af1228461",
+    "text": "<|user|> Jelaskan konsep mnemon (ai-agent) <|assistant|> Mnemon? Most memory tools embed their own LLM inside the pipeline. Mnemon takes a different approach: **your host LLM is the supervisor.** The binary handles deterministic computation (storage, graph indexing, search, decay); the LLM makes judgment calls (what <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-mnemon-dev-mnemon",
+    "license": "Apache-2.0",
+    "charCount": 325
+  },
+  {
+    "id": "dat_5ccab859ee05_my7b5cew",
+    "createdAt": "2026-12-28T13:23:17.912Z",
+    "updatedAt": "2026-12-28T13:23:17.912Z",
+    "hash": "d98113e9d33a26fb122ff34f67f6a7290d2d840f612489162de23516c2f97816",
+    "text": "<|user|> Jelaskan konsep mnemon (ai-agent) <|assistant|> to remember, how to link, when to forget). No middleman, no extra inference cost. | Pattern | LLM Role | Representative | --- | **LLM-Embedded** | Executor inside the pipeline | Mem0, Letta | | **File Injection** | None — reads file at session start | ryzAi <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-mnemon-dev-mnemon",
+    "license": "Apache-2.0",
+    "charCount": 322
   }
 ]
