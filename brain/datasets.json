@@ -79584,5 +79584,83 @@
     "source": "gh-auto-snarfed-granary",
     "license": "CC0-1.0",
     "charCount": 321
+  },
+  {
+    "id": "dat_8b88fe3ae761_my7q25y4",
+    "createdAt": "2026-12-28T20:20:43.804Z",
+    "updatedAt": "2026-12-28T20:20:43.804Z",
+    "hash": "97cb59d76127f87f5ffd63dcd6957bb59c60bc4ba60529715f4b0ed96ffff260",
+    "text": "<|user|> Jelaskan konsep unswitch (ai-agent) <|assistant|> Unswitch Unswitch is an experimental, open-source, local-first personal assistant. It runs on your computer with your choice of an offline model or a cloud provider. It can turn the notes, emails and calendar events you choose into a meeting brief. You decide <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-unswitch-agent-unswitch",
+    "license": "MIT",
+    "charCount": 326
+  },
+  {
+    "id": "dat_e8e564b89a61_my7q26be",
+    "createdAt": "2026-12-28T20:20:44.282Z",
+    "updatedAt": "2026-12-28T20:20:44.282Z",
+    "hash": "0b5464a26b048c5034c23d65c5fe1474815eb7d1286a43e95cfb1bb7b58f3938",
+    "text": "<|user|> Jelaskan konsep unswitch (ai-agent) <|assistant|> what it can read and which actions need your approval. See a meeting demo · Install · Get started · Watch demos · Security model > **Fictional example · 2 PM roadmap review** > > QA proposes moving the beta from March 2 to March 9. The audit is done. Launch is <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-unswitch-agent-unswitch",
+    "license": "MIT",
+    "charCount": 327
+  },
+  {
+    "id": "dat_69879122a337_my7q26mr",
+    "createdAt": "2026-12-28T20:20:44.691Z",
+    "updatedAt": "2026-12-28T20:20:44.691Z",
+    "hash": "4ddff6ae8621afa47b554ee85d8651c93cdc0d2245d43600872b79872fa0a808",
+    "text": "<|user|> Jelaskan konsep unswitch (ai-agent) <|assistant|> still planned for April 2. > > **Decision for today** · Can we agree on March 9? Who owns the launch checklist? **Fictional concert example** · The screenshots follow one made-up concert, from ticket sales to an approval request. Unswitch opens on **Start**. <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-unswitch-agent-unswitch",
+    "license": "MIT",
+    "charCount": 325
+  },
+  {
+    "id": "dat_c69390f6f8b3_my7q275m",
+    "createdAt": "2026-12-28T20:20:45.370Z",
+    "updatedAt": "2026-12-28T20:20:45.370Z",
+    "hash": "0aa3c4d0e8fcce75f91197eb0b1b180d0dcc2b572e0fab3e1cb397a20456c9dc",
+    "text": "<|user|> Jelaskan konsep unswitch (ai-agent) <|assistant|> What needs your decision comes first, followed by the tiles you choose. Tabs across the top lead to Today, Calendar, Tasks, Projects and Inbox. Ask a question in chat. If the answer is worth watching, choose **Keep on Start** to turn it into a tile. In this <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-unswitch-agent-unswitch",
+    "license": "MIT",
+    "charCount": 324
+  },
+  {
+    "id": "dat_e32c3515e6c1_my7q27bp",
+    "createdAt": "2026-12-28T20:20:45.589Z",
+    "updatedAt": "2026-12-28T20:20:45.589Z",
+    "hash": "53db08326de7df4cb827832bdeb68bdccf6ca0920fd13fb3df80a6c7692e77d3",
+    "text": "<|user|> Jelaskan konsep unswitch (ai-agent) <|assistant|> example, Maya’s email arrives in **Inbox**, and the chairs are on the checklist in the Riverside note, which **Tasks** shows. Pair your phone through Tailscale to review the seating request before Unswitch sends it. Unswitch connects to Gmail, Outlook, <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-unswitch-agent-unswitch",
+    "license": "MIT",
+    "charCount": 319
+  },
+  {
+    "id": "dat_00e88f36824c_my7q27jw",
+    "createdAt": "2026-12-28T20:20:45.884Z",
+    "updatedAt": "2026-12-28T20:20:45.884Z",
+    "hash": "2c179c119ab785b1b966e5dafa7a03f5bad3f09137f436843e68a7b00a366723",
+    "text": "<|user|> Jelaskan konsep unswitch (ai-agent) <|assistant|> Calendar, Drive, OneDrive, Slack, Notion, iCloud, Proton Mail, Yahoo Mail, and custom MCP servers. It remembers context across chats and supports local voice transcription. Key Capabilities & Privacy Principles - **Local-first data.** Unswitch encrypts chats, <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-unswitch-agent-unswitch",
+    "license": "MIT",
+    "charCount": 326
   }
 ]
