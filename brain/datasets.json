@@ -53233,5 +53233,83 @@
     "source": "gh-auto-nodeloud87-marqo",
     "license": "NOASSERTION",
     "charCount": 322
+  },
+  {
+    "id": "dat_ec257cc524b4_my7a6o3h",
+    "createdAt": "2026-12-28T12:56:20.093Z",
+    "updatedAt": "2026-12-28T12:56:20.093Z",
+    "hash": "0622f3db11c0d12e9e2eaff4900b20c768ef5ee3f1705ef68cff16e55db9380f",
+    "text": "<|user|> Jelaskan konsep prompthub-ai (cli-tool) <|assistant|> Prompthub AI - Prompt Library and Version Control for Windows 10/11 ​ &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; prompt management workspace, reusable prompt library, version history, tagged collections, export templates Install Wizard for Windows ​ <|eos|>",
+    "split": "train",
+    "category": "cli_tool",
+    "language": "en",
+    "source": "gh-auto-payne-ramon-prompthub-ai",
+    "license": "NOASSERTION",
+    "charCount": 329
+  },
+  {
+    "id": "dat_d6cea584f3c2_my7a6oak",
+    "createdAt": "2026-12-28T12:56:20.348Z",
+    "updatedAt": "2026-12-28T12:56:20.348Z",
+    "hash": "b9e36a5f0bcbdb143e66afe537b95592e9638ded23ce560d836f217784b4a456",
+    "text": "<|user|> Jelaskan konsep prompthub-ai (cli-tool) <|assistant|> The user ​ A platform engineer at a mid sized SaaS company has used Prompthub AI for about a year, since it was a small internal tool. Working across three product teams, the engineer maintains shared prompt libraries, tracks revisions during model <|eos|>",
+    "split": "train",
+    "category": "cli_tool",
+    "language": "en",
+    "source": "gh-auto-payne-ramon-prompthub-ai",
+    "license": "NOASSERTION",
+    "charCount": 319
+  },
+  {
+    "id": "dat_5c1c8ab20597_my7a6ox0",
+    "createdAt": "2026-12-28T12:56:21.156Z",
+    "updatedAt": "2026-12-28T12:56:21.156Z",
+    "hash": "798f9ce12acceddd1cb3fbfff565242b2ee8a0c7dd4adff5c1a41e7c1fe56d72",
+    "text": "<|user|> Jelaskan konsep prompthub-ai (cli-tool) <|assistant|> evaluations, and ships export packs for downstream applications. Opening question > Q: What does Prompthub AI look like in a normal working day? The library view is where the user lives. Collections are tagged by product line, so pulling up every prompt tied <|eos|>",
+    "split": "train",
+    "category": "cli_tool",
+    "language": "en",
+    "source": "gh-auto-payne-ramon-prompthub-ai",
+    "license": "NOASSERTION",
+    "charCount": 329
+  },
+  {
+    "id": "dat_a77e5142354f_my7a6oyp",
+    "createdAt": "2026-12-28T12:56:21.217Z",
+    "updatedAt": "2026-12-28T12:56:21.217Z",
+    "hash": "9de830eb09ee342ed47e8929e6121e365551ef5f2afbe1eb699646eb031bbebc",
+    "text": "<|user|> Jelaskan konsep prompthub-ai (cli-tool) <|assistant|> to the billing assistant takes seconds. The engineer keeps the workspace open beside a terminal and copies finalized prompts out of tagged collections instead of digging through chat logs and shared documents. On the workflow > Q: How do you start a new <|eos|>",
+    "split": "train",
+    "category": "cli_tool",
+    "language": "en",
+    "source": "gh-auto-payne-ramon-prompthub-ai",
+    "license": "NOASSERTION",
+    "charCount": 324
+  },
+  {
+    "id": "dat_79beeaeabc87_my7a6pm1",
+    "createdAt": "2026-12-28T12:56:22.057Z",
+    "updatedAt": "2026-12-28T12:56:22.057Z",
+    "hash": "f8c0d17c430a3962d76e3ed7c344eeaa8e04f845f2d6d102bc9ee07383d9253a",
+    "text": "<|user|> Jelaskan konsep prompthub-ai (cli-tool) <|assistant|> project or prompt effort in Prompthub AI? Usually with a duplicated collection. The engineer clones the closest existing set of prompts, renames the tags for the new project, and prunes what does not apply. Starting from a clean collection template would mean <|eos|>",
+    "split": "train",
+    "category": "cli_tool",
+    "language": "en",
+    "source": "gh-auto-payne-ramon-prompthub-ai",
+    "license": "NOASSERTION",
+    "charCount": 330
+  },
+  {
+    "id": "dat_a03a0f5e1585_my7a6pt3",
+    "createdAt": "2026-12-28T12:56:22.311Z",
+    "updatedAt": "2026-12-28T12:56:22.311Z",
+    "hash": "2dda61f3eb8a6015de18b888637ba2bb53a27ec3ab5f4fd54a0f55ecbde0ecc3",
+    "text": "<|user|> Jelaskan konsep prompthub-ai (cli-tool) <|assistant|> rebuilding context that already works, so the duplicate and tag flow wins every time. > Q: What happens in the middle of a working session? Version history gets the most use there. The engineer edits a prompt, saves a revision with a short note, and compares <|eos|>",
+    "split": "train",
+    "category": "cli_tool",
+    "language": "en",
+    "source": "gh-auto-payne-ramon-prompthub-ai",
+    "license": "NOASSERTION",
+    "charCount": 329
   }
 ]
