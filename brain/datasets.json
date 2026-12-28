@@ -48800,5 +48800,83 @@
     "source": "gh-auto-frontendnetwork-veganify",
     "license": "MIT",
     "charCount": 317
+  },
+  {
+    "id": "dat_77c89be65cf4_my78855x",
+    "createdAt": "2026-12-28T12:01:29.638Z",
+    "updatedAt": "2026-12-28T12:01:29.638Z",
+    "hash": "91520fde8ea0f1a2bbbb87041d8863a0038599d0c387335757dfe329d5f9c27b",
+    "text": "<|user|> Jelaskan konsep Nest (python) <|assistant|> OWASP Nest **OWASP Nest** is a comprehensive, community-first platform built to enhance collaboration and contribution across the OWASP community. The application serves as a central hub for exploring OWASP projects and ways to contribute to them, empowering <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-owasp-nest",
+    "license": "MIT",
+    "charCount": 319
+  },
+  {
+    "id": "dat_962025fe6f5e_my7885e6",
+    "createdAt": "2026-12-28T12:01:29.934Z",
+    "updatedAt": "2026-12-28T12:01:29.934Z",
+    "hash": "95b676d1607c1d86bef0bd6b10180c0ff571fff543eb7fdba530b52d1b9ba520",
+    "text": "<|user|> Jelaskan konsep Nest (python) <|assistant|> contributors to find opportunities that align with their interests and expertise. Key features of the platform include: - **Advanced Search Capabilities:** Enables efficient navigation and filtering of projects and issues based on keywords, tags, and <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-owasp-nest",
+    "license": "MIT",
+    "charCount": 311
+  },
+  {
+    "id": "dat_74236f93e133_my7885ja",
+    "createdAt": "2026-12-28T12:01:30.118Z",
+    "updatedAt": "2026-12-28T12:01:30.118Z",
+    "hash": "7d5c289c11efd9aa9e19e8f67300d3fff479a7840e1c89e02ec9905f4f19012b",
+    "text": "<|user|> Jelaskan konsep Nest (python) <|assistant|> contributor preferences. - **Slack Integration:** Supports seamless communication through a Slack bot that facilitates direct and channel messaging for updates and discussions. - **OWASP Chapters Proximity Page:** Offers localized information about nearby <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-owasp-nest",
+    "license": "MIT",
+    "charCount": 316
+  },
+  {
+    "id": "dat_7fc3b9428f3a_my7885rb",
+    "createdAt": "2026-12-28T12:01:30.407Z",
+    "updatedAt": "2026-12-28T12:01:30.407Z",
+    "hash": "a763181fdf00d35a4478ba33653bff750ded3f509dbd4404e20288678256ddb8",
+    "text": "<|user|> Jelaskan konsep Nest (python) <|assistant|> OWASP chapters to foster community engagement. - **AI-Generated Insights:** Provides summarized descriptions and actionable steps for tackling project issues. OWASP Nest promotes collaboration, making it easier for both new and experienced contributors to <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-owasp-nest",
+    "license": "MIT",
+    "charCount": 316
+  },
+  {
+    "id": "dat_f3da62e66b95_my7885vb",
+    "createdAt": "2026-12-28T12:01:30.551Z",
+    "updatedAt": "2026-12-28T12:01:30.551Z",
+    "hash": "425552c15b7648703dffa368e3e791aede12e49e9d1cb80e859ddd6e9556bd7b",
+    "text": "<|user|> Jelaskan konsep Nest (python) <|assistant|> engage meaningfully with OWASP's mission to improve software security worldwide. Leaders OWASP Nest is led by a dedicated team committed to fostering collaboration and supporting contributors. The leadership team ensures the platform aligns with OWASP's <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-owasp-nest",
+    "license": "MIT",
+    "charCount": 314
+  },
+  {
+    "id": "dat_ccbd397f4f4a_my7885zq",
+    "createdAt": "2026-12-28T12:01:30.710Z",
+    "updatedAt": "2026-12-28T12:01:30.710Z",
+    "hash": "fc53bc4af45fee7a91562a717c729463b1c187641bbeff5eb64c563606ab439a",
+    "text": "<|user|> Jelaskan konsep Nest (python) <|assistant|> mission, continually improving its features to serve the community better. Current Leaders: - Arkadii Yakovets -- CCSP, CISSP, CSSLP - Kate Golovanova -- CC - Starr Brown -- CISSP All OWASP Nest leaders are certified ISC2 professionals and adhere to the OWASP <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-owasp-nest",
+    "license": "MIT",
+    "charCount": 320
   }
 ]
