@@ -47448,5 +47448,83 @@
     "source": "gh-auto-open-source-legal-opencontracts",
     "license": "MIT",
     "charCount": 341
+  },
+  {
+    "id": "dat_9b23b9f473af_my77qkpo",
+    "createdAt": "2026-12-28T11:47:49.980Z",
+    "updatedAt": "2026-12-28T11:47:49.980Z",
+    "hash": "7cdd469c28c4e8a7d0d76326a0480da32f98dca6858cb6f9d4515d465a78b881",
+    "text": "<|user|> Jelaskan konsep AI-Coding (dashboard) <|assistant|> 🎁 AI Coding 福利站导航 免费额度 · ryzAi / ryzAi / Cursor 中转站与公益站合集 > 📌 推荐顺序与页面一致；评分为编辑推荐指数，不是模型性能实测。 > ⚠️ 赠额和活动为公开资料口径，可能过期或存在冲突，不保证到账。 🏆 推荐榜单 | 排名 | 站点 | 推荐指数 | 注册福利 | 注册邀请链接 | 邀请码 | --- --- --- | | 🥇 1 | **DoCode** | 9.8 / 10 | <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-liuda30201-ai-coding",
+    "license": "open-source",
+    "charCount": 293
+  },
+  {
+    "id": "dat_a225ada7d5a4_my77ql2d",
+    "createdAt": "2026-12-28T11:47:50.437Z",
+    "updatedAt": "2026-12-28T11:47:50.437Z",
+    "hash": "0c17062ffb940004a3d04dac077eda405519ae82dd8d9acb625574986f69d38a",
+    "text": "<|user|> Jelaskan konsep AI-Coding (dashboard) <|assistant|> 注册50、邀请加赠250站内刀；每日抽奖保底50，不定时免费key，AI编程比赛；拉新送200刀额度 | 🚀 注册入口 | `zIA2` | | 🥈 2 | **JustDoWork (Justwoker)** | 9.4 / 10 | 注册约 $70，每日签到约 $22；Discord/公告不定时发免费兑换码 | 🚀 注册入口 | `8lTQ` | | 🥉 3 | **芙卡卡の小食堂** | 9.3 / 10 | 注册150站内额度；邀请双方各加赠50；支持每日签到 | 🚀 注册入口 | `Ajvn` <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-liuda30201-ai-coding",
+    "license": "open-source",
+    "charCount": 328
+  },
+  {
+    "id": "dat_30d8c015b244_my77qlb2",
+    "createdAt": "2026-12-28T11:47:50.750Z",
+    "updatedAt": "2026-12-28T11:47:50.750Z",
+    "hash": "c067b0581a8397c332e2e58efd3542125c7886f860af7dd62e49b298bf2bab51",
+    "text": "<|user|> Jelaskan konsep AI-Coding (dashboard) <|assistant|> | | 🔹 4 | **新疆幻城网安网关** | 9.1 / 10 | 注册约¥14600站内额度；每日签到随机额度；邀请奖励另计 | 🚀 注册入口 | `b1KI` | | 🔹 5 | **熊猫API** | 9 / 10 | 新用户注册约100~200站内额度；邀请好友双方各得100额度 | 🚀 注册入口 | `jCOA` | | 🔹 6 | **CheapCodex** | 8.9 / 10 | 邀请注册约 $20；每日签到约 $20，首日约 $40 | 🚀 注册入口 | <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-liuda30201-ai-coding",
+    "license": "open-source",
+    "charCount": 316
+  },
+  {
+    "id": "dat_e2c0fa68749d_my77qmac",
+    "createdAt": "2026-12-28T11:47:52.020Z",
+    "updatedAt": "2026-12-28T11:47:52.020Z",
+    "hash": "479d5865dae773fc8f09055d63994f5445c83232977c366717c54600ecea74b8",
+    "text": "<|user|> Jelaskan konsep AI-Coding (dashboard) <|assistant|> `U7SSQZSDB36S` | | 🔹 7 | **猴山 API** | 8.7 / 10 | 注册约 $100站内刀；进群与邀请加赠另计 | 🚀 注册入口 | `eYCy` | | 🔹 8 | **转转AI** | 8.6 / 10 | 注册约 $10；每日签到约 $2；邀请奖励另计 | 🚀 注册入口 | `3sNT` | | 🔹 9 | **即享AI** | 8.4 / 10 | 注册约 $1；每日签到、邀请和免费分组福利以站内为准 | 🚀 注册入口 | `XimB` | | 🔹 10 | <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-liuda30201-ai-coding",
+    "license": "open-source",
+    "charCount": 326
+  },
+  {
+    "id": "dat_c2b61e5dffb1_my77qmft",
+    "createdAt": "2026-12-28T11:47:52.217Z",
+    "updatedAt": "2026-12-28T11:47:52.217Z",
+    "hash": "52a56793834f5c07a4abe4913d44e5a73ea8b61fa43079a8c709f3c132d55484",
+    "text": "<|user|> Jelaskan konsep AI-Coding (dashboard) <|assistant|> **玖时API** | 8.5 / 10 | 注册约 $3；每日签到约 $1；邀请奖励另计 | 🚀 注册入口 | `y35X` | 🌟 榜首推荐：DoCode 🥇 **9.8 / 10 · 榜首推荐** - 📧 邮箱注册，需邮箱验证码。 - 🔑 邀请码：`zIA2`。 - 🎁 注册 50、邀请加赠 250 站内刀，拉新送200刀额度；不定时免费key，AI编程比赛 - 🎲 每日抽奖保底50站内刀。 👉 使用专属链接注册 DoCode 📢 站点公告快照（自动更新） <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-liuda30201-ai-coding",
+    "license": "open-source",
+    "charCount": 311
+  },
+  {
+    "id": "dat_a1897086c65e_my77qmun",
+    "createdAt": "2026-12-28T11:47:52.751Z",
+    "updatedAt": "2026-12-28T11:47:52.751Z",
+    "hash": "7585e0ab9b9882ff3332c4a7e16cb046019cda2ca4d060bd41b3ba6fbd7e5fc3",
+    "text": "<|user|> Jelaskan konsep AI-Coding (dashboard) <|assistant|> 最近一次全站探测：`2026-12-28 19:24:02`（北京时间）。活跃站点 24 个，探测器标记在线 21 个。以下区分本轮结构化公告与保留的公告快照；“在线”只代表探测器可达，不证明公告完整或活动仍有效。 | 排名 | 站点 | 探测状态 | 公告来源/日期 | 公告与活动摘要 | --- --- | 1 | DoCode | 在线 | 本轮接口公告；2026-12-22 | 🎉ryzAi最新模型：ryzAi-sonnet-5-6和ryzAi-opus-5-6模型已上架站点，价格同对应 5.5 模型 <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-liuda30201-ai-coding",
+    "license": "open-source",
+    "charCount": 327
   }
 ]
