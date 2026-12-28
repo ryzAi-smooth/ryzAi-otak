@@ -55417,5 +55417,83 @@
     "source": "gh-auto-ericblade-quagga2",
     "license": "MIT",
     "charCount": 311
+  },
+  {
+    "id": "dat_52e781601ad4_my7bco1a",
+    "createdAt": "2026-12-28T13:28:59.566Z",
+    "updatedAt": "2026-12-28T13:28:59.566Z",
+    "hash": "91a75ce2af202e695bb52cbd454e91c05ac2d5433c31395a410729a06c2bca63",
+    "text": "<|user|> Jelaskan konsep rigby2d (javascript) <|assistant|> English · 日本語 · 简体中文 · 한국어 · Español · Português (Brasil) · Bahasa Indonesia Open-source 2D skeletal animation for games and film. Rig your art with bones and meshes, animate it, render it as film, and ship it to any game engine. Free forever. Made for artists. <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-jaisurya-dev-art-rigby2d",
+    "license": "Apache-2.0",
+    "charCount": 329
+  },
+  {
+    "id": "dat_e8e5eea6f53e_my7bcobd",
+    "createdAt": "2026-12-28T13:28:59.929Z",
+    "updatedAt": "2026-12-28T13:28:59.930Z",
+    "hash": "51e974e6bc48052aedcbcdb34a12bcd0aa794d5e458418195b8190b25e95bc26",
+    "text": "<|user|> Jelaskan konsep rigby2d (javascript) <|assistant|> By hand or with AI, your choice. What that means Windows · macOS · Linux · or the full editor in your browser, nothing to install Website · Documentation · Devlog · Add-ons ▶ Watch the 0.6 Mammoth trailer : every shot made in Rigby2D Listed on AlternativeTo <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-jaisurya-dev-art-rigby2d",
+    "license": "Apache-2.0",
+    "charCount": 325
+  },
+  {
+    "id": "dat_8a3f5b257508_my7bcokf",
+    "createdAt": "2026-12-28T13:29:00.255Z",
+    "updatedAt": "2026-12-28T13:29:00.255Z",
+    "hash": "fc505eaf57b5ceee767f52bc2c20a174ba322cc0eea7a15d1a9a6950ea0ca797",
+    "text": "<|user|> Jelaskan konsep rigby2d (javascript) <|assistant|> next to Spine, DragonBones and Live2D Plays in the engine you already use Godot 4.3+ Unity 2021.3+ · 6 Defold 1.14+ Cocos Creator 3.8 Phaser 3.60+ · 4 PixiJS 8 · WebGPU Ren'Py 8.3+ JavaScript any engine Rust native Nine free, open-source runtimes. Each plays <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-jaisurya-dev-art-rigby2d",
+    "license": "Apache-2.0",
+    "charCount": 326
+  },
+  {
+    "id": "dat_c51dd211f438_my7bcos8",
+    "createdAt": "2026-12-28T13:29:00.536Z",
+    "updatedAt": "2026-12-28T13:29:00.536Z",
+    "hash": "d6bcd447df98866019f465bd85853e62e7c014ef7a4f9d0bfa6de2d19210573e",
+    "text": "<|user|> Jelaskan konsep rigby2d (javascript) <|assistant|> the same animation as the editor, frame for frame. The 0.6 editor with the Mammoth demo: its rig in the viewport, the trumpet animation in the dopesheet, the tree and inspector docked on the right. Featured in - **Defold:** shared by the official Defold <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-jaisurya-dev-art-rigby2d",
+    "license": "Apache-2.0",
+    "charCount": 321
+  },
+  {
+    "id": "dat_5183c2db6c72_my7bcp0p",
+    "createdAt": "2026-12-28T13:29:00.841Z",
+    "updatedAt": "2026-12-28T13:29:00.841Z",
+    "hash": "70ce7a7711584744b0c181bb92b420c6f7279ca0b5cccb64b45d77379a0b9144",
+    "text": "<|user|> Jelaskan konsep rigby2d (javascript) <|assistant|> account, with the Rigby2D runtime on the Defold Asset Portal. - **Polydium (CG · VFX · Game Daily Briefing):** Rigby2D — 레이어 PSD를 자동으로 리깅하는 오픈소스 2D 스켈레탈 애니메이션 에디터 — featured in the Polydium Pipeline Briefing for Korean game and VFX studios. - **Portable Linux <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-jaisurya-dev-art-rigby2d",
+    "license": "Apache-2.0",
+    "charCount": 327
+  },
+  {
+    "id": "dat_d3ef2fbfb4df_my7bcpgi",
+    "createdAt": "2026-12-28T13:29:01.410Z",
+    "updatedAt": "2026-12-28T13:29:01.410Z",
+    "hash": "e5dd82043be6629d29a9351b0f72a7a8a46df1cef08319fff61abfb1634b9611",
+    "text": "<|user|> Jelaskan konsep rigby2d (javascript) <|assistant|> Apps:** Rigby2D AppImage for Linux — listed in the AppImage catalog of the AM package manager. - **Open-source & AI indexes:** Listed in Trendshift Top Game Engine Open-Source Projects (2026), Nicheloom, and Context7. - **AlternativeTo:** listed as an <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-jaisurya-dev-art-rigby2d",
+    "license": "Apache-2.0",
+    "charCount": 319
   }
 ]
