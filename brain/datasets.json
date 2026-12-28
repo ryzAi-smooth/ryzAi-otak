@@ -27532,5 +27532,83 @@
     "source": "gh-auto-macrimi-proxmenux",
     "license": "GPL-3.0",
     "charCount": 329
+  },
+  {
+    "id": "dat_bd34912b9a84_my6ys09c",
+    "createdAt": "2026-12-28T07:37:00.240Z",
+    "updatedAt": "2026-12-28T07:37:00.240Z",
+    "hash": "f464f3ed4b7805eb4c5645fa2992f7f47a3bcc26a6060f92714b598c1f51f3a0",
+    "text": "<|user|> Jelaskan konsep optuna-dashboard (dashboard) <|assistant|> optuna-dashboard :link: **Website** | :page_with_curl: **Docs** | :gear: **Install Guide** | :pencil: **Tutorial** | :bulb: **Examples** Real-time dashboard for Optuna. Code files were originally taken from Goptuna. Installation You can install <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-optuna-optuna-dashboard",
+    "license": "NOASSERTION",
+    "charCount": 320
+  },
+  {
+    "id": "dat_b776f7f1df9f_my6ys0ak",
+    "createdAt": "2026-12-28T07:37:00.284Z",
+    "updatedAt": "2026-12-28T07:37:00.284Z",
+    "hash": "39a7a63c8aa2458bf173dd883491d7c9dee8f64137a5faca8ac7827d8dbafe9d",
+    "text": "<|user|> Jelaskan konsep optuna-dashboard (dashboard) <|assistant|> optuna-dashboard via PyPI or Anaconda Cloud. ``` $ pip install optuna-dashboard ``` Getting Started First, please specify the storage URL to persistent your study using the RDB backend. ```python import optuna def objective(trial): x = trial.suggest_float(\"x\", <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-optuna-optuna-dashboard",
+    "license": "NOASSERTION",
+    "charCount": 336
+  },
+  {
+    "id": "dat_67ef0ef06ad4_my6ys0dm",
+    "createdAt": "2026-12-28T07:37:00.394Z",
+    "updatedAt": "2026-12-28T07:37:00.394Z",
+    "hash": "ce67593e7b7e56ec432e81dc17680a4a5132c33958e6a8f7d0cbd7a2eaad0024",
+    "text": "<|user|> Jelaskan konsep optuna-dashboard (dashboard) <|assistant|> -100, 100) y = trial.suggest_categorical(\"y\", [-1, 0, 1]) return x**2 + y if __name__ == \"__main__\": study = optuna.create_study( storage=\"sqlite:///db.sqlite3\", # Specify the storage URL here. study_name=\"quadratic-simple\" ) study.optimize(objective, <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-optuna-optuna-dashboard",
+    "license": "NOASSERTION",
+    "charCount": 327
+  },
+  {
+    "id": "dat_7c0864c51edd_my6ys0ej",
+    "createdAt": "2026-12-28T07:37:00.427Z",
+    "updatedAt": "2026-12-28T07:37:00.427Z",
+    "hash": "c8185ca79be74b835deba4b4b14c43883792dd0367523ea81acc38c945532c9c",
+    "text": "<|user|> Jelaskan konsep optuna-dashboard (dashboard) <|assistant|> n_trials=100) print(f\"Best value: {study.best_ After running the above script, please execute the `optuna-dashboard` command with Optuna storage URL. ``` $ optuna-dashboard sqlite:///db.sqlite3 Listening on http://localhost:8080/ Hit Ctrl-C to quit. ``` Please <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-optuna-optuna-dashboard",
+    "license": "NOASSERTION",
+    "charCount": 336
+  },
+  {
+    "id": "dat_8e28f9fb6f53_my6ys0gx",
+    "createdAt": "2026-12-28T07:37:00.513Z",
+    "updatedAt": "2026-12-28T07:37:00.513Z",
+    "hash": "ecf8fb9d7fdafba4f5a5071d4bf7a57331947a96816213b479237664ea4e43f8",
+    "text": "<|user|> Jelaskan konsep optuna-dashboard (dashboard) <|assistant|> check out our documentation for more details. Using an official Docker image You can also use an official Docker image instead of setting up your Python environment. The Docker image only supports SQLite3, MySQL(PyMySQL), and PostgreSQL(Psycopg2). ``` $ docker <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-optuna-optuna-dashboard",
+    "license": "NOASSERTION",
+    "charCount": 336
+  },
+  {
+    "id": "dat_d83866460439_my6ys0hy",
+    "createdAt": "2026-12-28T07:37:00.550Z",
+    "updatedAt": "2026-12-28T07:37:00.550Z",
+    "hash": "3ceb0d49fb685404bf97c0d0c7e07852dfe2d8f59461bc37ee6018918be4139b",
+    "text": "<|user|> Jelaskan konsep optuna-dashboard (dashboard) <|assistant|> run -it --rm -p 127.0.0.1:8080:8080 -v `pwd`:/app -w /app \\ > ghcr.io/optuna/optuna-dashboard sqlite:///db.sqlite3 ``` MySQL (PyMySQL) ``` $ docker run -it --rm -p 127.0.0.1:8080:8080 ghcr.io/optuna/optuna-dashboard <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-optuna-optuna-dashboard",
+    "license": "NOASSERTION",
+    "charCount": 291
   }
 ]
