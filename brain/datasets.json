@@ -55495,5 +55495,83 @@
     "source": "gh-auto-jaisurya-dev-art-rigby2d",
     "license": "Apache-2.0",
     "charCount": 319
+  },
+  {
+    "id": "dat_bcddc42d76fe_my7biz4r",
+    "createdAt": "2026-12-28T13:33:53.883Z",
+    "updatedAt": "2026-12-28T13:33:53.883Z",
+    "hash": "7835e6e2ca6dd3c7288ab8861c31008180b4db506d6d881d052da4df9b06a382",
+    "text": "<|user|> Jelaskan konsep nhost (javascript) <|assistant|> Nhost Quickstart &nbsp;&nbsp;•&nbsp;&nbsp; Website &nbsp;&nbsp;•&nbsp;&nbsp; Docs &nbsp;&nbsp;•&nbsp;&nbsp; Blog &nbsp;&nbsp;•&nbsp;&nbsp; X &nbsp;&nbsp;•&nbsp;&nbsp; Discord &nbsp;&nbsp;•&nbsp;&nbsp; Ask Nhost Guru (third party, unofficial) **Nhost is an open <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-nhost-nhost",
+    "license": "MIT",
+    "charCount": 326
+  },
+  {
+    "id": "dat_f1e5fff0f659_my7bizfq",
+    "createdAt": "2026-12-28T13:33:54.278Z",
+    "updatedAt": "2026-12-28T13:33:54.278Z",
+    "hash": "3d0d6c091bc2cc983c6e11d49bc74567ea704c5cd96d6e2021855ee8cd4ac141",
+    "text": "<|user|> Jelaskan konsep nhost (javascript) <|assistant|> source Firebase alternative with GraphQL,** built with the following things in mind: - Open Source - GraphQL - SQL - Great Developer Experience Nhost consists of open source software: - Database: PostgreSQL - Instant GraphQL API: Hasura - Authentication: Auth <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-nhost-nhost",
+    "license": "MIT",
+    "charCount": 325
+  },
+  {
+    "id": "dat_2caa41990989_my7bizzb",
+    "createdAt": "2026-12-28T13:33:54.983Z",
+    "updatedAt": "2026-12-28T13:33:54.983Z",
+    "hash": "506915f4b9f67218fa57cae0c7bb03ca21d89a4ba158f9884887ef382402d411",
+    "text": "<|user|> Jelaskan konsep nhost (javascript) <|assistant|> - Storage: Storage - Serverless Functions: Node.js (JavaScript and TypeScript) - Nhost CLI for local development - MCP server built into the CLI, for AI coding assistants Architecture of Nhost Visit https://docs.nhost.io for the complete documentation. Get <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-nhost-nhost",
+    "license": "MIT",
+    "charCount": 322
+  },
+  {
+    "id": "dat_adf7f51328b1_my7bj0e2",
+    "createdAt": "2026-12-28T13:33:55.514Z",
+    "updatedAt": "2026-12-28T13:33:55.514Z",
+    "hash": "6f2fcb45b1d3b36d6259303d0b097f7d6d5238243d6f34e6ba33ef259da4c0e8",
+    "text": "<|user|> Jelaskan konsep nhost (javascript) <|assistant|> Started Option 1: Nhost Hosted Platform 1. Sign in to Nhost. 2. Create Nhost app. 3. Done. Option 2: Local Development (CLI) The Nhost CLI is the easiest way to start developing locally. It sets up a local environment that tracks database migrations and Hasura <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-nhost-nhost",
+    "license": "MIT",
+    "charCount": 326
+  },
+  {
+    "id": "dat_a71fdb9545f8_my7bj0xg",
+    "createdAt": "2026-12-28T13:33:56.212Z",
+    "updatedAt": "2026-12-28T13:33:56.212Z",
+    "hash": "7932a79ece80bf415a7f58b88d756e1e28ed3d5b1fa451f2ed7ce5186006527f",
+    "text": "<|user|> Jelaskan konsep nhost (javascript) <|assistant|> metadata. **Install the CLI:** - **macOS / Linux:** `brew install nhost/tap/nhost` or `curl -sSL https://raw.githubusercontent.com/nhost/nhost/main/cli/get.sh | bash` - **Nix:** `nix profile install github:nhost/nhost#cli` - **npm / pnpm / Yarn / Bun:** `npm <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-nhost-nhost",
+    "license": "MIT",
+    "charCount": 324
+  },
+  {
+    "id": "dat_b5f1a9fb1c2d_my7bj1d4",
+    "createdAt": "2026-12-28T13:33:56.776Z",
+    "updatedAt": "2026-12-28T13:33:56.776Z",
+    "hash": "d33f236848b0a57239fff63c1af2eb302ce86529ccc7e4b367b2208b4c875ef1",
+    "text": "<|user|> Jelaskan konsep nhost (javascript) <|assistant|> install -D @nhost/cli`, `pnpm add -D @nhost/cli`, `yarn add -D @nhost/cli`, or `bun add -d @nhost/cli` **Start building:** ```bash nhost login nhost init nhost up ``` Read the full CLI Quickstart guide. **Connect your AI assistant (MCP):** The CLI ships with a <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-nhost-nhost",
+    "license": "MIT",
+    "charCount": 326
   }
 ]
