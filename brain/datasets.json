@@ -54013,5 +54013,83 @@
     "source": "gh-auto-metadist-synaplan",
     "license": "Apache-2.0",
     "charCount": 319
+  },
+  {
+    "id": "dat_ffc0c312ca15_my7aqyf8",
+    "createdAt": "2026-12-28T13:12:06.596Z",
+    "updatedAt": "2026-12-28T13:12:06.596Z",
+    "hash": "097bfdad02ea6f3c97d0a2be20117e1d73789e8d25481db7ff02e659b6642e63",
+    "text": "<|user|> Jelaskan konsep frame-player (ffmpeg) <|assistant|> Frame Player 2 A free, open-source video player for Windows and macOS, on libmpv . Native now: one process draws the film and the interface, with no browser engine inside. Website · Download the beta · Plugins · Version 1 · Discord · ♥ Support English · <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-frameplayer-frame-player",
+    "license": "GPL-3.0",
+    "charCount": 322
+  },
+  {
+    "id": "dat_d928b20fb4a7_my7aqyqv",
+    "createdAt": "2026-12-28T13:12:07.015Z",
+    "updatedAt": "2026-12-28T13:12:07.015Z",
+    "hash": "392a391aef3414dc0d6ceabd3914fd429fb7c161f177e95e9a01c1f345b50d03",
+    "text": "<|user|> Jelaskan konsep frame-player (ffmpeg) <|assistant|> Русский · 简体中文 ▶ Watch the introduction film on YouTube , 46 seconds. Frame Player 2 plays files, links and torrents. mpv decodes, so formats, hardware acceleration and HDR are those of mpv, and it draws straight into the interface, which Skathi renders on the <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-frameplayer-frame-player",
+    "license": "GPL-3.0",
+    "charCount": 329
+  },
+  {
+    "id": "dat_93cbc6c86356_my7aqz5f",
+    "createdAt": "2026-12-28T13:12:07.539Z",
+    "updatedAt": "2026-12-28T13:12:07.539Z",
+    "hash": "1719e1e999d9528816c1ba542868763c9494d822bce006784a06f372e0e2e36b",
+    "text": "<|user|> Jelaskan konsep frame-player (ffmpeg) <|assistant|> graphics card. Version 1 kept a web view beside the player for that; version 2 has none. It is a **beta**: everyday viewing works, and there are still bugs. You can report one from the player itself, without a GitHub account. It installs beside version 1 and <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-frameplayer-frame-player",
+    "license": "GPL-3.0",
+    "charCount": 327
+  },
+  {
+    "id": "dat_7a778c5ecb2c_my7aqzd0",
+    "createdAt": "2026-12-28T13:12:07.812Z",
+    "updatedAt": "2026-12-28T13:12:07.812Z",
+    "hash": "bbb3a8408930e5619f1edb7b77ffd8d5299a68f8ee8bb2907634ec7a9ba00af2",
+    "text": "<|user|> Jelaskan konsep frame-player (ffmpeg) <|assistant|> changes nothing in it. Contents - What is new in version 2 - Everything else it does - Install — Windows · macOS · Coming from version 1 - Plugins - Configuration - Hotkeys - Privacy - Building — macOS · Windows · Tests - Project structure - Version 1 - <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-frameplayer-frame-player",
+    "license": "GPL-3.0",
+    "charCount": 322
+  },
+  {
+    "id": "dat_2b211a11251f_my7aqzkf",
+    "createdAt": "2026-12-28T13:12:08.079Z",
+    "updatedAt": "2026-12-28T13:12:08.079Z",
+    "hash": "db359bd06d228aef7d289e388a2cb9be674c4f56e4e5afd731bdc80576cdcc0d",
+    "text": "<|user|> Jelaskan konsep frame-player (ffmpeg) <|assistant|> Supporters - License What is new in version 2 **Lighter.** Processor time, in percent of one core, with what the system spends drawing the window: Version 1 | Version 2 | --: | Windows, 4K film in fullscreen | 15.9 % | 5.1 % | | Windows, start screen | 6.2 % | <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-frameplayer-frame-player",
+    "license": "GPL-3.0",
+    "charCount": 329
+  },
+  {
+    "id": "dat_f187030c30c4_my7aqzt0",
+    "createdAt": "2026-12-28T13:12:08.388Z",
+    "updatedAt": "2026-12-28T13:12:08.388Z",
+    "hash": "e467eb90cf94353805321960abd3d2d7f20d194687a36bebd55f95780e3bedc2",
+    "text": "<|user|> Jelaskan konsep frame-player (ffmpeg) <|assistant|> 0.5 % | | macOS, 4K film in fullscreen | 50.3 % | 36.5 % | Beta 94 against 1.52.0 (Windows 11, Ryzen 7 9800X3D, RTX 5080) and 1.53.1 (macOS 26, M3 Max), 12 December 2026. In a small window on the Mac the two are about even. Other players and the method: <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-frameplayer-frame-player",
+    "license": "GPL-3.0",
+    "charCount": 322
   }
 ]
