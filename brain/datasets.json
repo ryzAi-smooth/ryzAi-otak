@@ -61189,5 +61189,83 @@
     "source": "gh-auto-vkcom-vkui",
     "license": "MIT",
     "charCount": 324
+  },
+  {
+    "id": "dat_e45dc7c567de_my7dnhhb",
+    "createdAt": "2026-12-28T14:33:23.519Z",
+    "updatedAt": "2026-12-28T14:33:23.519Z",
+    "hash": "cc45ff0f11b6f6bb6603c20650637fb100249428373be76c93db46dc563976c9",
+    "text": "<|user|> Jelaskan konsep framework (javascript) <|assistant|> About Flarum **Flarum is a delightfully simple discussion platform for your website.** It's fast and easy to use, with all the features you need to run a successful community. It is designed to be: * **Fast and simple.** No clutter, no bloat, no complex <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-flarum-framework",
+    "license": "MIT",
+    "charCount": 323
+  },
+  {
+    "id": "dat_3921bb541f60_my7dnhlh",
+    "createdAt": "2026-12-28T14:33:23.669Z",
+    "updatedAt": "2026-12-28T14:33:23.669Z",
+    "hash": "874a4fb5969b3ef618c4113f74f20af22fe3ce91e0fc37dd4620bde66019c298",
+    "text": "<|user|> Jelaskan konsep framework (javascript) <|assistant|> dependencies. Flarum is built with PHP so it’s quick and easy to deploy. The interface is powered by Mithril, a performant JavaScript framework with a tiny footprint. * **Beautiful and responsive.** This is forum software for humans. Flarum is carefully <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-flarum-framework",
+    "license": "MIT",
+    "charCount": 323
+  },
+  {
+    "id": "dat_f69c835bb05c_my7dnhr5",
+    "createdAt": "2026-12-28T14:33:23.873Z",
+    "updatedAt": "2026-12-28T14:33:23.873Z",
+    "hash": "d4d5417035d589643b4568c3429083d37656936ff3500b796d5b64d255b2d6a4",
+    "text": "<|user|> Jelaskan konsep framework (javascript) <|assistant|> designed to be consistent and intuitive across platforms, out-of-the-box. * **Powerful and extensible.** Customize, extend, and integrate Flarum to suit your community. Flarum’s architecture is amazingly flexible, with a powerful Extension API. Installation <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-flarum-framework",
+    "license": "MIT",
+    "charCount": 327
+  },
+  {
+    "id": "dat_03c0a89bce54_my7dnhyk",
+    "createdAt": "2026-12-28T14:33:24.140Z",
+    "updatedAt": "2026-12-28T14:33:24.141Z",
+    "hash": "51c51388e5f44205df898e5fd78b0a97d68fe170ec794fae924f5f368aa9775f",
+    "text": "<|user|> Jelaskan konsep framework (javascript) <|assistant|> This repository contains Flarum's core code. If you want to set up a forum, visit the Flarum skeleton repository. For support, refer to the documentation, and ask questions on Flarum Discuss (our community forum). Languages Choose your forum's default language <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-flarum-framework",
+    "license": "MIT",
+    "charCount": 330
+  },
+  {
+    "id": "dat_3f35387ddc5c_my7dnia9",
+    "createdAt": "2026-12-28T14:33:24.561Z",
+    "updatedAt": "2026-12-28T14:33:24.561Z",
+    "hash": "5ef81f5a373d1818bd90cc920f7b3689df1bae224a2ecedbee414515fd9a78c8",
+    "text": "<|user|> Jelaskan konsep framework (javascript) <|assistant|> in **Administration → Basics → Default language**. Missing translations use the selected language's parents first, then the forum's default language and its parents, and finally English. For example, a French user on a forum whose default is Swiss German <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-flarum-framework",
+    "license": "MIT",
+    "charCount": 324
+  },
+  {
+    "id": "dat_786f3b178d56_my7dnidw",
+    "createdAt": "2026-12-28T14:33:24.692Z",
+    "updatedAt": "2026-12-28T14:33:24.692Z",
+    "hash": "c21b6541710580be5f3d926c5046edead1d60a8e21423d4307955a28491eb92a",
+    "text": "<|user|> Jelaskan konsep framework (javascript) <|assistant|> (`de-CH`) gets French translations where available, then Swiss German, German, and English. Changing the default language updates translation bundles on the next page load; a manual cache clear is not needed. Contributing Thank you for considering contributing <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-flarum-framework",
+    "license": "MIT",
+    "charCount": 330
   }
 ]
