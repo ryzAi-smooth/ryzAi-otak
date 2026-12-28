@@ -62047,5 +62047,83 @@
     "source": "gh-auto-dckxx-x-hub",
     "license": "MIT",
     "charCount": 293
+  },
+  {
+    "id": "dat_d7ce6c473333_my7eczz6",
+    "createdAt": "2026-12-28T14:53:13.890Z",
+    "updatedAt": "2026-12-28T14:53:13.890Z",
+    "hash": "5f06b36a48cdb0347de06d17c9315bdce39ab6d1196395bfe9b41b53f6648712",
+    "text": "<|user|> Jelaskan konsep Mika (kotlin) <|assistant|> Mika **The AI assistant that lives in your phone: say one sentence, and it gets the job done in the background.** It operates apps, browses the web, runs code, makes images and videos, answers and places calls, and reads and writes your phone's data. It works <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-wangzan101-mika",
+    "license": "Apache-2.0",
+    "charCount": 320
+  },
+  {
+    "id": "dat_e102f681d04a_my7ed0ky",
+    "createdAt": "2026-12-28T14:53:14.674Z",
+    "updatedAt": "2026-12-28T14:53:14.682Z",
+    "hash": "c2f2e49753d507d38beca64fe78d17a240d6ff8e079c933fd5b3befbdd405f40",
+    "text": "<|user|> Jelaskan konsep Mika (kotlin) <|assistant|> on a hidden background screen, so you keep using your phone as usual. &nbsp; Android 10+ · Open source and free · No server · No root Get started ↓ · Docs English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Español · Türkçe · Tiếng Việt · Português · Русский · Bahasa <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-wangzan101-mika",
+    "license": "Apache-2.0",
+    "charCount": 312
+  },
+  {
+    "id": "dat_62429fa4383a_my7ed18c",
+    "createdAt": "2026-12-28T14:53:15.516Z",
+    "updatedAt": "2026-12-28T14:53:15.516Z",
+    "hash": "301156bc6e74265059d8df435e0f2d306b93f787363059f94fe4e11c57ed3a53",
+    "text": "<|user|> Jelaskan konsep Mika (kotlin) <|assistant|> Indonesia · العربية · فارسی · ئۇيغۇرچە · Uyghurche 📱 Leaves your screen alone Works on a separate background screen while you use your phone 🧩 Works with any app Reads the screen and finds buttons like a person, no per-app integration 📲 Install and go One <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-wangzan101-mika",
+    "license": "Apache-2.0",
+    "charCount": 319
+  },
+  {
+    "id": "dat_3a0962aff358_my7ed1rx",
+    "createdAt": "2026-12-28T14:53:16.221Z",
+    "updatedAt": "2026-12-28T14:53:16.221Z",
+    "hash": "38a63acd5796e65eb4f478652596e45a27ffd8437a5f62724d3fed2a6aeb6877",
+    "text": "<|user|> Jelaskan konsep Mika (kotlin) <|assistant|> APK: no root, no computer kept plugged in 🔒 Your data stays on your phone No Mika server; it talks only to the model you pick 🧠 Gets better with use Remembers your preferences and turns finished tasks into skills What it can do for you Just say it. <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-wangzan101-mika",
+    "license": "Apache-2.0",
+    "charCount": 311
+  },
+  {
+    "id": "dat_f9ae4a3e96ca_my7ed2c4",
+    "createdAt": "2026-12-28T14:53:16.948Z",
+    "updatedAt": "2026-12-28T14:53:16.948Z",
+    "hash": "94e89a91a7bc03d2a78373d2aadde8133471e4bd0fcbac993591cdb961b0c3de",
+    "text": "<|user|> Jelaskan konsep Mika (kotlin) <|assistant|> Everything below is a real screen recording or screenshot from a test phone. Several demos use apps popular in China: WeChat is the main messaging app there, Meituan is for food delivery, and Xiaohongshu (RED) and Dianping are for finding places to go. Mika <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-wangzan101-mika",
+    "license": "Apache-2.0",
+    "charCount": 318
+  },
+  {
+    "id": "dat_d60bffcba312_my7ed2nz",
+    "createdAt": "2026-12-28T14:53:17.375Z",
+    "updatedAt": "2026-12-28T14:53:17.375Z",
+    "hash": "d24193b65536d1fca95df4f47b132143c0b48c0569aaebda0d4e7c354645614f",
+    "text": "<|user|> Jelaskan konsep Mika (kotlin) <|assistant|> isn't tied to them; it works with any app or website on your phone. 📱 Operate any app 🌐 Browse the web \"Order the same takeout as last time on Meituan\" Said from the capsule while a video plays; it stops before checkout for your OK \"Save the top three on <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-wangzan101-mika",
+    "license": "Apache-2.0",
+    "charCount": 317
   }
 ]
