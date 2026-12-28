@@ -92805,5 +92805,83 @@
     "source": "gh-auto-hooosberg-agentlimb",
     "license": "MIT",
     "charCount": 329
+  },
+  {
+    "id": "dat_1b3a702dbaa9_my7xq03f",
+    "createdAt": "2026-12-28T23:55:13.275Z",
+    "updatedAt": "2026-12-28T23:55:13.275Z",
+    "hash": "d6c944171051e16dbd0759361dc676aff1c8f4c2b48627d7ff439a22a6746138",
+    "text": "<|user|> Jelaskan konsep unifi-fan-control (bash) <|assistant|> UniFi Intelligent Fan Control Advanced temperature management for Ubiquiti UniFi OS devices with fan control. Confirmed working on: UCG-Max, UCG-Fibre, UXG-Fibre, UDM-SE, UDM-Pro-Max, UDR7, UNVR **Not supported: UniFi switches (USW line).** They run BusyBox <|eos|>",
+    "split": "train",
+    "category": "bash",
+    "language": "en",
+    "source": "gh-auto-iceteasa-unifi-fan-control",
+    "license": "MIT",
+    "charCount": 329
+  },
+  {
+    "id": "dat_36420f9146d0_my7xq0dq",
+    "createdAt": "2026-12-28T23:55:13.646Z",
+    "updatedAt": "2026-12-28T23:55:13.646Z",
+    "hash": "cf74dbf3360ced2895e813c2ee0981869c3bb8eb6f81b6b1a66df07df9ec1839",
+    "text": "<|user|> Jelaskan konsep unifi-fan-control (bash) <|assistant|> `sh` with no bash, no `ubnt-systool` for temperature, and no systemd — and their fans are firmware controlled rather than exposed as writable `/sys/class/hwmon/*/pwm*`. Confirmed on a USW Enterprise 48 PoE running 7.5.9: no `/sys/class/hwmon/*/pwm*` entries <|eos|>",
+    "split": "train",
+    "category": "bash",
+    "language": "en",
+    "source": "gh-auto-iceteasa-unifi-fan-control",
+    "license": "MIT",
+    "charCount": 329
+  },
+  {
+    "id": "dat_1becc2ce2236_my7xq0ku",
+    "createdAt": "2026-12-28T23:55:13.902Z",
+    "updatedAt": "2026-12-28T23:55:13.902Z",
+    "hash": "2d15a6c1242ce388a8c489742a54d3a4456932d1f588466a69d7db66ee77a669",
+    "text": "<|user|> Jelaskan konsep unifi-fan-control (bash) <|assistant|> exist at all. This needs consoles and gateways running full UniFi OS. > This project is built and maintained independently. If it keeps your UniFi gear cool and quiet, consider supporting it. Features - 🎛️ **Four Operational States**: - **OFF**: Fan disabled <|eos|>",
+    "split": "train",
+    "category": "bash",
+    "language": "en",
+    "source": "gh-auto-iceteasa-unifi-fan-control",
+    "license": "MIT",
+    "charCount": 331
+  },
+  {
+    "id": "dat_96863bc04e9d_my7xq0wn",
+    "createdAt": "2026-12-28T23:55:14.327Z",
+    "updatedAt": "2026-12-28T23:55:14.327Z",
+    "hash": "f76e3218d090204667cb3fa6f46cfa1b89c569ac45dad3e89694cd5a914b4fd6",
+    "text": "<|user|> Jelaskan konsep unifi-fan-control (bash) <|assistant|> (temp **Note**: The script automatically checks for missing configuration parameters and adds them with default values if they're not present in the config file. This ensures that all required parameters are always available, even if you've edited the config <|eos|>",
+    "split": "train",
+    "category": "bash",
+    "language": "en",
+    "source": "gh-auto-iceteasa-unifi-fan-control",
+    "license": "MIT",
+    "charCount": 330
+  },
+  {
+    "id": "dat_284158acf568_my7xq15b",
+    "createdAt": "2026-12-28T23:55:14.639Z",
+    "updatedAt": "2026-12-28T23:55:14.639Z",
+    "hash": "d1d4dcdba008946214a7e6083f463343c3c34569b38890e4efffdb5d3f706b03",
+    "text": "<|user|> Jelaskan konsep unifi-fan-control (bash) <|assistant|> file manually. Apply changes: ```bash systemctl restart fan-control.service ``` Operational Overview | State | Trigger Condition | Exit Condition | Behavior | ---------------------------- -----------------------------------| | **OFF** | $$ PWM = MIN_{PWM} + <|eos|>",
+    "split": "train",
+    "category": "bash",
+    "language": "en",
+    "source": "gh-auto-iceteasa-unifi-fan-control",
+    "license": "MIT",
+    "charCount": 329
+  },
+  {
+    "id": "dat_7ae2dcad2b5e_my7xq1je",
+    "createdAt": "2026-12-28T23:55:15.146Z",
+    "updatedAt": "2026-12-28T23:55:15.146Z",
+    "hash": "40a5324e66a1150d754ace8cd535c3025fe00ff89d1ce88c47411b51c8d8f62c",
+    "text": "<|user|> Jelaskan konsep unifi-fan-control (bash) <|assistant|> \\frac{(temp_{diff}^2 \\times (MAX_{PWM} - MIN_{PWM}))}{temp_{range}^2} $$ Where: `temp_diff = current_temp - activation_temp` `temp_range = MAX_TEMP - activation_temp` - **Exponential Smoothing**: $$ smoothed_{temp} = \\frac{\\alpha \\times previous_{smooth} + <|eos|>",
+    "split": "train",
+    "category": "bash",
+    "language": "en",
+    "source": "gh-auto-iceteasa-unifi-fan-control",
+    "license": "MIT",
+    "charCount": 328
   }
 ]
