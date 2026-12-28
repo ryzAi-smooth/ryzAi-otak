@@ -78050,5 +78050,83 @@
     "source": "gh-auto-confluentinc-kafka-rest",
     "license": "NOASSERTION",
     "charCount": 316
+  },
+  {
+    "id": "dat_366c021290e3_my7oq3bh",
+    "createdAt": "2026-12-28T19:43:20.909Z",
+    "updatedAt": "2026-12-28T19:43:20.909Z",
+    "hash": "c9608ecc059b4fa8e0aae1695a83949ddfd62a6fed093ae5a774294b14b237d5",
+    "text": "<|user|> Jelaskan konsep awesome-agentic-ai (prompt-engineering) <|assistant|> ``` █████╗ ██████╗ ███████╗ ███╗ ██╗ ████████╗ ██╗ ██████╗ █████╗ ██╗ ██╔══██╗ ██╔════╝ ██╔════╝ ████╗ ██║ ╚══██╔══╝ ██║ ██╔════╝ ██╔══██╗ ██║ ███████║ ██║ ███╗ █████╗ ██╔██╗ ██║ ██║ ██║ ██║ ███████║ ██║ ██╔══██║ ██║ ██║ ██╔══╝ ██║╚██╗██║ ██║ ██║ ██║ ██╔══██║ <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-adriannoes-awesome-agentic-ai",
+    "license": "MIT",
+    "charCount": 346
+  },
+  {
+    "id": "dat_f462a6563a9f_my7oq3gl",
+    "createdAt": "2026-12-28T19:43:21.093Z",
+    "updatedAt": "2026-12-28T19:43:21.093Z",
+    "hash": "0e6f8126bb239b67b871df75e500cc6a0f7bb684292e7233feb2f1c6106b2763",
+    "text": "<|user|> Jelaskan konsep awesome-agentic-ai (prompt-engineering) <|assistant|> ██║ ██║ ██║ ╚██████╔╝ ███████╗ ██║ ╚████║ ██║ ██║ ╚██████╗ ██║ ██║ ██║ ╚═╝ ╚═╝ ╚═════╝ ╚══════ Learning Hub for Product Builders > The most complete collection of battle-tested AI-assisted development resources — for Product Managers, Designers, and Developers <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-adriannoes-awesome-agentic-ai",
+    "license": "MIT",
+    "charCount": 347
+  },
+  {
+    "id": "dat_69b1dd7f0f1a_my7oq3ml",
+    "createdAt": "2026-12-28T19:43:21.310Z",
+    "updatedAt": "2026-12-28T19:43:21.310Z",
+    "hash": "22ef2a90e8ff239f9614e17d100d69a034d54d0fe761794f2c6588fa6c727c58",
+    "text": "<|user|> Jelaskan konsep awesome-agentic-ai (prompt-engineering) <|assistant|> who want to ship real products with AI. **What's inside:** **411** agent skills · **110** papers · **201** notebooks · **9** textbooks · **132** curated GitHub projects · **5,380** OpenClaw skills — full stats · changelog Whether you're a PM who wants to <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-adriannoes-awesome-agentic-ai",
+    "license": "MIT",
+    "charCount": 341
+  },
+  {
+    "id": "dat_9d913be3a589_my7oq3sg",
+    "createdAt": "2026-12-28T19:43:21.520Z",
+    "updatedAt": "2026-12-28T19:43:21.520Z",
+    "hash": "9fffc9d5f45769556a0983ed83b7cfb2011b417afdfbe83ec8d41abb150ef94b",
+    "text": "<|user|> Jelaskan konsep awesome-agentic-ai (prompt-engineering) <|assistant|> prototype faster, a Designer who wants to understand the code your AI is generating, or a Developer looking for the sharpest rules to ship with — this repo is built to be copied, forked, and used the same day. Connect an agent Open this repository as the <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-adriannoes-awesome-agentic-ai",
+    "license": "MIT",
+    "charCount": 341
+  },
+  {
+    "id": "dat_4214fad11b1d_my7oq3zw",
+    "createdAt": "2026-12-28T19:43:21.788Z",
+    "updatedAt": "2026-12-28T19:43:21.788Z",
+    "hash": "a6a81f890f54dacfc29b5d000bd464940d41f67813b1f6ee871bfe64f08f8774",
+    "text": "<|user|> Jelaskan konsep awesome-agentic-ai (prompt-engineering) <|assistant|> workspace. The agent reads AGENTS.md (ryzAi follows ryzAi.md, which points there) and can: - **Apply skills** already on disk under cursor-ryzAi-ryzAi/skills/ — 411 `SKILL.md` packages for Cursor, ryzAi, and ryzAi. Read the skill file before using it; the <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-adriannoes-awesome-agentic-ai",
+    "license": "MIT",
+    "charCount": 342
+  },
+  {
+    "id": "dat_264e34520021_my7oq47r",
+    "createdAt": "2026-12-28T19:43:22.071Z",
+    "updatedAt": "2026-12-28T19:43:22.071Z",
+    "hash": "e96971e58bdd2241837517fcde9d9c4a86533ca5baefda18c9e52169e91bd60d",
+    "text": "<|user|> Jelaskan konsep awesome-agentic-ai (prompt-engineering) <|assistant|> index is skills/README.md. - **Study local materials** — 110 papers in 11 themes, 9 textbooks, 201 notebooks, 18 industry reports, and prompt snapshots — instead of searching the web for copies. - **Follow curated links** — 132 projects (skills ecosystems, <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-adriannoes-awesome-agentic-ai",
+    "license": "MIT",
+    "charCount": 343
   }
 ]
