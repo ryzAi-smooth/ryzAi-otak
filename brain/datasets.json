@@ -52427,5 +52427,83 @@
     "source": "gh-auto-owasp-www-project-agent-memory-guard",
     "license": "Apache-2.0",
     "charCount": 342
+  },
+  {
+    "id": "dat_42f554192d63_my79ulc8",
+    "createdAt": "2026-12-28T12:46:56.648Z",
+    "updatedAt": "2026-12-28T12:46:56.648Z",
+    "hash": "1be367d778c007f9886d7f49390368d666a0fbc6be73392ba1f23baf1634bb1a",
+    "text": "<|user|> Jelaskan konsep fastmcp (python) <|assistant|> FastMCP 🚀 Move fast and make things. *Made with 💙 by Prefect* --- The Model Context Protocol (MCP) connects LLMs to tools and data. FastMCP is a full MCP application framework for servers, clients, and interactive apps. A server starts with ordinary Python: <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-prefecthq-fastmcp",
+    "license": "Apache-2.0",
+    "charCount": 323
+  },
+  {
+    "id": "dat_cbdb5d7f6d62_my79ulj5",
+    "createdAt": "2026-12-28T12:46:56.897Z",
+    "updatedAt": "2026-12-28T12:46:56.897Z",
+    "hash": "e8e05a8c456dd53016755e63988dd6e202ebf568dbea85da3ab1b31421f3729f",
+    "text": "<|user|> Jelaskan konsep fastmcp (python) <|assistant|> ```python from fastmcp import FastMCP mcp = FastMCP(\"Demo 🚀\") @mcp.tool def add(a: int, b: int) -> int: \"\"\"Add two numbers\"\"\" return a + b if __name__ == \"__main__\": mcp.run() ``` Why FastMCP Building an effective MCP application is harder than it looks. <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-prefecthq-fastmcp",
+    "license": "Apache-2.0",
+    "charCount": 319
+  },
+  {
+    "id": "dat_a2b309710745_my79ulrj",
+    "createdAt": "2026-12-28T12:46:57.199Z",
+    "updatedAt": "2026-12-28T12:46:57.199Z",
+    "hash": "470bcf6f6a9c03aee5163d0dde8a67f4e609693ca93a9615d4a0835c5c4db4bb",
+    "text": "<|user|> Jelaskan konsep fastmcp (python) <|assistant|> FastMCP handles all of it. Declare a tool with a Python function, and the schema, validation, and documentation are generated automatically. Connect to a server with a URL, and transport negotiation, authentication, and protocol lifecycle are managed for you. <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-prefecthq-fastmcp",
+    "license": "Apache-2.0",
+    "charCount": 323
+  },
+  {
+    "id": "dat_08aaf6b87f59_my79ulxk",
+    "createdAt": "2026-12-28T12:46:57.417Z",
+    "updatedAt": "2026-12-28T12:46:57.417Z",
+    "hash": "caca6f3b3009ae68ce80b6f01b4f145b9191715033f9eb2e8a04d7bc705f5930",
+    "text": "<|user|> Jelaskan konsep fastmcp (python) <|assistant|> You focus on your logic, and the MCP part just works: **with FastMCP, best practices are built in.** **That's why FastMCP is the standard framework for working with MCP.** FastMCP 1.0 was incorporated into the official MCP Python SDK in 2024. Today, the <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-prefecthq-fastmcp",
+    "license": "Apache-2.0",
+    "charCount": 317
+  },
+  {
+    "id": "dat_a60a3ee6a419_my79ulze",
+    "createdAt": "2026-12-28T12:46:57.482Z",
+    "updatedAt": "2026-12-28T12:46:57.482Z",
+    "hash": "d6022fbe9c0c4a08c77ed666ce18e7913437784284dd179b1bd3377e1f29e788",
+    "text": "<|user|> Jelaskan konsep fastmcp (python) <|assistant|> actively maintained standalone project is downloaded a million times a day, and some version of FastMCP powers 70% of MCP servers across all languages. FastMCP has three pillars: Servers Expose tools, resources, and prompts to LLMs. Apps Give your tools <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-prefecthq-fastmcp",
+    "license": "Apache-2.0",
+    "charCount": 317
+  },
+  {
+    "id": "dat_aa3b33962a9f_my79umbq",
+    "createdAt": "2026-12-28T12:46:57.926Z",
+    "updatedAt": "2026-12-28T12:46:57.926Z",
+    "hash": "acb04fdb5b8f8e535ba9536708229c9c24e1e70cbfa87d62f6f66c4f65551460",
+    "text": "<|user|> Jelaskan konsep fastmcp (python) <|assistant|> interactive UIs rendered directly in the conversation. Clients Connect to any MCP server — local or remote, programmatic or CLI. **Servers** wrap your Python functions into MCP-compliant tools, resources, and prompts. **Clients** connect to any server with <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-prefecthq-fastmcp",
+    "license": "Apache-2.0",
+    "charCount": 320
   }
 ]
