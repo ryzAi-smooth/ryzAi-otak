@@ -79064,5 +79064,83 @@
     "source": "gh-auto-js-cookie-js-cookie",
     "license": "MIT",
     "charCount": 325
+  },
+  {
+    "id": "dat_a092481ef4de_my7pa0q0",
+    "createdAt": "2026-12-28T19:58:50.664Z",
+    "updatedAt": "2026-12-28T19:58:50.664Z",
+    "hash": "1fd519c00cb53cbefa90be97c00e6b7fab829d4dcb8f93ac4b23784b24ee183e",
+    "text": "<|user|> Jelaskan konsep python-ai-agent-ollama (python) <|assistant|> | Playlist | What it covers | ---| | **AI Fundamentals** | Tokens, embeddings, vector databases and RAG. Watch this first if the basics are new to you | | **Advanced AI** | This project, built step by step | 🚀 What is this? A **local AI agent built from <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-mazharmik-python-ai-agent-ollama",
+    "license": "MIT",
+    "charCount": 333
+  },
+  {
+    "id": "dat_91d871e22e0e_my7pa0wj",
+    "createdAt": "2026-12-28T19:58:50.899Z",
+    "updatedAt": "2026-12-28T19:58:50.899Z",
+    "hash": "a0c7957da8cc650bd25dff7e4f0591499d64c35915b195e99921f17ef7841316",
+    "text": "<|user|> Jelaskan konsep python-ai-agent-ollama (python) <|assistant|> scratch in Python**. It talks to a model running on Ollama through the ryzAi-compatible API, so there is **no paid key and no framework** hiding the logic. It remembers the conversation, **saves every chat to disk so you can resume it later**, follows a system <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-mazharmik-python-ai-agent-ollama",
+    "license": "MIT",
+    "charCount": 339
+  },
+  {
+    "id": "dat_38d1319b04bf_my7pa11i",
+    "createdAt": "2026-12-28T19:58:51.078Z",
+    "updatedAt": "2026-12-28T19:58:51.078Z",
+    "hash": "6da92ce4720641bbca6ab25b25b6a6884b0e70b442b7225c3f8343f6d0f0478f",
+    "text": "<|user|> Jelaskan konsep python-ai-agent-ollama (python) <|assistant|> prompt, streams its answers, and can use tools **in several steps**. Its tools come from **two places**: some are plain Python functions in `tools.py`, and some come from an **MCP server**, a separate program the agent starts and talks to. It can also **answer <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-mazharmik-python-ai-agent-ollama",
+    "license": "MIT",
+    "charCount": 339
+  },
+  {
+    "id": "dat_130ae0cc1640_my7pa1a6",
+    "createdAt": "2026-12-28T19:58:51.390Z",
+    "updatedAt": "2026-12-28T19:58:51.390Z",
+    "hash": "be91999334633d02b3cd70d3069f5b63d03a54c842092a295fa27a242e550a0f",
+    "text": "<|user|> Jelaskan konsep python-ai-agent-ollama (python) <|assistant|> from your own documents (RAG)**: it searches a small knowledge base, answers only from what it finds, cites the source, and says so when the documents do not contain the answer. It also has **long-term memory**: lasting facts about you, like your name or how <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-mazharmik-python-ai-agent-ollama",
+    "license": "MIT",
+    "charCount": 337
+  },
+  {
+    "id": "dat_c301bf22d4c8_my7pa1cn",
+    "createdAt": "2026-12-28T19:58:51.479Z",
+    "updatedAt": "2026-12-28T19:58:51.479Z",
+    "hash": "715e79041f07547c4d98704939dabb21a2d87e72d485d5711a4b545600ac9a1f",
+    "text": "<|user|> Jelaskan konsep python-ai-agent-ollama (python) <|assistant|> you like answers, are saved in a small **SQLite** database. So even a brand-new chat, after a restart, still knows them. > 🎬 Built as part of the **Advanced AI** series on codestorywithMIK. > 📚 **New to AI?** Start with the AI Fundamentals playlist (tokens, <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-mazharmik-python-ai-agent-ollama",
+    "license": "MIT",
+    "charCount": 338
+  },
+  {
+    "id": "dat_02c24d2f8772_my7pa1js",
+    "createdAt": "2026-12-28T19:58:51.736Z",
+    "updatedAt": "2026-12-28T19:58:51.736Z",
+    "hash": "7e4aa36c460a6376324841362dcdb2a1e90c2b8da41c47fb3fdf43710fad3ef0",
+    "text": "<|user|> Jelaskan konsep python-ai-agent-ollama (python) <|assistant|> embeddings, vector databases, RAG), then follow the Advanced AI playlist where this project is built step by step. > [!NOTE] > 🌱 **Work in progress:** This project keeps evolving as the Advanced AI playlist moves ahead. RAG, saved chats, long-term memory and <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-mazharmik-python-ai-agent-ollama",
+    "license": "MIT",
+    "charCount": 338
   }
 ]
