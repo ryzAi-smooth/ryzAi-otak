@@ -80364,5 +80364,83 @@
     "source": "gh-auto-molecule-dev-molecule",
     "license": "Apache-2.0",
     "charCount": 323
+  },
+  {
+    "id": "dat_e5cf30783f6e_my7ql378",
+    "createdAt": "2026-12-28T20:35:26.708Z",
+    "updatedAt": "2026-12-28T20:35:26.708Z",
+    "hash": "8dac166ed9e458cfbca400303879a6b17595a9bd447fba789be1d6f93d164162",
+    "text": "<|user|> Jelaskan konsep json-repair (llm-tools) <|assistant|> [![Contributors][contributors-shield]][contributors-url] [![Forks][forks-shield]][forks-url] [![Stargazers][stars-shield]][stars-url] [![Issues][issues-shield]][issues-url] [![GPL License][license-shield]][license-url] json-repair JSON Repair: Solution for <|eos|>",
+    "split": "train",
+    "category": "llm_tools",
+    "language": "en",
+    "source": "gh-auto-realalexandreai-json-repair",
+    "license": "GPL-3.0",
+    "charCount": 327
+  },
+  {
+    "id": "dat_d3fada59bc70_my7ql3ll",
+    "createdAt": "2026-12-28T20:35:27.225Z",
+    "updatedAt": "2026-12-28T20:35:27.225Z",
+    "hash": "258d28787ddfa6e239565fc34601f0834c75bd058d9b5472d41d0f6348057d4e",
+    "text": "<|user|> Jelaskan konsep json-repair (llm-tools) <|assistant|> JSON Anomalies from LLMs. 中文文档 · Online Playground · Report Bug · Request Feature 🔧 Repair JSON! Solution for JSON Anomalies from LLMs Welcome to json-repair, your go-to solution for fixing the JSON anomalies that can sidetrack your Large Language Model (LLM) <|eos|>",
+    "split": "train",
+    "category": "llm_tools",
+    "language": "en",
+    "source": "gh-auto-realalexandreai-json-repair",
+    "license": "GPL-3.0",
+    "charCount": 331
+  },
+  {
+    "id": "dat_3c5c7abf328c_my7ql3wq",
+    "createdAt": "2026-12-28T20:35:27.626Z",
+    "updatedAt": "2026-12-28T20:35:27.626Z",
+    "hash": "324265e6459b1f03187c6a73d6bad58dcb79535487a136aeac9f299c0cfe227d",
+    "text": "<|user|> Jelaskan konsep json-repair (llm-tools) <|assistant|> processes. It is a Go library and a small CLI, a Go port of json_repair, built on Go 1.27 with zero external dependencies. Latest release: v0.0.20. 🎯 Why Choose JSON Repair? - 🏎️ GO Compatibility: a plain Go library (`github.com/RealAlexandreAI/json-repair`) <|eos|>",
+    "split": "train",
+    "category": "llm_tools",
+    "language": "en",
+    "source": "gh-auto-realalexandreai-json-repair",
+    "license": "GPL-3.0",
+    "charCount": 331
+  },
+  {
+    "id": "dat_f72c1cc6581d_my7ql46k",
+    "createdAt": "2026-12-28T20:35:27.980Z",
+    "updatedAt": "2026-12-28T20:35:27.980Z",
+    "hash": "f0494c9d54bb1345190ce232931112ba7125b0e84eb1e794795aab2271407983",
+    "text": "<|user|> Jelaskan konsep json-repair (llm-tools) <|assistant|> with a compact API for quick calls and for advanced repair. - 🔗 Zero Dependencies: no third-party modules, one small `go.mod`. - 📚 Rich Test Cases: a comprehensive suite that pins the behavior of every repair path. - 🤖 Auto-Detection & Repair: identifies <|eos|>",
+    "split": "train",
+    "category": "llm_tools",
+    "language": "en",
+    "source": "gh-auto-realalexandreai-json-repair",
+    "license": "GPL-3.0",
+    "charCount": 328
+  },
+  {
+    "id": "dat_28124fd43228_my7ql4h4",
+    "createdAt": "2026-12-28T20:35:28.360Z",
+    "updatedAt": "2026-12-28T20:35:28.360Z",
+    "hash": "2f8b3d6c293bd0162a693f8db23a5a3d5c01650fc70ee0d785c4d64a3981e407",
+    "text": "<|user|> Jelaskan konsep json-repair (llm-tools) <|assistant|> and corrects a wide range of JSON errors, from syntax to structural issues. - 📐 Library & Terminal CLI: `RepairJSON` for the compact string, `RepairWithOptions` for parsed values, logs, strict mode, stream-stable partial JSON and schema-guided repair, and a <|eos|>",
+    "split": "train",
+    "category": "llm_tools",
+    "language": "en",
+    "source": "gh-auto-realalexandreai-json-repair",
+    "license": "GPL-3.0",
+    "charCount": 329
+  },
+  {
+    "id": "dat_cb6a14bcd27e_my7ql4m4",
+    "createdAt": "2026-12-28T20:35:28.540Z",
+    "updatedAt": "2026-12-28T20:35:28.540Z",
+    "hash": "5bca1f2639a162b0e1586c13138f41fff49b04796643a8e190f6271bc63f6441",
+    "text": "<|user|> Jelaskan konsep json-repair (llm-tools) <|assistant|> CLI that can be chained with command pipes. - 🧩 Schema-Aware: standard and salvage modes guided by JSON Schema objects or boolean schemas. - ⚙️ No Anxiety About Error: `RepairJSON` returns a repaired string, `MustRepairJSON` is there for trusted environments. <|eos|>",
+    "split": "train",
+    "category": "llm_tools",
+    "language": "en",
+    "source": "gh-auto-realalexandreai-json-repair",
+    "license": "GPL-3.0",
+    "charCount": 331
   }
 ]
