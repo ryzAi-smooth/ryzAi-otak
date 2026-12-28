@@ -57055,5 +57055,83 @@
     "source": "gh-auto-priyanshu-byte-coder-devtrack",
     "license": "MIT",
     "charCount": 328
+  },
+  {
+    "id": "dat_96ed36085a8a_my7c94uh",
+    "createdAt": "2026-12-28T13:54:14.345Z",
+    "updatedAt": "2026-12-28T13:54:14.345Z",
+    "hash": "53943b906c7e6887b67ef712aeeea361bcb5169e5edf4590391e702810c19176",
+    "text": "<|user|> Jelaskan konsep openLauncher (kotlin) <|assistant|> OpenLauncher Minimalist, fast Niagara-inspired Android launcher built with Kotlin and Jetpack Compose Forked and heavily redesigned from yLauncher · Immersive wallpaper-first home · Dynamic wave alphabet rail · Ranked fuzzy search · Bottom media dock Download <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-bonfiglioalessio-openlauncher",
+    "license": "GPL-3.0",
+    "charCount": 328
+  },
+  {
+    "id": "dat_e8ccf496ad22_my7c951h",
+    "createdAt": "2026-12-28T13:54:14.597Z",
+    "updatedAt": "2026-12-28T13:54:14.597Z",
+    "hash": "d38c8d02e3fe5f89c56bbbb7a0c13540bf41e6b215a080f39014817c90834382",
+    "text": "<|user|> Jelaskan konsep openLauncher (kotlin) <|assistant|> &nbsp; &nbsp; Install via **Obtainium**, the **F-Droid / Droid-ify / Neo Store** repository (one-tap setup & QR code on the download page), or grab the ~3.2 MB signed APK & SHA-256 checksum from GitHub Releases (`CHANGELOG.md`). Manual F-Droid repository setup <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-bonfiglioalessio-openlauncher",
+    "license": "GPL-3.0",
+    "charCount": 329
+  },
+  {
+    "id": "dat_59bfe6e43a04_my7c95dj",
+    "createdAt": "2026-12-28T13:54:15.031Z",
+    "updatedAt": "2026-12-28T13:54:15.031Z",
+    "hash": "f6b7e8e2e7c6906cb4df89ccb9bf996fb5be2d7dafdea043f8b0ba6715733585",
+    "text": "<|user|> Jelaskan konsep openLauncher (kotlin) <|assistant|> (URL &amp; SHA-256 fingerprint) **Repository URL** ```text https://bonfiglioalessio.github.io/openLauncher/fdroid/repo?fingerprint=6A0D9E829EC012DA03BB9F218E2DB2AEA42386047DD10FE6808BF165500D8AA6 ``` **SHA-256 Fingerprint** ```text 6A0D 9E82 9EC0 12DA 03BB <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-bonfiglioalessio-openlauncher",
+    "license": "GPL-3.0",
+    "charCount": 325
+  },
+  {
+    "id": "dat_d3b08a4dcb69_my7c95nl",
+    "createdAt": "2026-12-28T13:54:15.393Z",
+    "updatedAt": "2026-12-28T13:54:15.393Z",
+    "hash": "b52604c92b9aacafc4c7fc72e48c8ce0f13e444a0a1ecf3a8bb1e8b4a5ac1bd8",
+    "text": "<|user|> Jelaskan konsep openLauncher (kotlin) <|assistant|> 9F21 8E2D B2AE A423 8604 7DD1 0FE6 808B F165 500D 8AA6 ``` Google Play Closed Beta OpenLauncher has reached the 12 testers Google asks for, who must stay opted in for 14 consecutive days before the public release. Thank you! New testers are still welcome: they <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-bonfiglioalessio-openlauncher",
+    "license": "GPL-3.0",
+    "charCount": 329
+  },
+  {
+    "id": "dat_f4b08ab1cb59_my7c95si",
+    "createdAt": "2026-12-28T13:54:15.570Z",
+    "updatedAt": "2026-12-28T13:54:15.570Z",
+    "hash": "25d08d39883f289f1410aa71472890afaca59e80fd3ce54c887cf4469c960acf",
+    "text": "<|user|> Jelaskan konsep openLauncher (kotlin) <|assistant|> keep the count safe if someone leaves, and they get new versions early: 1. **Join the testers Google Group**: groups.google.com/g/openlauncher-testers 2. **Opt in on Google Play**: play.google.com/apps/testing/io.github.bonfiglioalessio.openlauncher 3. <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-bonfiglioalessio-openlauncher",
+    "license": "GPL-3.0",
+    "charCount": 321
+  },
+  {
+    "id": "dat_00330e537a3a_my7c9635",
+    "createdAt": "2026-12-28T13:54:15.953Z",
+    "updatedAt": "2026-12-28T13:54:15.953Z",
+    "hash": "26ce7c8f14cf6fcb14222f4145fb67b26dc53d1f3bbb28801d3dfb721a644e6b",
+    "text": "<|user|> Jelaskan konsep openLauncher (kotlin) <|assistant|> **Install from Google Play**: OpenLauncher on Play Store Play Store builds use the same signing certificate as GitHub Releases and F-Droid, so you can update in-place without losing your setup. Please report feedback or bugs in GitHub Issues. > [!NOTE] > <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-bonfiglioalessio-openlauncher",
+    "license": "GPL-3.0",
+    "charCount": 323
   }
 ]
