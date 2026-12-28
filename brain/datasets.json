@@ -83549,5 +83549,83 @@
     "source": "gh-auto-pyrefly-org-pyrefly",
     "license": "MIT",
     "charCount": 324
+  },
+  {
+    "id": "dat_5cb83317c117_my7rp6v0",
+    "createdAt": "2026-12-28T21:06:37.693Z",
+    "updatedAt": "2026-12-28T21:06:37.693Z",
+    "hash": "60f1ee7f51d62cc3e4cfcdbf6be41045c94059037bd3403c2dececc29924f498",
+    "text": "<|user|> Jelaskan konsep atuin (bash) <|assistant|> Search your shell history and coding agent sessions across machines **Shell history:** Press Ctrl + R to search past commands. Filter by directory, host or exit code, and see how long each command took. **Atuin Threads:** You and your coding agents can search <|eos|>",
+    "split": "train",
+    "category": "bash",
+    "language": "en",
+    "source": "gh-auto-atuinsh-atuin",
+    "license": "MIT",
+    "charCount": 319
+  },
+  {
+    "id": "dat_78bcd325d021_my7rp78v",
+    "createdAt": "2026-12-28T21:06:38.191Z",
+    "updatedAt": "2026-12-28T21:06:38.191Z",
+    "hash": "135ff564762d43ad3ca6d2f2c4cd41ce3475edd6652ffc83723103094a68ab5e",
+    "text": "<|user|> Jelaskan konsep atuin (bash) <|assistant|> the same session history. Run `atuin resume` to pick up where you left off, or ask your agent to look up past work through Atuin’s MCP server. Atuin stores shell history and Threads locally in SQLite. Both work offline without an account. Sync is optional and <|eos|>",
+    "split": "train",
+    "category": "bash",
+    "language": "en",
+    "source": "gh-auto-atuinsh-atuin",
+    "license": "MIT",
+    "charCount": 319
+  },
+  {
+    "id": "dat_91266388ba7e_my7rp7r9",
+    "createdAt": "2026-12-28T21:06:38.853Z",
+    "updatedAt": "2026-12-28T21:06:38.853Z",
+    "hash": "019fff1b793a367c1ca8ffc5374f296f646d8c42ab1988e6e7df6e865c056c42",
+    "text": "<|user|> Jelaskan konsep atuin (bash) <|assistant|> end-to-end encrypted. Quick Start ```bash curl --proto '=https' --tlsv1.2 -LsSf https://setup.atuin.sh | sh ``` The installer runs `atuin setup`. Choose what to record and whether to import existing history. If you enable shell history, **restart your shell**. <|eos|>",
+    "split": "train",
+    "category": "bash",
+    "language": "en",
+    "source": "gh-auto-atuinsh-atuin",
+    "license": "MIT",
+    "charCount": 320
+  },
+  {
+    "id": "dat_ca2dc9160609_my7rp7tk",
+    "createdAt": "2026-12-28T21:06:38.936Z",
+    "updatedAt": "2026-12-28T21:06:38.936Z",
+    "hash": "4ec6e36d5a12725bbf918f5291c422229fa13631a33084143fff6b89acdd4a35",
+    "text": "<|user|> Jelaskan konsep atuin (bash) <|assistant|> History Alongside each command, Atuin records the time it ran, how long it took, its exit code, working directory, hostname, username and terminal session ID. When available, it records the shell, who wrote the command (a person or an agent) and their stated <|eos|>",
+    "split": "train",
+    "category": "bash",
+    "language": "en",
+    "source": "gh-auto-atuinsh-atuin",
+    "license": "MIT",
+    "charCount": 318
+  },
+  {
+    "id": "dat_2d548eee854b_my7rp88e",
+    "createdAt": "2026-12-28T21:06:39.470Z",
+    "updatedAt": "2026-12-28T21:06:39.470Z",
+    "hash": "5cd9367c216fd6f9b06f0fdb8c7e9ee63a04cddc85b6239e6c9410434a9f796c",
+    "text": "<|user|> Jelaskan konsep atuin (bash) <|assistant|> reason for running it. You can also save command output. Press Ctrl + R and type part of a command. Press Tab to edit the selected command or Enter to run it. To find successful `make` commands since 3 pm yesterday: ```bash atuin search --exit 0 --after <|eos|>",
+    "split": "train",
+    "category": "bash",
+    "language": "en",
+    "source": "gh-auto-atuinsh-atuin",
+    "license": "MIT",
+    "charCount": 313
+  },
+  {
+    "id": "dat_67a8bd4648a6_my7rp8gd",
+    "createdAt": "2026-12-28T21:06:39.757Z",
+    "updatedAt": "2026-12-28T21:06:39.757Z",
+    "hash": "ee0acee6e674b366f7c240265206bec5a4ecf3d8b05c0a561aba537c6dc9ecec",
+    "text": "<|user|> Jelaskan konsep atuin (bash) <|assistant|> \"yesterday 3pm\" make ``` Atuin supports Zsh, Bash, fish, Nushell, Xonsh and PowerShell. Threads Atuin Threads keeps a searchable history of prompts, replies and tool calls across ryzAi, ryzAi, OpenCode and other coding agents. Run `atuin resume` to find a <|eos|>",
+    "split": "train",
+    "category": "bash",
+    "language": "en",
+    "source": "gh-auto-atuinsh-atuin",
+    "license": "MIT",
+    "charCount": 315
   }
 ]
