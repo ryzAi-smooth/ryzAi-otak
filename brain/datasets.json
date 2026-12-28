@@ -56405,5 +56405,83 @@
     "source": "gh-auto-okhsunrog-vpnhide",
     "license": "NOASSERTION",
     "charCount": 319
+  },
+  {
+    "id": "dat_9f13c0cf6ed6_my7d3rz8",
+    "createdAt": "2026-12-28T14:18:04.004Z",
+    "updatedAt": "2026-12-28T14:18:04.004Z",
+    "hash": "8a7f40f272c389794209cc1d1276f00f2c5f41fa6867561f3a08f7dd80ac9317",
+    "text": "<|user|> Jelaskan konsep owox-data-marts (dashboard) <|assistant|> OWOX Data Marts — The Easiest Way to Give Every Teammate the Data They Need Free connectors and ontology-backed analytics without hallucinations Plug your sources into ready-to-prompt ontology models and get hallucination-free analytics. Give teammates and AI <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-owox-owox-data-marts",
+    "license": "NOASSERTION",
+    "charCount": 334
+  },
+  {
+    "id": "dat_e5a82503bdb3_my7d3s8o",
+    "createdAt": "2026-12-28T14:18:04.344Z",
+    "updatedAt": "2026-12-28T14:18:04.344Z",
+    "hash": "b3111ecdab8fc2afa11e251a0e7845adb59f9edc8e9c4842444e819a79591820",
+    "text": "<|user|> Jelaskan konsep owox-data-marts (dashboard) <|assistant|> agents joinable Data Marts in the tools they already know: API, CLI, MCP, Spreadsheets, Dashboards and more. No extra UI, no semantic-layer tax, no black boxes. No LLM writes the SQL behind a business user's answer, so nobody downstream gets a hallucinated <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-owox-owox-data-marts",
+    "license": "NOASSERTION",
+    "charCount": 331
+  },
+  {
+    "id": "dat_80dc2e67ce1b_my7d3sab",
+    "createdAt": "2026-12-28T14:18:04.403Z",
+    "updatedAt": "2026-12-28T14:18:04.403Z",
+    "hash": "820614ce94d13bbf4ff79b9586641ebc1a93dfc61c9df13e52a8813d2c75a0fe",
+    "text": "<|user|> Jelaskan konsep owox-data-marts (dashboard) <|assistant|> number with your name on it. **📘 Quick Start Guide** · **📚 Docs** · **🌐 Website** · **🆘 Issues** Why OWOX Data Marts 1. **Zero hallucinations.** No LLM writes the SQL behind a business user's answer. Every answer resolves to your ontology model: Data Marts <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-owox-owox-data-marts",
+    "license": "NOASSERTION",
+    "charCount": 335
+  },
+  {
+    "id": "dat_aaee73623dbe_my7d3sia",
+    "createdAt": "2026-12-28T14:18:04.690Z",
+    "updatedAt": "2026-12-28T14:18:04.690Z",
+    "hash": "16448f2da55bcecd0aee822cff9be9b6164fe7cfae8f660b8ed2ea024e1bbd0c",
+    "text": "<|user|> Jelaskan konsep owox-data-marts (dashboard) <|assistant|> are the entities, declared joins are the relationships. A metric nobody defined goes back to its owner instead of being guessed. Patented. 2. **Same number everywhere.** Sheets, Excel, Data Studio, ryzAi and ryzAi query one model, so revenue means one thing. 3. <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-owox-owox-data-marts",
+    "license": "NOASSERTION",
+    "charCount": 336
+  },
+  {
+    "id": "dat_c59fb64b7f43_my7d3slu",
+    "createdAt": "2026-12-28T14:18:04.819Z",
+    "updatedAt": "2026-12-28T14:18:04.819Z",
+    "hash": "74c617ba5ac57e96f30f603a5c504b5eaf0fcc5d1df9716a26aac1d043f2a43e",
+    "text": "<|user|> Jelaskan konsep owox-data-marts (dashboard) <|assistant|> **You control the handoff.** Nothing reaches business users until you publish it. Access is set per Data Mart and Data Context. 4. **No semantic-layer tax.** No YAML that's outdated by next Tuesday. Just your SQL and metadata that AI pre-fills for you. 5. <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-owox-owox-data-marts",
+    "license": "NOASSERTION",
+    "charCount": 330
+  },
+  {
+    "id": "dat_965bdb7c74cf_my7d3srg",
+    "createdAt": "2026-12-28T14:18:05.020Z",
+    "updatedAt": "2026-12-28T14:18:05.020Z",
+    "hash": "e38a6235b2b9c7fe296bd096a1a5bc4370cc32a9144e897a09a746cca71ddbd7",
+    "text": "<|user|> Jelaskan konsep owox-data-marts (dashboard) <|assistant|> **Free connectors.** MIT-licensed, with no per-connector bill. Ask your AI to set up any missing source in minutes. Configured, not vibe-coded. 6. **Your warehouse.** Data Marts run as queries in Google BigQuery, Snowflake, AWS Redshift, AWS Athena or <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-owox-owox-data-marts",
+    "license": "NOASSERTION",
+    "charCount": 326
   }
 ]
