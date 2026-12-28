@@ -47708,5 +47708,83 @@
     "source": "gh-auto-ai-workdeck-aiworkdeck",
     "license": "AGPL-3.0",
     "charCount": 324
+  },
+  {
+    "id": "dat_d7fd0e424b04_my77w6xi",
+    "createdAt": "2026-12-28T11:52:12.054Z",
+    "updatedAt": "2026-12-28T11:52:12.054Z",
+    "hash": "794efe1aed2961bd6b02f7f11ee989539e774ad256bdd5daafca192203472395",
+    "text": "<|user|> Jelaskan konsep typebot.io (chatbot) <|assistant|> Typebot is a Fair Source chatbot builder. It allows you to create advanced chatbots visually, embed them anywhere on your web/mobile apps, and collect results in real-time Try Typebot • Docs --- Builder demo <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-baptistearno-typebot-io",
+    "license": "NOASSERTION",
+    "charCount": 275
+  },
+  {
+    "id": "dat_da10a04b8c86_my77w72p",
+    "createdAt": "2026-12-28T11:52:12.241Z",
+    "updatedAt": "2026-12-28T11:52:12.241Z",
+    "hash": "c6690ac851f5b2e7113ba978368fad9dbecf5b225e1a5c9bcc737cdc436fa670",
+    "text": "<|user|> Jelaskan konsep typebot.io (chatbot) <|assistant|> https://user-images.githubusercontent.com/16015833/168876388-0310678d-080b-4eca-8633-e5cc4d7bd5d1.mp4 Features Typebot makes it easy to create advanced chatbots. It provides the building blocks that are adaptable to any business use case. I improve Typebot <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-baptistearno-typebot-io",
+    "license": "NOASSERTION",
+    "charCount": 324
+  },
+  {
+    "id": "dat_5cf275f82f20_my77w7an",
+    "createdAt": "2026-12-28T11:52:12.527Z",
+    "updatedAt": "2026-12-28T11:52:12.527Z",
+    "hash": "348324976d1696271a62a6ca2444b58fb2652c2f72186d3de8983a2b3f58eb6a",
+    "text": "<|user|> Jelaskan konsep typebot.io (chatbot) <|assistant|> regularly with bug fixes, new features, and performance improvements. **Chat builder** with 34+ building blocks such as: - 💬 Bubbles: Text, Image / GIF, video, audio, embed. - 🔤 Inputs: Text, email, phone number, buttons, picture choice, date picker, payment <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-baptistearno-typebot-io",
+    "license": "NOASSERTION",
+    "charCount": 328
+  },
+  {
+    "id": "dat_14104d40310f_my77w7cd",
+    "createdAt": "2026-12-28T11:52:12.589Z",
+    "updatedAt": "2026-12-28T11:52:12.589Z",
+    "hash": "1e61322236a3c95a95c2fe8baa7ac8b416f8f3632689b4c782e8b94239cf4010",
+    "text": "<|user|> Jelaskan konsep typebot.io (chatbot) <|assistant|> (Stripe), file picker... - 🧠 Logic: Conditional branching, URL redirections, scripting (Javascript), A/B testing. - 🔌 Integrations: Webhook / HTTP requests, ryzAi, Google Sheets, Google Analytics, Meta Pixel, Zapier, Make.com, Chatwoot, More to come... <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-baptistearno-typebot-io",
+    "license": "NOASSERTION",
+    "charCount": 322
+  },
+  {
+    "id": "dat_c70641c3d3c2_my77w7p5",
+    "createdAt": "2026-12-28T11:52:13.049Z",
+    "updatedAt": "2026-12-28T11:52:13.049Z",
+    "hash": "0ba2f3cc716668f4c22f39b1c6c2d7100faa40896c2d3da38dfef805bebc4bbe",
+    "text": "<|user|> Jelaskan konsep typebot.io (chatbot) <|assistant|> **Theme** your chatbot to match your brand identity: - 🎨 Customize the fonts, background, colors, roundness, shadows, and more - 💪 Advanced theming with custom CSS - 💾 Reusable theme templates **Share** your typebot anywhere: - 🔗 Custom domain - 👨‍💻 <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-baptistearno-typebot-io",
+    "license": "NOASSERTION",
+    "charCount": 323
+  },
+  {
+    "id": "dat_b10ad837ebd5_my77w7xj",
+    "createdAt": "2026-12-28T11:52:13.351Z",
+    "updatedAt": "2026-12-28T11:52:13.351Z",
+    "hash": "c280fec7d34592b5cc4ea3a3941384281902bf0ba455cf1f096acd769d8cec4c",
+    "text": "<|user|> Jelaskan konsep typebot.io (chatbot) <|assistant|> Embed as a container, popup, or chat bubble easily with the native JS library - ⚡ Blazing-fast embed lib. No iframe, no external dependencies, no performance impact - 💻 Executable with HTTP requests Collect your **Results** and get insights: - 📊 In-depth <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-baptistearno-typebot-io",
+    "license": "NOASSERTION",
+    "charCount": 324
   }
 ]
