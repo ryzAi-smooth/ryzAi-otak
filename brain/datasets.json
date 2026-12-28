@@ -48722,5 +48722,83 @@
     "source": "gh-auto-postalsys-emailengine",
     "license": "NOASSERTION",
     "charCount": 328
+  },
+  {
+    "id": "dat_d7b4d744369d_my787yy0",
+    "createdAt": "2026-12-28T12:01:21.576Z",
+    "updatedAt": "2026-12-28T12:01:21.576Z",
+    "hash": "a06cdfaff2acbb85a1370973ab21c9b81a71faf0c30514fa6febb5953a7e807c",
+    "text": "<|user|> Jelaskan konsep veganify (javascript) <|assistant|> Veganify Check if a product is vegan or not with » Veganify.app Overview Veganify checks the barcode (EAN or UPC) of a food- or non-food-product and tells you if it is vegan or not. It is an useful tool for vegans and vegetarians - Developed with usability and <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-frontendnetwork-veganify",
+    "license": "MIT",
+    "charCount": 329
+  },
+  {
+    "id": "dat_1c03dd244252_my787z6b",
+    "createdAt": "2026-12-28T12:01:21.875Z",
+    "updatedAt": "2026-12-28T12:01:21.875Z",
+    "hash": "cafda55225a443b7748c1d3bb4bec1223042bc91d5c45bce7033e98db721f648",
+    "text": "<|user|> Jelaskan konsep veganify (javascript) <|assistant|> simplicity in mind, so without distracting irrelevant facts or advertising. Veganify combines the Databases of OpenFoodFacts, OpenBeautyFacts and Open EAN Database, as well as our very own ingredient checker in one tool. See an example of how it works! The <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-frontendnetwork-veganify",
+    "license": "MIT",
+    "charCount": 325
+  },
+  {
+    "id": "dat_a6d0032580ea_my787zfk",
+    "createdAt": "2026-12-28T12:01:22.208Z",
+    "updatedAt": "2026-12-28T12:01:22.208Z",
+    "hash": "fe7958d42dbd4c9e38afe4343612f687a77f225f37553eb3f79084f392fd7f3b",
+    "text": "<|user|> Jelaskan konsep veganify (javascript) <|assistant|> Veganify Ingredients API checks the products ingredients against a list of thousands of non-vegan items. Open PWA in browser | Product page on FrontEndNetwork | Use the API | iOS Shortcut | Uptime Status Developer Guide > [!TIP] > We're using Conventional <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-frontendnetwork-veganify",
+    "license": "MIT",
+    "charCount": 324
+  },
+  {
+    "id": "dat_7e65a820f8e7_my787zkv",
+    "createdAt": "2026-12-28T12:01:22.399Z",
+    "updatedAt": "2026-12-28T12:01:22.399Z",
+    "hash": "77538f0bbf9091926545f7243437578097a6fa1f397ed225a07ca4ac1094527a",
+    "text": "<|user|> Jelaskan konsep veganify (javascript) <|assistant|> Commits for commit messages. Please follow this convention when making changes. Prerequisites - Bun 1.5.0 (package manager, formatter, test runner and runtime) - Node.js 24.24.0 (local tooling and production runtime) Getting Started 1. Clone the repository: <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-frontendnetwork-veganify",
+    "license": "MIT",
+    "charCount": 326
+  },
+  {
+    "id": "dat_ecb81e5d97cf_my787zuj",
+    "createdAt": "2026-12-28T12:01:22.747Z",
+    "updatedAt": "2026-12-28T12:01:22.747Z",
+    "hash": "de7a4ebdb827896feeb5b633946fad5819f72085049fd1edcc90d6e732fbec10",
+    "text": "<|user|> Jelaskan konsep veganify (javascript) <|assistant|> ```bash git clone https://github.com/frontendnetwork/veganify.git cd veganify ``` 2. Install dependencies & start dev server: ```bash bun install bun run dev ``` Project Structure ``` src/ ├── app/[locale]/ # App Router pages (i18n-routed) ├── app/globals.css <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-frontendnetwork-veganify",
+    "license": "MIT",
+    "charCount": 328
+  },
+  {
+    "id": "dat_56bf8604c408_my787zya",
+    "createdAt": "2026-12-28T12:01:22.882Z",
+    "updatedAt": "2026-12-28T12:01:22.882Z",
+    "hash": "550bf08c1c61f87de0e34d2d56d7a1cd808778c221a8fd57ac5dafd05dc81736",
+    "text": "<|user|> Jelaskan konsep veganify (javascript) <|assistant|> # Tailwind v4 theme tokens (light / dark / OLED) ├── components/ # React components │ ├── ui/ # Design system primitives (button, dialog, switch…) │ ├── shared/ # Shared components across app │ └── ComponentName/ # Feature components │ ├── hooks/ # <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-frontendnetwork-veganify",
+    "license": "MIT",
+    "charCount": 317
   }
 ]
