@@ -42768,5 +42768,83 @@
     "source": "gh-auto-nestjs-observe",
     "license": "NOASSERTION",
     "charCount": 319
+  },
+  {
+    "id": "dat_22e2d0d6cb6c_my75f8hn",
+    "createdAt": "2026-12-28T10:43:01.691Z",
+    "updatedAt": "2026-12-28T10:43:01.691Z",
+    "hash": "4f7db3a7fd826463e21418ca5766b07f1cf950e8db9340c4c38110b78c05d08a",
+    "text": "<|user|> Jelaskan konsep CodenameOne (kotlin) <|assistant|> 100% native. Fast. Full-stack Java. Java from UI to server to serverless. Full-stack programming with shared code as WORA always intended on iOS, Android, Windows, Linux, Mac and JavaScript (web). Ship native apps and a native backend executable with no JVM <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-codenameone-codenameone",
+    "license": "NOASSERTION",
+    "charCount": 325
+  },
+  {
+    "id": "dat_0ea0b1ec4b4d_my75f93k",
+    "createdAt": "2026-12-28T10:43:02.480Z",
+    "updatedAt": "2026-12-28T10:43:02.480Z",
+    "hash": "d784596912ee000196bef57dcd58bbbc23ba4cf9c89eaa65faa3294b9aa4ee29",
+    "text": "<|user|> Jelaskan konsep CodenameOne (kotlin) <|assistant|> install. Open source and free. Create a project. Import supported Flutter, Swing/JavaFX, Kotlin Multiplatform/Compose and Android code. Published benchmarks below compare application size, startup and runtime costs, plus backend and crypto performance. The UI <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-codenameone-codenameone",
+    "license": "NOASSERTION",
+    "charCount": 327
+  },
+  {
+    "id": "dat_98d03070a492_my75f9hn",
+    "createdAt": "2026-12-28T10:43:02.987Z",
+    "updatedAt": "2026-12-28T10:43:02.987Z",
+    "hash": "340c17b9c275cb09888172c206431c4654b2700d4e1ec4226d3d70be38b1bddb",
+    "text": "<|user|> Jelaskan konsep CodenameOne (kotlin) <|assistant|> ships with your app, so you control its components and theme. Native interfaces and peer components give you access to platform SDKs and views. The framework is GPLv2 with the Classpath Exception: free for commercial applications, with no royalties. Start with <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-codenameone-codenameone",
+    "license": "NOASSERTION",
+    "charCount": 328
+  },
+  {
+    "id": "dat_28c0753a8bbb_my75f9pj",
+    "createdAt": "2026-12-28T10:43:03.271Z",
+    "updatedAt": "2026-12-28T10:43:03.271Z",
+    "hash": "a979acbaa5ac151c3ba9f029e3fc8d2ab270384aa827cb7181b5f3adf717e427",
+    "text": "<|user|> Jelaskan konsep CodenameOne (kotlin) <|assistant|> a complete full-stack application Choose an Initializr full-stack template or explore Brickyard, a complete game-platform sample. The templates include a Java client, backend, database and administration screens, with guides for running and customizing them. <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-codenameone-codenameone",
+    "license": "NOASSERTION",
+    "charCount": 326
+  },
+  {
+    "id": "dat_78472cf8fa4b_my75f9t6",
+    "createdAt": "2026-12-28T10:43:03.402Z",
+    "updatedAt": "2026-12-28T10:43:03.402Z",
+    "hash": "bea59155304798cef69dbcb02927144274b95c835e88079d83a96fc6dc577e8a",
+    "text": "<|user|> Jelaskan konsep CodenameOne (kotlin) <|assistant|> Brickyard has its own game engine, multiplayer server and creator studio. All source is free under MIT-0. | Savor — Food delivery | Parley — Private messaging | --- | | Customer, restaurant, courier and admin screens, with a Java backend for ordering, <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-codenameone-codenameone",
+    "license": "NOASSERTION",
+    "charCount": 319
+  },
+  {
+    "id": "dat_922486723d01_my75fang",
+    "createdAt": "2026-12-28T10:43:04.492Z",
+    "updatedAt": "2026-12-28T10:43:04.492Z",
+    "hash": "40a67245d59bbe478355c52d6bc211779290df8bea18804af72152364f6f74a4",
+    "text": "<|user|> Jelaskan konsep CodenameOne (kotlin) <|assistant|> dispatch, tracking and payments. | Chats, groups, voice and video calls, with a Java backend and an administration console. | | Wayline — Ride hailing | Skirmish — Multiplayer strategy | --- | | Rider, driver and admin screens, with a Java backend for <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-codenameone-codenameone",
+    "license": "NOASSERTION",
+    "charCount": 319
   }
 ]
