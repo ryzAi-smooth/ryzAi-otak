@@ -73643,5 +73643,83 @@
     "source": "gh-auto-ddiidev-tabua_mare_api",
     "license": "MIT",
     "charCount": 319
+  },
+  {
+    "id": "dat_736616b1ef06_my7mvup7",
+    "createdAt": "2026-12-28T18:51:50.443Z",
+    "updatedAt": "2026-12-28T18:51:50.443Z",
+    "hash": "02f60250beb4c9a6638df5117604bc1e78ce02c970e3e7c79061e7986fd2b6d6",
+    "text": "<|user|> Jelaskan konsep cliqrelay (nodejs) <|assistant|> Become a Sponsor! CliqRelay An open-source platform that transforms page clicks and interactions into beautiful, step-by-step visual documentation. By coupling a native browser capture extension with a high-performance backend, CliqRelay tracks exact DOM <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-cliqrelay-cliqrelay",
+    "license": "Apache-2.0",
+    "charCount": 320
+  },
+  {
+    "id": "dat_8ca10e96272a_my7mvv4z",
+    "createdAt": "2026-12-28T18:51:51.011Z",
+    "updatedAt": "2026-12-28T18:51:51.011Z",
+    "hash": "f6da61500242348977e5d7461c67ac1406e3913e24e8df0e3ed905e0c01a57d6",
+    "text": "<|user|> Jelaskan konsep cliqrelay (nodejs) <|assistant|> interactions and contextual screenshots thereby instantly automating the heavy lifting of writing technical guides and docs. Capture and refine workflows instantly to help your teams perform at their best. --- ☁️ CliqRelay Cloud Don't want to self-host? <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-cliqrelay-cliqrelay",
+    "license": "Apache-2.0",
+    "charCount": 319
+  },
+  {
+    "id": "dat_6c3979c718ce_my7mvvhz",
+    "createdAt": "2026-12-28T18:51:51.479Z",
+    "updatedAt": "2026-12-28T18:51:51.479Z",
+    "hash": "016e5fba831a498a66e51afb4c4b75b354d1ecb8cb7534bd5a576dfe9b13f246",
+    "text": "<|user|> Jelaskan konsep cliqrelay (nodejs) <|assistant|> CliqRelay Cloud is the hosted version of the platform, no infrastructure required. Sign up, install the extension, and start capturing guides in minutes. - **Platform**: Get Started - **Chrome Extension**: Install from the Chrome Web Store --- Features ✍️ <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-cliqrelay-cliqrelay",
+    "license": "Apache-2.0",
+    "charCount": 321
+  },
+  {
+    "id": "dat_3fea0d5a0c0b_my7mvvw6",
+    "createdAt": "2026-12-28T18:51:51.990Z",
+    "updatedAt": "2026-12-28T18:51:51.990Z",
+    "hash": "43fa4390aeb3d687bf5218680abcc3908a81d24c8e2123e54531cd635bb26a77",
+    "text": "<|user|> Jelaskan konsep cliqrelay (nodejs) <|assistant|> Steps Write Themselves Clicks, typing, shortcuts, and page changes automatically become readable step titles like “Click ‘Sign in’” — no writing steps from scratch. 📸 A Screenshot for Every Step Every action is paired with its own screenshot the moment it <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-cliqrelay-cliqrelay",
+    "license": "Apache-2.0",
+    "charCount": 322
+  },
+  {
+    "id": "dat_4ea8bf12d2d9_my7mvw62",
+    "createdAt": "2026-12-28T18:51:52.346Z",
+    "updatedAt": "2026-12-28T18:51:52.346Z",
+    "hash": "3e87ec8b02bae6e2c06a457f99e29f7e4aa61b84c73920fc58bf275dc25843ec",
+    "text": "<|user|> Jelaskan konsep cliqrelay (nodejs) <|assistant|> happens, so readers see exactly where to click — no snipping tool needed. 🔴 You’re in Control While Recording Start, pause, or cancel from the extension sidepanel and watch steps appear live as you work, so you can catch mistakes before leaving the page. ✏️ <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-cliqrelay-cliqrelay",
+    "license": "Apache-2.0",
+    "charCount": 324
+  },
+  {
+    "id": "dat_320b9b654694_my7mvwfh",
+    "createdAt": "2026-12-28T18:51:52.685Z",
+    "updatedAt": "2026-12-28T18:51:52.685Z",
+    "hash": "66b2ff9f84fbaaf5e011d1d3270530520fffd8c3f003f4fe30751d48cf96c60a",
+    "text": "<|user|> Jelaskan konsep cliqrelay (nodejs) <|assistant|> Turn a Recording Into a Guide Reorder steps, edit titles and descriptions, and insert headers, tips, callouts, alerts, and code blocks to turn a raw recording into a polished guide. 🔗 Publish &amp; Share on Your Terms Keep guides private, share them with your <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-cliqrelay-cliqrelay",
+    "license": "Apache-2.0",
+    "charCount": 326
   }
 ]
