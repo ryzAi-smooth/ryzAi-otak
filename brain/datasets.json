@@ -86435,5 +86435,83 @@
     "source": "gh-auto-promptdriven-pdd",
     "license": "MIT",
     "charCount": 330
+  },
+  {
+    "id": "dat_416e88eca69d_my7t43aa",
+    "createdAt": "2026-12-28T21:46:12.514Z",
+    "updatedAt": "2026-12-28T21:46:12.514Z",
+    "hash": "5873efa2ba6c75d0de2f8992a2888ac50a5f9d9826e16280b0ce011c2213a83b",
+    "text": "<|user|> Jelaskan konsep headroom (prompt-engineering) <|assistant|> Quickstart · Headroom for Teams · Install · Proof · Agents · Docs · Discord · llms.txt AI agents / LLMs: read /llms.txt here, or fetch the live index · full docs blob . **Headroom** (`headroom-ai` on PyPI and npm) compresses everything your AI agent reads — <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-headroomlabs-ai-headroom",
+    "license": "Apache-2.0",
+    "charCount": 334
+  },
+  {
+    "id": "dat_3156386716cd_my7t43f3",
+    "createdAt": "2026-12-28T21:46:12.687Z",
+    "updatedAt": "2026-12-28T21:46:12.687Z",
+    "hash": "7ade4f8a27c414db89582fdd1ac561d03f4cf8334a5f9f7f605dc7135ca4c730",
+    "text": "<|user|> Jelaskan konsep headroom (prompt-engineering) <|assistant|> tool outputs, logs, RAG chunks, files, and conversation history — before it reaches the LLM. Same answers, fewer input tokens. Measured: 21–57% fewer input tokens on four agent scenarios, 90%+ on repeated JSON arrays and log lines, little on prose (Proof). <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-headroomlabs-ai-headroom",
+    "license": "Apache-2.0",
+    "charCount": 333
+  },
+  {
+    "id": "dat_37b89cc9fac4_my7t43l0",
+    "createdAt": "2026-12-28T21:46:12.900Z",
+    "updatedAt": "2026-12-28T21:46:12.900Z",
+    "hash": "900121e21d13334ffbd8bbf43f90f2549950edc08865c63f2d16ef1ab07053c5",
+    "text": "<|user|> Jelaskan konsep headroom (prompt-engineering) <|assistant|> Compression runs on your machine; no prompt or file content is sent anywhere to be compressed. Start here **My app calls an LLM** (Python, LangChain, LiteLLM, Agno, Strands): ```bash pip install headroom-ai ``` ```python from headroom import compress result = <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-headroomlabs-ai-headroom",
+    "license": "Apache-2.0",
+    "charCount": 336
+  },
+  {
+    "id": "dat_407da4562aeb_my7t43pj",
+    "createdAt": "2026-12-28T21:46:13.063Z",
+    "updatedAt": "2026-12-28T21:46:13.063Z",
+    "hash": "2afc9f367e51f371525f0957cc586704b9c74294abea2a23fe98789bd015171d",
+    "text": "<|user|> Jelaskan konsep headroom (prompt-engineering) <|assistant|> compress(messages, model=\"ryzAi\") # ryzAi or ryzAi message dicts client.chat.completions.create(model=\"ryzAi\", messages=result.messages) ``` No API key, no model download, in-process. Set `HEADROOM_OFFLINE=1` for a zero-network run. Tool and assistant messages <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-headroomlabs-ai-headroom",
+    "license": "Apache-2.0",
+    "charCount": 337
+  },
+  {
+    "id": "dat_3474ed74e6c8_my7t43v2",
+    "createdAt": "2026-12-28T21:46:13.262Z",
+    "updatedAt": "2026-12-28T21:46:13.262Z",
+    "hash": "013cbb323a28b0ec43fd8189a1c3b59332c5f0521e25f835c68dfc2a72f8cf67",
+    "text": "<|user|> Jelaskan konsep headroom (prompt-engineering) <|assistant|> are compressed; user messages are left alone unless you pass `compress_user_messages=True`. FastAPI example · API reference. TypeScript apps: `npm install headroom-ai` plus the proxy (`pip install \"headroom-ai[proxy]\"`, `headroom proxy --port 8787`); the npm <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-headroomlabs-ai-headroom",
+    "license": "Apache-2.0",
+    "charCount": 335
+  },
+  {
+    "id": "dat_48bb1319aa7a_my7t43zs",
+    "createdAt": "2026-12-28T21:46:13.432Z",
+    "updatedAt": "2026-12-28T21:46:13.432Z",
+    "hash": "36f51993538d9637fbbf9b818bb952b666d7e36d2ddaf11b6b56c2ea18aa32b6",
+    "text": "<|user|> Jelaskan konsep headroom (prompt-engineering) <|assistant|> SDK sends messages to it. TypeScript quickstart **I run coding agents** (ryzAi, ryzAi, Cursor, asisten kode, OpenCode, Aider): ```bash uv tool install --python 3.13 \"headroom-ai[all]\" headroom wrap ryzAi ``` Zero code changes. Agent compatibility · Proxy <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-headroomlabs-ai-headroom",
+    "license": "Apache-2.0",
+    "charCount": 331
   }
 ]
