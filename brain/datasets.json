@@ -57367,5 +57367,83 @@
     "source": "gh-auto-kuschel-code-jellyfinupscalerplugin",
     "license": "MIT",
     "charCount": 332
+  },
+  {
+    "id": "dat_2b12c4f40412_my7cdz8j",
+    "createdAt": "2026-12-28T13:58:00.355Z",
+    "updatedAt": "2026-12-28T13:58:00.355Z",
+    "hash": "2db06f966bcdbe43bd621fac40f4f38e52750930464f69a142124b7183fa53ff",
+    "text": "<|user|> Jelaskan konsep Nidium (javascript) <|assistant|> nidium The rendering engine for modern applications Download · Documentation · Discord Introduction nidium runs applications written in JavaScript, without a browser. It has its own GPU rendering engine, its own DOM and its own network library, with CSS, <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-nidium-nidium",
+    "license": "NOASSERTION",
+    "charCount": 321
+  },
+  {
+    "id": "dat_b16eee68c8df_my7cdzd8",
+    "createdAt": "2026-12-28T13:58:00.524Z",
+    "updatedAt": "2026-12-28T13:58:00.524Z",
+    "hash": "e9f2ed66792aa118056dbfef4d6ec01bae75737756a339fcdf835bd69ffef7f1",
+    "text": "<|user|> Jelaskan konsep Nidium (javascript) <|assistant|> layout, audio and video built in. It's **not** a derivative of Chromium, WebKit, Electron or Node.js. It was designed from scratch, in C++, on top of libraries such as Skia (2D graphics) and V8 (JavaScript). You write applications as you would for the web, <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-nidium-nidium",
+    "license": "NOASSERTION",
+    "charCount": 323
+  },
+  {
+    "id": "dat_a03b0161a8d0_my7cdzi9",
+    "createdAt": "2026-12-28T13:58:00.705Z",
+    "updatedAt": "2026-12-28T13:58:00.705Z",
+    "hash": "69966a4e71e75a604d26931b43574ca7799f75fb2b896cfff49b838ca40eb202",
+    "text": "<|user|> Jelaskan konsep Nidium (javascript) <|assistant|> with React, Vue, Solid, Svelte or a similar framework, or you draw on canvases directly: * **Interfaces**: a DOM with CSS, made for frameworks * **Graphics**: Canvas 2D, WebGL, WebGPU (macOS, Windows), and your own shaders on a 2D canvas. Libraries such as <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-nidium-nidium",
+    "license": "NOASSERTION",
+    "charCount": 323
+  },
+  {
+    "id": "dat_fac72634ccf1_my7cdzyh",
+    "createdAt": "2026-12-28T13:58:01.289Z",
+    "updatedAt": "2026-12-28T13:58:01.289Z",
+    "hash": "3089fe3f813db31cc150872b906e730fe1999b2a3688e9668b8b0a1278251bef",
+    "text": "<|user|> Jelaskan konsep Nidium (javascript) <|assistant|> three.js run unmodified * **Animations**: CSS transitions and `@keyframes`, `element.animate()`, and blocks that animate any value * **Audio and video**: playback, and an audio graph whose nodes can run JavaScript on the audio thread * **Network**: `fetch()`, <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-nidium-nidium",
+    "license": "NOASSERTION",
+    "charCount": 326
+  },
+  {
+    "id": "dat_d6c46cc0db95_my7ce0aa",
+    "createdAt": "2026-12-28T13:58:01.714Z",
+    "updatedAt": "2026-12-28T13:58:01.714Z",
+    "hash": "b769a956a7682652a2354d142cf9f6efd2c19809d6ab40650364c59f85c52630",
+    "text": "<|user|> Jelaskan konsep Nidium (javascript) <|assistant|> HTTP, WebSocket, TCP and UDP sockets, clients and servers * **System**: files, threads, a key/value database, native modules and calls to C libraries * **Modern JavaScript**: ES modules, npm packages, and Vite with hot reload Get started Download nidium for <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-nidium-nidium",
+    "license": "NOASSERTION",
+    "charCount": 324
+  },
+  {
+    "id": "dat_5347b31d7f7f_my7ce0ta",
+    "createdAt": "2026-12-28T13:58:02.398Z",
+    "updatedAt": "2026-12-28T13:58:02.398Z",
+    "hash": "326b218d0bee9cf1a8bee10e7fad37a82eacae6553ec907aefd7a47d9c2acb3a",
+    "text": "<|user|> Jelaskan konsep Nidium (javascript) <|assistant|> macOS (Apple silicon), Windows 11 (x64) or Linux (x86_64), then write your first application. To use an existing framework, see Building with Vite. nidium can also turn your application into a macOS application, signed and notarized, or an iOS application. <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-nidium-nidium",
+    "license": "NOASSERTION",
+    "charCount": 323
   }
 ]
