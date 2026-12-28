@@ -89685,5 +89685,83 @@
     "source": "gh-auto-metiutek-editorvideo-ai",
     "license": "MIT",
     "charCount": 328
+  },
+  {
+    "id": "dat_cd355cd8c3cc_my7v7bc1",
+    "createdAt": "2026-12-28T22:44:42.145Z",
+    "updatedAt": "2026-12-28T22:44:42.145Z",
+    "hash": "052379b9dcefae8bad4ebc3bc65d336bf0763fd60f8f2449abd6a222e19044ac",
+    "text": "<|user|> Jelaskan konsep fcode (ai-agent) <|assistant|> fcode Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and multi-agent /swarm on one event-sourced engine. --- Why fcode Most coding agents wrap a Node.js or Python loop around shell calls and keep separate UI histories. `fcode` <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-ftooling-fcode",
+    "license": "AGPL-3.0",
+    "charCount": 323
+  },
+  {
+    "id": "dat_4e8b0bbcfc6b_my7v7bjf",
+    "createdAt": "2026-12-28T22:44:42.411Z",
+    "updatedAt": "2026-12-28T22:44:42.411Z",
+    "hash": "d17e27e3643b315b535a26988f403a33e31f2cc83800d966f4f21069584c2c55",
+    "text": "<|user|> Jelaskan konsep fcode (ai-agent) <|assistant|> compiles into one native Rust workspace: a single daemon owns the append-only SQLite journal, and the CLI, Ratatui TUI, Tauri v2 Desktop app, ACP editor clients, and MCP servers stay in sync against that journal. - **No Python, Node, or Electron:** `fcode <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-ftooling-fcode",
+    "license": "AGPL-3.0",
+    "charCount": 319
+  },
+  {
+    "id": "dat_34dd6945429f_my7v7bsd",
+    "createdAt": "2026-12-28T22:44:42.733Z",
+    "updatedAt": "2026-12-28T22:44:42.733Z",
+    "hash": "8cd57747c89994e8b75e5c9ef4a3b539aa5e4ca06e6057a0f693bc30680e11a8",
+    "text": "<|user|> Jelaskan konsep fcode (ai-agent) <|assistant|> --version` starts in **1.27 ms** warm (**1.33 ms** cold, **4.1 MiB** peak RSS), and the idle daemon sits at **15.1 MiB**. - **Edits fail closed on drift:** Every file write uses `LINE#HASH` anchors (`46,269 edits/s`) with automatic checkpoints before mutation. <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-ftooling-fcode",
+    "license": "AGPL-3.0",
+    "charCount": 324
+  },
+  {
+    "id": "dat_6f105baf8ce7_my7v7bzo",
+    "createdAt": "2026-12-28T22:44:42.996Z",
+    "updatedAt": "2026-12-28T22:44:42.996Z",
+    "hash": "e4df5a62436a83621a31358d7419e92448df94783821627cae1ebf6c6a221eb4",
+    "text": "<|user|> Jelaskan konsep fcode (ai-agent) <|assistant|> - **OS-native shell sandboxes:** Allowlisted shell commands run through Landlock on Linux, Seatbelt on macOS, and AppContainer on Windows with real escape tests in CI; missing sandbox helpers fail closed. - **Zero-config launch, 330 providers:** Pick up <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-ftooling-fcode",
+    "license": "AGPL-3.0",
+    "charCount": 317
+  },
+  {
+    "id": "dat_67a9acb352bf_my7v7caz",
+    "createdAt": "2026-12-28T22:44:43.403Z",
+    "updatedAt": "2026-12-28T22:44:43.403Z",
+    "hash": "10fe6fe84d0f4b146eb9e3e63eb0a064c25c876453d0ed916802d61f716ea21c",
+    "text": "<|user|> Jelaskan konsep fcode (ai-agent) <|assistant|> existing env keys or local servers automatically (`Ollama`, `LM Studio`, `ryzAi.cpp`, `vLLM`), or connect via the two-step searchable `/connect` catalog across ryzAi, ryzAi, ryzAi, Google Vertex AI (ADC, no API key), ryzAi, and custom gateways. Unsupported <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-ftooling-fcode",
+    "license": "AGPL-3.0",
+    "charCount": 320
+  },
+  {
+    "id": "dat_42b8709673ba_my7v7ckp",
+    "createdAt": "2026-12-28T22:44:43.753Z",
+    "updatedAt": "2026-12-28T22:44:43.753Z",
+    "hash": "597f3712c38840c59ab3b08edfaaab8749a1326d92460041189b1039936d0c60",
+    "text": "<|user|> Jelaskan konsep fcode (ai-agent) <|assistant|> wire dialects are visibly marked unavailable instead of failing silently. - **Built-in `/swarm` coordination:** An orchestrator, planner, cross-family critic, and git worktree workers run as real engine sessions with logical file locks and critic veto. - <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-ftooling-fcode",
+    "license": "AGPL-3.0",
+    "charCount": 318
   }
 ]
