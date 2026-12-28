@@ -79376,5 +79376,83 @@
     "source": "gh-auto-thom-heinrich-piratecontextprotocol",
     "license": "MIT",
     "charCount": 335
+  },
+  {
+    "id": "dat_daef75cda3e2_my7pisrx",
+    "createdAt": "2026-12-28T20:05:40.270Z",
+    "updatedAt": "2026-12-28T20:05:40.270Z",
+    "hash": "3c13e7e6bb5d0a79643ef4efa1ef5dcd5f8d1db7caeac658d82600fe466a2e24",
+    "text": "<|user|> Jelaskan konsep OpenMiuiHome (kotlin) <|assistant|> OpenMiuiHome 用 Kotlin、Jetpack Compose 和 AGSL 重写的 HyperOS 桌面。界面采用 Miuix Glass、Miuix Icons 和 Kyant 连续圆角，窗口动画通过 Android 原生接口与系统手势联动。 下载预发布版 · 提交 Issue · 查看许可证 效果演示 原始录屏（36 秒 · 1220 × 2656 · MP4） · 平板桌面 · 平板设置 功能 - **桌面** 分页、抽屉、文件夹、图标布局、搜索、负一屏和双指编辑。 - **小组件** <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-neoruaa-openmiuihome",
+    "license": "AGPL-3.0",
+    "charCount": 324
+  },
+  {
+    "id": "dat_1594c271f1f6_my7pit0b",
+    "createdAt": "2026-12-28T20:05:40.571Z",
+    "updatedAt": "2026-12-28T20:05:40.571Z",
+    "hash": "f61a18ebbbd4ab39c8f57c91a361c463d8f161ddf67d5046dfc8e73ffcb54050",
+    "text": "<|user|> Jelaskan konsep OpenMiuiHome (kotlin) <|assistant|> Android AppWidget、MAML、堆叠切换、相册选图和尺寸调整。 - **手势与最近任务** 应用启停、打断与并行动画、任务切换、分屏和小窗。 - **大屏** 横竖屏布局、平板 Dock、工作台和多窗口交互。 项目仍在开发。部分 MAML 内容、系统导航和多窗口功能依赖具体系统版本、服务与授权。 选择安装版本 | 变体 | 包名 | 用途 | --- | `system` | `com.miui.home` | 对接 HyperOS 系统桌面、导航和最近任务，预发布版使用此变体 | | <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-neoruaa-openmiuihome",
+    "license": "AGPL-3.0",
+    "charCount": 321
+  },
+  {
+    "id": "dat_d159c563821e_my7pit5q",
+    "createdAt": "2026-12-28T20:05:40.766Z",
+    "updatedAt": "2026-12-28T20:05:40.766Z",
+    "hash": "8d37975d8101abe3f47e5b0b0e5d186d6514198ab9b171e3709d77a0a9454f49",
+    "text": "<|user|> Jelaskan konsep OpenMiuiHome (kotlin) <|assistant|> `standalone` | `io.github.neoruaa.openhome` | 与原桌面共存，适合体验界面和调试布局 | 最低支持 Android 15（API 35）。系统版使用独立签名，覆盖安装需要系统允许该签名更新桌面并授予对应权限。替换系统桌面前，请备份原版 APK 和桌面布局，确认可以恢复。首次体验可自行构建独立版。 本地构建 使用 JDK 21，安装 Android SDK Platform 37.2 和 Build Tools 37.0.0。设置 `ANDROID_HOME`，或在 <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-neoruaa-openmiuihome",
+    "license": "AGPL-3.0",
+    "charCount": 325
+  },
+  {
+    "id": "dat_3600f03e8e42_my7pitd4",
+    "createdAt": "2026-12-28T20:05:41.032Z",
+    "updatedAt": "2026-12-28T20:05:41.032Z",
+    "hash": "1ffad6a6c5a4607463f21c4450032f3a0fcb3e9b6866ef5339f51a0f926ff05b",
+    "text": "<|user|> Jelaskan konsep OpenMiuiHome (kotlin) <|assistant|> `local.properties` 中指定 `sdk.dir`。 ```sh ./gradlew :app:assembleStandaloneDebug ./gradlew :app:testSystemDebugUnitTest ./gradlew :app:assembleSystemRelease ``` APK 输出到 `app/build/outputs/apk/` 下的对应变体目录。 签名 本地通过环境变量指定项目证书。配置后，Debug 和 Release 使用同一密钥。缺少项目证书时，Debug <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-neoruaa-openmiuihome",
+    "license": "AGPL-3.0",
+    "charCount": 329
+  },
+  {
+    "id": "dat_2b46cdef870b_my7piti4",
+    "createdAt": "2026-12-28T20:05:41.212Z",
+    "updatedAt": "2026-12-28T20:05:41.212Z",
+    "hash": "813599410d343d7d08f2fc6fd3631ce6b4717c6fa7a9381264fca85c08c6d16b",
+    "text": "<|user|> Jelaskan konsep OpenMiuiHome (kotlin) <|assistant|> 使用 Android 调试签名，Release 输出未签名 APK。 | 本地环境变量 | GitHub Actions Secret | 内容 | --- | `OPENMIUIHOME_KEYSTORE` | `SIGNING_KEY` | 本地填写 PKCS#12 文件路径，Actions 填写文件的 Base64 编码 | | `OPENMIUIHOME_KEY_ALIAS` | `ALIAS` | 密钥别名，默认 `OpenMiuiHome` | | <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-neoruaa-openmiuihome",
+    "license": "AGPL-3.0",
+    "charCount": 301
+  },
+  {
+    "id": "dat_ec92b7120666_my7pitoi",
+    "createdAt": "2026-12-28T20:05:41.442Z",
+    "updatedAt": "2026-12-28T20:05:41.442Z",
+    "hash": "bbc231ff72b62aa72630aba773fdf94734b94385a8e8aa76048580e7d167468a",
+    "text": "<|user|> Jelaskan konsep OpenMiuiHome (kotlin) <|assistant|> `OPENMIUIHOME_STORE_PASSWORD` | `KEY_STORE_PASSWORD` | 密钥库密码 | | `OPENMIUIHOME_KEY_PASSWORD` | `KEY_PASSWORD` | 私钥密码，默认与密钥库密码一致 | 项目发布证书的 SHA-256 指纹为 `A6:E4:3B:E5:25:1F:05:3E:D5:E0:5F:E2:50:83:88:2C:31:77:C0:FC:2A:C0:B7:BC:BB:59:EB:8E:C8:81:59:C9`。 滚动预发布 <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-neoruaa-openmiuihome",
+    "license": "AGPL-3.0",
+    "charCount": 323
   }
 ]
