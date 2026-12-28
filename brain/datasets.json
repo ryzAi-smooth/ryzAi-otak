@@ -91778,5 +91778,83 @@
     "source": "gh-auto-jens-maus-node-ical",
     "license": "Apache-2.0",
     "charCount": 324
+  },
+  {
+    "id": "dat_45d0881d7b34_my7wt0yw",
+    "createdAt": "2026-12-28T23:29:34.760Z",
+    "updatedAt": "2026-12-28T23:29:34.760Z",
+    "hash": "67e36be6292f29e5baa7b562031f4a36638ebff03faab9b7a48adda856b69d8e",
+    "text": "<|user|> Jelaskan konsep node-cron (nodejs) <|assistant|> Node Cron Job scheduling for Node.js with overlap prevention, distributed coordination, and background tasks. Schedule recurring tasks with cron expressions, prevent overlapping runs, coordinate across multiple instances, and run heavy jobs in isolated <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-node-cron-node-cron",
+    "license": "ISC",
+    "charCount": 318
+  },
+  {
+    "id": "dat_b1e7adb9ad9b_my7wt1qs",
+    "createdAt": "2026-12-28T23:29:35.764Z",
+    "updatedAt": "2026-12-28T23:29:35.764Z",
+    "hash": "02c1402df81ac02190baa7ad0308055c598c678c24542dde7bff644db7ab71cb",
+    "text": "<|user|> Jelaskan konsep node-cron (nodejs) <|assistant|> background processes. Zero dependencies, written in TypeScript. Full documentation: nodecron.com Getting Started ```console npm install node-cron ``` ```javascript import cron from 'node-cron'; cron.schedule('* * * * *', () => { console.log('running a task <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-node-cron-node-cron",
+    "license": "ISC",
+    "charCount": 322
+  },
+  {
+    "id": "dat_86506a8837ba_my7wt270",
+    "createdAt": "2026-12-28T23:29:36.348Z",
+    "updatedAt": "2026-12-28T23:29:36.348Z",
+    "hash": "cc6e9a92adbc2920f5edfe2407f35be08e77677162dbc0b6d49a0c9ac6c702a8",
+    "text": "<|user|> Jelaskan konsep node-cron (nodejs) <|assistant|> every minute'); }); ``` Overlap Prevention Long-running tasks can overlap when the next tick fires before the previous run finishes. `noOverlap` skips a run instead of stacking them: ```javascript cron.schedule('* * * * *', async () => { await slowJob(); }, { <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-node-cron-node-cron",
+    "license": "ISC",
+    "charCount": 325
+  },
+  {
+    "id": "dat_8ea12afd6f14_my7wt2h5",
+    "createdAt": "2026-12-28T23:29:36.713Z",
+    "updatedAt": "2026-12-28T23:29:36.713Z",
+    "hash": "cdba088a5ee6b8344d84c4c677f200bb5ffe8b0dadaff2d42ef60e9f01597953",
+    "text": "<|user|> Jelaskan konsep node-cron (nodejs) <|assistant|> noOverlap: true }); ``` Distributed Coordination Running multiple instances of your app? `distributed: true` ensures only one instance executes each scheduled fire. Out of the box it uses an env-var flag; for high availability, plug in a Redis coordinator: <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-node-cron-node-cron",
+    "license": "ISC",
+    "charCount": 322
+  },
+  {
+    "id": "dat_c14324c5798a_my7wt2ri",
+    "createdAt": "2026-12-28T23:29:37.086Z",
+    "updatedAt": "2026-12-28T23:29:37.086Z",
+    "hash": "360d4603a9ff5e4e2e287ce0d51b5549c9eb53df707433bac1aff0ace75958c3",
+    "text": "<|user|> Jelaskan konsep node-cron (nodejs) <|assistant|> ```javascript cron.schedule('0 3 * * *', runNightlyBackup, { name: 'nightly-backup', distributed: true, }); ``` Background Tasks Pass a file path instead of a function to run a job in an isolated forked process, so heavy work never blocks your event loop: <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-node-cron-node-cron",
+    "license": "ISC",
+    "charCount": 321
+  },
+  {
+    "id": "dat_e759ffd36e5f_my7wt2zw",
+    "createdAt": "2026-12-28T23:29:37.388Z",
+    "updatedAt": "2026-12-28T23:29:37.388Z",
+    "hash": "214ade0f4f3b53713d03f9ff090d57c924d2c8bfd410f95e6fad9267cfe380ae",
+    "text": "<|user|> Jelaskan konsep node-cron (nodejs) <|assistant|> ```javascript cron.schedule('0 3 * * *', './tasks/backup.js'); ``` > **Bundlers:** background tasks fork a helper that node-cron resolves relative to its own files in `node_modules`. If you bundle your app (esbuild, webpack, Rollup, etc.), mark node-cron as <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-node-cron-node-cron",
+    "license": "ISC",
+    "charCount": 323
   }
 ]
