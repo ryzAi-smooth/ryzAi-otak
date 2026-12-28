@@ -61423,5 +61423,83 @@
     "source": "gh-auto-qianhaoq-dota2-ai",
     "license": "Apache-2.0",
     "charCount": 319
+  },
+  {
+    "id": "dat_3c1765e99e51_my7dt5ta",
+    "createdAt": "2026-12-28T14:37:48.334Z",
+    "updatedAt": "2026-12-28T14:37:48.334Z",
+    "hash": "25f808b5322a3668b3b7f0605c765b82acb960a4c4bbed4b8e84931740321ed4",
+    "text": "<|user|> Jelaskan konsep Short-Term-Reversal-Strategy (python) <|assistant|> Reversal 3.5 Reversal 3.5 Live Paper Test - Latest checkpoint (ET): `2026-12-28 09:30:05 EST` - Equity: `$69,168.90` | Realized: `$59,168.90` | Unrealized: `$0.00` | Open positions: `0` - Today closed trades: `0` - Current slot: `manage_0930` - Universe: <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-randomwalkhan-short-term-reversal-strategy",
+    "license": "NOASSERTION",
+    "charCount": 339
+  },
+  {
+    "id": "dat_113a624f0351_my7dt62z",
+    "createdAt": "2026-12-28T14:37:48.683Z",
+    "updatedAt": "2026-12-28T14:37:48.683Z",
+    "hash": "0fa9203074aee969960e588d5b8f33ac3cab542271fc47723b269cd45ddafdd5",
+    "text": "<|user|> Jelaskan konsep Short-Term-Reversal-Strategy (python) <|assistant|> `qqq_plus_leverage_etfs` - Chart windows: `Overall / 1D / 1W / 1M` (default open panel: `Overall`) Current Open Positions _None_ Overall 1D 1W 1M - Full live dashboard - Live trades csv - Live equity csv `Reversal3.3.ipynb` remains the current research <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-randomwalkhan-short-term-reversal-strategy",
+    "license": "NOASSERTION",
+    "charCount": 337
+  },
+  {
+    "id": "dat_09a32f41c2a9_my7dt6cs",
+    "createdAt": "2026-12-28T14:37:49.036Z",
+    "updatedAt": "2026-12-28T14:37:49.036Z",
+    "hash": "a66d77e12b2611afc1961a62185fc93d8c94a4bdea6cd178f945d304ed659cc9",
+    "text": "<|user|> Jelaskan konsep Short-Term-Reversal-Strategy (python) <|assistant|> notebook for short-term reversal analysis and option profitability confidence estimation; `3.5` is the current execution/filtering version. `Reversal3.3.ipynb` 仍是当前研究型 notebook，用于短期反转研究和期权盈利概率评估；`3.5` 是当前执行层和过滤器版本。 Strategy Summary | 策略总结 This repository <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-randomwalkhan-short-term-reversal-strategy",
+    "license": "NOASSERTION",
+    "charCount": 339
+  },
+  {
+    "id": "dat_c69264f03618_my7dt6mx",
+    "createdAt": "2026-12-28T14:37:49.401Z",
+    "updatedAt": "2026-12-28T14:37:49.401Z",
+    "hash": "38cd809e1e20b00d71d3adaa9a895d9904bfbb4aacdf8ce7dc6b5a55c2f8b891",
+    "text": "<|user|> Jelaskan konsep Short-Term-Reversal-Strategy (python) <|assistant|> studies a short-term reversal call-buying setup built around large intraday drawdowns, historical recovery probability, and staged optimization. The current official version is `Reversal 3.5`. 本仓库研究的是一套基于“日内大跌后短期反转”的 call 策略，通过历史反弹成功率和逐阶段优化来推进。目前官方版本是 <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-randomwalkhan-short-term-reversal-strategy",
+    "license": "NOASSERTION",
+    "charCount": 336
+  },
+  {
+    "id": "dat_fbaf5400236c_my7dt6tq",
+    "createdAt": "2026-12-28T14:37:49.646Z",
+    "updatedAt": "2026-12-28T14:37:49.647Z",
+    "hash": "c6c63f26048cd9454989517e08d8b482f1b4b1b29611635ccd8e3d74976b4367",
+    "text": "<|user|> Jelaskan konsep Short-Term-Reversal-Strategy (python) <|assistant|> `Reversal 3.5`。 - Official universe: `qqq_plus_leverage_etfs = qqq_only_filtered + SOXL + UPRO + DRAM` - Official filters: `60d` lookback, `matched_signals >= 10`, `minimum current drop > 0.5%`, a non-ETF `trailing P/E 0.5%`、以及 `SOXL + UPRO` 这套基础路径；Reversal <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-randomwalkhan-short-term-reversal-strategy",
+    "license": "NOASSERTION",
+    "charCount": 342
+  },
+  {
+    "id": "dat_f4bb5d0f10e9_my7dt704",
+    "createdAt": "2026-12-28T14:37:49.876Z",
+    "updatedAt": "2026-12-28T14:37:49.876Z",
+    "hash": "0f1763b23d8e87907ecdd9e31d57ee4a0ed74a532ead13cbd0cf1e81b2048e7d",
+    "text": "<|user|> Jelaskan konsep Short-Term-Reversal-Strategy (python) <|assistant|> 3.5 进一步把 memory ETF `DRAM` 加入候选池观察。 4. Add regime awareness and execution controls. 再往后，我开始研究 regime filter、holiday handling、option-liquidity gating，以及如何把整个流程接成 no-lookahead 的 live paper runner，并持续把结果写回 GitHub dashboard。 5. Add a timing overlay instead of <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-randomwalkhan-short-term-reversal-strategy",
+    "license": "NOASSERTION",
+    "charCount": 340
   }
 ]
