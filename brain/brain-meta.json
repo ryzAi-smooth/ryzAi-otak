@@ -1,8 +1,8 @@
 {
   "model": "ryzAi Smooth",
   "version": "v1.0",
-  "step": 85076,
+  "step": 85131,
   "paramCount": 116905,
-  "syncedAt": "2026-12-28T10:52:40.395Z",
+  "syncedAt": "2026-12-28T10:53:44.329Z",
   "externalLlmUsed": false
 }
