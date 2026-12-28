@@ -42846,5 +42846,83 @@
     "source": "gh-auto-codenameone-codenameone",
     "license": "NOASSERTION",
     "charCount": 319
+  },
+  {
+    "id": "dat_8fc4989dd8d7_my75flgw",
+    "createdAt": "2026-12-28T10:43:18.512Z",
+    "updatedAt": "2026-12-28T10:43:18.512Z",
+    "hash": "4fd3919974f7641a4156559e644d225e9a11b00133bac14b5aeaa3bf8ff58bdb",
+    "text": "<|user|> Jelaskan konsep rustyard (rest-api) <|assistant|> Rustyard The app store for software written in Rust. Find, install and update Rust alternatives to the programs you already use. &nbsp; &nbsp; English · Deutsch · Español · हिन्दी · Português (Brasil) · Русский · 简体中文 **Rustyard** is a free, open-source app <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-rustyardorg-rustyard",
+    "license": "MIT",
+    "charCount": 324
+  },
+  {
+    "id": "dat_25866436c609_my75flrw",
+    "createdAt": "2026-12-28T10:43:18.908Z",
+    "updatedAt": "2026-12-28T10:43:18.908Z",
+    "hash": "16135bab8114266d3bd9a7b1daf836b8743be303c8798a60bffcd7ac3479e249",
+    "text": "<|user|> Jelaskan konsep rustyard (rest-api) <|assistant|> store and package manager for applications written in Rust. Type the name of a program you already use, such as VS Code, grep or TeamViewer, and Rustyard shows the Rust alternatives (Zed, ripgrep, RustDesk), how closely each one replaces it, and what it can't <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-rustyardorg-rustyard",
+    "license": "MIT",
+    "charCount": 326
+  },
+  {
+    "id": "dat_2179306b954d_my75fm67",
+    "createdAt": "2026-12-28T10:43:19.423Z",
+    "updatedAt": "2026-12-28T10:43:19.424Z",
+    "hash": "ee7aedeb45ff10890452e7ca1255f95c19ba40ec410b72d50adcc83c8607d6cb",
+    "text": "<|user|> Jelaskan konsep rustyard (rest-api) <|assistant|> do yet. One click installs it on Windows, macOS or Linux, checked against its published checksum. Think of it as an open-source alternative to the Mac App Store, Microsoft Store or Setapp, for software written in Rust. There's a Rust alternative for that Zed <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-rustyardorg-rustyard",
+    "license": "MIT",
+    "charCount": 325
+  },
+  {
+    "id": "dat_566164cbfbf2_my75fmbt",
+    "createdAt": "2026-12-28T10:43:19.625Z",
+    "updatedAt": "2026-12-28T10:43:19.625Z",
+    "hash": "487b7336b2bd7bf4cc4baefea95c20c5a2d6e60aff389792502c3d8e7658b854",
+    "text": "<|user|> Jelaskan konsep rustyard (rest-api) <|assistant|> for VS Code RustDesk for TeamViewer uv for pip Typst for LaTeX Zellij for tmux Helix for Vim Alacritty for iTerm2 eza for ls See every program with a Rust alternative → Why Rustyard Search by what you use Type vscode , grep or postman . Each match says whether <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-rustyardorg-rustyard",
+    "license": "MIT",
+    "charCount": 327
+  },
+  {
+    "id": "dat_98db5b6f629d_my75fmue",
+    "createdAt": "2026-12-28T10:43:20.294Z",
+    "updatedAt": "2026-12-28T10:43:20.294Z",
+    "hash": "b16fae4be56e9d722d7b3f4cee7410414443822cde64b8b08f3c8814baf8a358",
+    "text": "<|user|> Jelaskan konsep rustyard (rest-api) <|assistant|> it is a drop-in or similar, and what it can't do yet. Verified installs Every download is checked against a checksum, installed into your user account and removed cleanly. Each release is test-installed on Windows, macOS and Linux. Oxidize your computer Finds <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-rustyardorg-rustyard",
+    "license": "MIT",
+    "charCount": 326
+  },
+  {
+    "id": "dat_e2f32f967da9_my75fnfc",
+    "createdAt": "2026-12-28T10:43:21.048Z",
+    "updatedAt": "2026-12-28T10:43:21.048Z",
+    "hash": "34b970f6532e27ed1af294065c7543b0eaa8166cbeadee1f70a64330789bcc12",
+    "text": "<|user|> Jelaskan konsep rustyard (rest-api) <|assistant|> programs you already have that a Rust app can replace, and can make ls open eza. One native program No Electron, no browser engine. The GUI draws with the GPU, and the CLI does everything the app does. Private by default No account, no telemetry, no background <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-rustyardorg-rustyard",
+    "license": "MIT",
+    "charCount": 327
   }
 ]
