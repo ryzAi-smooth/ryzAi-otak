@@ -84407,5 +84407,83 @@
     "source": "gh-auto-laolaoshiren-ai-hot",
     "license": "MIT",
     "charCount": 273
+  },
+  {
+    "id": "dat_4217a196d505_my7s78do",
+    "createdAt": "2026-12-28T21:20:39.468Z",
+    "updatedAt": "2026-12-28T21:20:39.468Z",
+    "hash": "567d779ad86b4fbd63dd368f5373d45afddfe98f9bcfa8ef3d4bc49b9cd63a8e",
+    "text": "<|user|> Jelaskan konsep Cataly (ai-agent) <|assistant|> Cataly Say it once in chat. Your own OMP does it on your machine. Anything risky waits for your word. Cataly is one small program that puts your own OMP on Discord: say it once, it runs on your machine, and anything risky waits for your word. Telegram and <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-vntrevx-cataly",
+    "license": "MIT",
+    "charCount": 320
+  },
+  {
+    "id": "dat_18768f037837_my7s78jc",
+    "createdAt": "2026-12-28T21:20:39.672Z",
+    "updatedAt": "2026-12-28T21:20:39.672Z",
+    "hash": "6c260392e1c17a24722a2d0ce0c3e2e8c76c4be83e1aac79164157b097fea41f",
+    "text": "<|user|> Jelaskan konsep Cataly (ai-agent) <|assistant|> Slack work too. Website · Get started · How it works · Everyday use · Help English · 한국어 What you get - **Approval and question cards.** When OMP asks for permission, a card with buttons appears in Discord. Pick an option or reply directly to a question card <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-vntrevx-cataly",
+    "license": "MIT",
+    "charCount": 323
+  },
+  {
+    "id": "dat_e25e78056229_my7s78nq",
+    "createdAt": "2026-12-28T21:20:39.830Z",
+    "updatedAt": "2026-12-28T21:20:39.830Z",
+    "hash": "584c6aa6e8dcdfaa16b6cd3d9526146378e8b8d7e1ae764b58bbef00ffc81169",
+    "text": "<|user|> Jelaskan konsep Cataly (ai-agent) <|assistant|> for free text. Other requests and attachments stay separate. Only your presses and replies count. - **A live panel in `#cataly-ops`.** One message that keeps itself current: host load, running sessions, provider usage and the state of your jobs. Choose <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-vntrevx-cataly",
+    "license": "MIT",
+    "charCount": 317
+  },
+  {
+    "id": "dat_0efd7bebc495_my7s78yl",
+    "createdAt": "2026-12-28T21:20:40.221Z",
+    "updatedAt": "2026-12-28T21:20:40.221Z",
+    "hash": "bed13db9fe8511972e25a96f892d4da207e07087b152829e6a6216d6d3b6f5f6",
+    "text": "<|user|> Jelaskan konsep Cataly (ai-agent) <|assistant|> **Assignments** or tell Cataly “Have Opus handle the Development category.” Cataly opens a session for its watched channels. Ask who's assigned or say “Unassign Development” to switch back. - **Voice calls.** Talk to Cataly in a Discord voice channel, with a <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-vntrevx-cataly",
+    "license": "MIT",
+    "charCount": 323
+  },
+  {
+    "id": "dat_0e0c37f258b5_my7s795c",
+    "createdAt": "2026-12-28T21:20:40.464Z",
+    "updatedAt": "2026-12-28T21:20:40.464Z",
+    "hash": "865cb1f7822c89b4de403d7d1822db9d77a7967fd1e086e1d958f5acfdc8dfa5",
+    "text": "<|user|> Jelaskan konsep Cataly (ai-agent) <|assistant|> daily time and cost cap. - **Other PCs over SSH.** Run work on another machine you own, pinned by its host key; it waits while the machine is offline and picks up when it is back. - **Your own jobs.** GitHub repositories and pull requests, provider quotas, <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-vntrevx-cataly",
+    "license": "MIT",
+    "charCount": 321
+  },
+  {
+    "id": "dat_f31586d9773f_my7s79co",
+    "createdAt": "2026-12-28T21:20:40.728Z",
+    "updatedAt": "2026-12-28T21:20:40.728Z",
+    "hash": "a621f10b08f65d6c27a2e3a49402dbd4e5f62182eb76e07f49f11b2cdfa8f48e",
+    "text": "<|user|> Jelaskan konsep Cataly (ai-agent) <|assistant|> home backups, new mail from a command, and health checks, each posting only what is worth knowing. - **One signed program.** A single binary, checked against its signature on install, that updates itself in order and rolls back when the new version does not <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-vntrevx-cataly",
+    "license": "MIT",
+    "charCount": 322
   }
 ]
