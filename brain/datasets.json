@@ -52115,5 +52115,83 @@
     "source": "gh-auto-hatice-smirnov-universal-audio-manley-vox-box",
     "license": "NOASSERTION",
     "charCount": 343
+  },
+  {
+    "id": "dat_809f833c402e_my79lfid",
+    "createdAt": "2026-12-28T12:39:49.189Z",
+    "updatedAt": "2026-12-28T12:39:49.189Z",
+    "hash": "d2d9e0b8479d1b667a6e1617db90e9fe75b4d5f16dff7547a137fc0ac7244a46",
+    "text": "<|user|> Jelaskan konsep coolify (nodejs) <|assistant|> What is Coolify? Coolify is an open-source, self-hostable platform for deploying **any application, database, or service** on your own servers. It is an alternative to Heroku, Netlify, and Vercel. It gives you the experience of a managed cloud platform while <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-coollabsio-coolify",
+    "license": "Apache-2.0",
+    "charCount": 322
+  },
+  {
+    "id": "dat_b8255ae767ff_my79lfmh",
+    "createdAt": "2026-12-28T12:39:49.337Z",
+    "updatedAt": "2026-12-28T12:39:49.337Z",
+    "hash": "575f0f828ce594f6861a2cd195ff9e8e35b54ea20e3d5209df9ef160a39e9568",
+    "text": "<|user|> Jelaskan konsep coolify (nodejs) <|assistant|> running on infrastructure you control. This could be a VPS, a bare-metal server, a Raspberry Pi, or even an old laptop running Linux. You only need an SSH connection. Your configurations stay on your servers. If you stop using Coolify, your running resources <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-coollabsio-coolify",
+    "license": "Apache-2.0",
+    "charCount": 322
+  },
+  {
+    "id": "dat_c8a5fe023191_my79lfr7",
+    "createdAt": "2026-12-28T12:39:49.507Z",
+    "updatedAt": "2026-12-28T12:39:49.508Z",
+    "hash": "1cc40a44c34b4ba2992f97ff3f5839824bafcbbb51043a933d5725090d64ddc3",
+    "text": "<|user|> Jelaskan konsep coolify (nodejs) <|assistant|> continue to work and remain manageable. Coolify is fully free and open source, as described in our philosophy, with an optional managed service, Coolify Cloud. **Nothing is locked behind a paywall.** Screenshots Dashboard: projects and servers at a glance <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-coollabsio-coolify",
+    "license": "Apache-2.0",
+    "charCount": 319
+  },
+  {
+    "id": "dat_773591f84b13_my79lfy3",
+    "createdAt": "2026-12-28T12:39:49.755Z",
+    "updatedAt": "2026-12-28T12:39:49.755Z",
+    "hash": "807973ab85b7748ee7e5c4470b8d9b0d14111b09b577ade14515b37f28277840",
+    "text": "<|user|> Jelaskan konsep coolify (nodejs) <|assistant|> Application configuration: deploy and configure any application Domains: custom domains with automatic HTTPS Server metrics: real-time CPU and memory monitoring Notifications: alerts via Discord, Telegram, Slack, and more Key features | Area | Highlights | <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-coollabsio-coolify",
+    "license": "Apache-2.0",
+    "charCount": 320
+  },
+  {
+    "id": "dat_406391e1dbb7_my79lgae",
+    "createdAt": "2026-12-28T12:39:50.198Z",
+    "updatedAt": "2026-12-28T12:39:50.198Z",
+    "hash": "737b7b411bcb8a370632cf07b547767f9631cefed2bce2198e274f3b2ffb5049",
+    "text": "<|user|> Jelaskan konsep coolify (nodejs) <|assistant|> :--- | | **Deploy** | Any stack from GitHub, GitLab, Bitbucket, Gitea or a Docker image, via Railpack, Dockerfile or Compose, with auto-deploy, PR previews, webhooks, rolling updates & rollbacks | | **Databases & services** | Deploy Postgres, MongoDB, Redis & <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-coollabsio-coolify",
+    "license": "Apache-2.0",
+    "charCount": 323
+  },
+  {
+    "id": "dat_a8cfa9a7a6dd_my79lgcs",
+    "createdAt": "2026-12-28T12:39:50.284Z",
+    "updatedAt": "2026-12-28T12:39:50.284Z",
+    "hash": "1c222680856ecaafee2b64ae6014868e656554a8192ca38813ee7d3c09be9205",
+    "text": "<|user|> Jelaskan konsep coolify (nodejs) <|assistant|> more, plus 360+ one-click services | | **Networking** | Reverse proxy with automatic HTTPS, custom domains & isolated Docker networks | | **Servers** | Manage unlimited servers over SSH, or provision new ones from hosting providers | | **Monitor** | Real-time <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-coollabsio-coolify",
+    "license": "Apache-2.0",
+    "charCount": 323
   }
 ]
