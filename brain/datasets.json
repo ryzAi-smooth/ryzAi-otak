@@ -64387,5 +64387,83 @@
     "source": "gh-auto-spree-storefront",
     "license": "MIT",
     "charCount": 329
+  },
+  {
+    "id": "dat_1610a8829d13_my7fvxv3",
+    "createdAt": "2026-12-28T15:35:57.231Z",
+    "updatedAt": "2026-12-28T15:35:57.231Z",
+    "hash": "bef711216919709b2deeee5f5c2d74e21a9f241eb92244d16bae254a2398a0ea",
+    "text": "<|user|> Jelaskan konsep Wow (kotlin) <|assistant|> Wow Domain Model as a Service Write your Kotlin domain model once. Get event-sourced HTTP APIs, PostgreSQL or MongoDB persistence, typed TypeScript clients, interactive data workbenches, and safe AI tools — with zero drift. Documentation &middot; 中文文档 &middot; <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-ahoo-wang-wow",
+    "license": "Apache-2.0",
+    "charCount": 320
+  },
+  {
+    "id": "dat_e1f1021fe4c2_my7fvy4a",
+    "createdAt": "2026-12-28T15:35:57.562Z",
+    "updatedAt": "2026-12-28T15:35:57.562Z",
+    "hash": "b510709a4e82654c687ff8a527491f2f9cb88e04d80c8a4c479c031676125452",
+    "text": "<|user|> Jelaskan konsep Wow (kotlin) <|assistant|> 简体中文 &middot; Live View Engine (Storybook) &middot; Quickstart > **Wow 10.0 is in pre-release on `main`.** The stable 9.x line lives on `v9` (migration guide). --- Why teams choose Wow Building a production service usually means maintaining six parallel layers <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-ahoo-wang-wow",
+    "license": "Apache-2.0",
+    "charCount": 320
+  },
+  {
+    "id": "dat_0bd8a4dd908a_my7fvyao",
+    "createdAt": "2026-12-28T15:35:57.792Z",
+    "updatedAt": "2026-12-28T15:35:57.792Z",
+    "hash": "17e4c3648955ea3f1157f9b01a18213be69af87d9bee10fa627c8660e75efd59",
+    "text": "<|user|> Jelaskan konsep Wow (kotlin) <|assistant|> that constantly drift apart. Wow derives them from one compile-time domain model: | Pain in a typical stack | How Wow eliminates it | --- | | **Controllers, DTOs, mappers & OpenAPI boilerplate** | KSP compiles aggregates into a single **Manifest** that drives <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-ahoo-wang-wow",
+    "license": "Apache-2.0",
+    "charCount": 319
+  },
+  {
+    "id": "dat_3352709fa699_my7fvyob",
+    "createdAt": "2026-12-28T15:35:58.283Z",
+    "updatedAt": "2026-12-28T15:35:58.283Z",
+    "hash": "08e828ed88e5247b8694f0c4e14863d067278f1876f21d79f0ff7919c8f0983a",
+    "text": "<|user|> Jelaskan konsep Wow (kotlin) <|assistant|> HTTP routes, Jakarta validation, RFC 9457 errors, OpenAPI 3.1, and Helm/Dockerfile scaffolding. | | **Dual-write bugs & transactional outbox tables** | **The log is the bus.** One atomic append to PostgreSQL or MongoDB is the only write; snapshots, sagas, <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-ahoo-wang-wow",
+    "license": "Apache-2.0",
+    "charCount": 315
+  },
+  {
+    "id": "dat_db4ccd1e7174_my7fvywf",
+    "createdAt": "2026-12-28T15:35:58.575Z",
+    "updatedAt": "2026-12-28T15:35:58.575Z",
+    "hash": "25e8f7031282780c21705cb560bf1cb7f2d16fdf1ead074f44163055ce3393f1",
+    "text": "<|user|> Jelaskan konsep Wow (kotlin) <|assistant|> projections, Kafka streams, and ClickHouse follow checkpoints from it. | | **CQRS eventual-consistency & read-your-write lag** | Callers declare a **multi-hop `Wow-Wait` / `WaitPlan`** (including SSE progress across sagas and contexts) instead of polling or <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-ahoo-wang-wow",
+    "license": "Apache-2.0",
+    "charCount": 317
+  },
+  {
+    "id": "dat_5cfc3dc5db83_my7fvz4m",
+    "createdAt": "2026-12-28T15:35:58.870Z",
+    "updatedAt": "2026-12-28T15:35:58.870Z",
+    "hash": "26db556467f6f25d883396991c0889cd883eb23ef21583ada30ac0bc59ce6da0",
+    "text": "<|user|> Jelaskan konsep Wow (kotlin) <|assistant|> guessing when state is ready. | | **Frontend / backend contract drift** | `wow-generator` emits strongly typed TypeScript command, state, and query clients directly from the Manifest; `checkWowManifest` catches breaking changes in CI. | | **Separate BI stacks <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-ahoo-wang-wow",
+    "license": "Apache-2.0",
+    "charCount": 319
   }
 ]
