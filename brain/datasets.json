@@ -64621,5 +64621,83 @@
     "source": "gh-auto-zachisit-july-backtester",
     "license": "MIT",
     "charCount": 328
+  },
+  {
+    "id": "dat_7fe09235e897_my7fys7y",
+    "createdAt": "2026-12-28T15:38:09.886Z",
+    "updatedAt": "2026-12-28T15:38:09.886Z",
+    "hash": "15e491e5674dfd14a1514f9e8076504a006ed2b227fbacb3f17df8c7c89a7cdd",
+    "text": "<|user|> Jelaskan konsep adminkit (dashboard) <|assistant|> AdminKit AdminKit is a free & open-source HTML dashboard & admin template based on Bootstrap 5. Preview A professional admin and dashboard template based on Bootstrap 5, with dashboards, pages, forms, tables, charts and icons. Free and MIT-licensed. Open the <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-adminkit-adminkit",
+    "license": "MIT",
+    "charCount": 326
+  },
+  {
+    "id": "dat_39c605ec969a_my7fysel",
+    "createdAt": "2026-12-28T15:38:10.125Z",
+    "updatedAt": "2026-12-28T15:38:10.125Z",
+    "hash": "ca3983ce3a6d59be0ca15b023ffe46c42594bea8228d98170cd7a61a096ce4cf",
+    "text": "<|user|> Jelaskan konsep adminkit (dashboard) <|assistant|> demo. Features - **Dark mode:** light, dark and auto, built on Bootstrap's color modes. - **No jQuery:** AdminKit and every plugin it uses run on plain JavaScript. - **Accessible:** targets WCAG 2.2 AA in light and dark mode. - **Fully responsive:** the <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-adminkit-adminkit",
+    "license": "MIT",
+    "charCount": 321
+  },
+  {
+    "id": "dat_8caf77308262_my7fysnn",
+    "createdAt": "2026-12-28T15:38:10.451Z",
+    "updatedAt": "2026-12-28T15:38:10.451Z",
+    "hash": "fd04d7d31384f4556e4030695074f3ac4b2c8ba95dccb4f8260b745aa3cc9680",
+    "text": "<|user|> Jelaskan konsep adminkit (dashboard) <|assistant|> sidebar turns into an off-canvas sheet on small screens. - **Any framework:** plain HTML, CSS and JavaScript, with setup guides for React, Vue, Angular, Laravel and more. - **npm and CDN:** `@adminkit/core` ships TypeScript declarations and is safe to import <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-adminkit-adminkit",
+    "license": "MIT",
+    "charCount": 326
+  },
+  {
+    "id": "dat_1d8c690f0a16_my7fyt6n",
+    "createdAt": "2026-12-28T15:38:11.135Z",
+    "updatedAt": "2026-12-28T15:38:11.135Z",
+    "hash": "8b4c4546490c315e48d25e4127b6a46b82951f86f03e96d8685fad9f5e649396",
+    "text": "<|user|> Jelaskan konsep adminkit (dashboard) <|assistant|> during server-side rendering. - **Modern tooling:** Vite, Handlebars pages and Sass. AdminKit and AdminKit PRO Need more? AdminKit PRO adds more pages, dashboards and plugins, AI features and a settings panel. AdminKit | AdminKit PRO | ------------- | Pages | <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-adminkit-adminkit",
+    "license": "MIT",
+    "charCount": 327
+  },
+  {
+    "id": "dat_9e9579329ecc_my7fytgv",
+    "createdAt": "2026-12-28T15:38:11.503Z",
+    "updatedAt": "2026-12-28T15:38:11.503Z",
+    "hash": "fb4a4c1e4ca0e0ded4be53674fcbb5cd1f5ce452329f65da2875137ef0802f66",
+    "text": "<|user|> Jelaskan konsep adminkit (dashboard) <|assistant|> 20 | 53 | | Dashboards | 1 | 5 | | Plugins | 4 | 11 | | Icons | 2,212 | 4,178 | | Sidebar color schemes | 1 | 3 | | Dark mode | ✔ | ✔ | | AI features ✔ | | Settings panel ✔ | | Support | GitHub issues | Email | | License | MIT | Commercial | Quick start Clone <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-adminkit-adminkit",
+    "license": "MIT",
+    "charCount": 327
+  },
+  {
+    "id": "dat_7cb7ca2241f7_my7fytny",
+    "createdAt": "2026-12-28T15:38:11.758Z",
+    "updatedAt": "2026-12-28T15:38:11.758Z",
+    "hash": "8d2d1ba8461c979e679f9209a0e84606985bc3a0969f917bbfa822edc2dc4868",
+    "text": "<|user|> Jelaskan konsep adminkit (dashboard) <|assistant|> the repository and install the dependencies (Node.js 24): ```sh git clone https://github.com/adminkit/adminkit.git cd adminkit npm install ``` Start the development server on http://localhost:8080: ```sh npm start ``` Build the production files into `dist/`: <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-adminkit-adminkit",
+    "license": "MIT",
+    "charCount": 326
   }
 ]
