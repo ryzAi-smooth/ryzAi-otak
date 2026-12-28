@@ -79896,5 +79896,83 @@
     "source": "gh-auto-g-grbz-gharmonize",
     "license": "GPL-3.0",
     "charCount": 325
+  },
+  {
+    "id": "dat_bdd0575902fe_my7q8nr8",
+    "createdAt": "2026-12-28T20:25:46.820Z",
+    "updatedAt": "2026-12-28T20:25:46.820Z",
+    "hash": "f50f5a8aa90517278b435c1e4aa081b8bb69048b6ee48e54ca16f1c883087ed3",
+    "text": "<|user|> Jelaskan konsep ouroboros (ai-agent) <|assistant|> Ouroboros [ ][download-macos-arm64] [ ][download-windows-setup-x64] Ouroboros is an open-source, general-purpose AI agent whose identity, durable memory, and history continue across tasks and restarts. It works on external projects, coordinates a live swarm of <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-razzant-ouroboros",
+    "license": "MIT",
+    "charCount": 328
+  },
+  {
+    "id": "dat_31fe151434e3_my7q8obv",
+    "createdAt": "2026-12-28T20:25:47.563Z",
+    "updatedAt": "2026-12-28T20:25:47.563Z",
+    "hash": "5c0ce8988276919ab620d76fc4f81e520d9b4bb46d5b0f0805caf9123cbdc55a",
+    "text": "<|user|> Jelaskan konsep ouroboros (ai-agent) <|assistant|> specialist agents, and can rewrite the implementation it runs on, including its code, architecture, prompts, tools, and dependencies. Reflection can also change how it understands itself without severing that continuity. It runs as a native desktop app or <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-razzant-ouroboros",
+    "license": "MIT",
+    "charCount": 323
+  },
+  {
+    "id": "dat_4f183052e792_my7q8ojg",
+    "createdAt": "2026-12-28T20:25:47.836Z",
+    "updatedAt": "2026-12-28T20:25:47.836Z",
+    "hash": "77a7fbc57883bb07d64b22ccbef2a8831d3a5a52fd5b92e719c2a90a1bc22ee1",
+    "text": "<|user|> Jelaskan konsep ouroboros (ai-agent) <|assistant|> through a headless CLI. The runtime keeps its repository, durable memory, history, and interface on your machine, while model inference can use remote APIs you configure or a local GGUF model. Ouroboros sends no telemetry by default, and the official project <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-razzant-ouroboros",
+    "license": "MIT",
+    "charCount": 326
+  },
+  {
+    "id": "dat_fe23b5c51e1b_my7q8oqr",
+    "createdAt": "2026-12-28T20:25:48.099Z",
+    "updatedAt": "2026-12-28T20:25:48.099Z",
+    "hash": "d0476304dabd2d7a1a4534b186c522b621ed7e13ced8258dc8c5a7177716e02f",
+    "text": "<|user|> Jelaskan konsep ouroboros (ai-agent) <|assistant|> operates no usage or crash-report collection. A deployment can connect its own monitoring tools to its local records and choose what they receive; local history stays on the machine either way. Requests through ryzAi carry the app name, which ryzAi uses for <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-razzant-ouroboros",
+    "license": "MIT",
+    "charCount": 325
+  },
+  {
+    "id": "dat_981487e551f7_my7q8p3h",
+    "createdAt": "2026-12-28T20:25:48.557Z",
+    "updatedAt": "2026-12-28T20:25:48.557Z",
+    "hash": "d4bb1d1448ce1f9a83c0193efe8b88e6a828533607b45c1878a3998591d3a3c5",
+    "text": "<|user|> Jelaskan konsep ouroboros (ai-agent) <|assistant|> its public app statistics. > **Changing Ouroboros? Coding agents and people must read CONTRIBUTING.md before editing.** It defines the required project context, verification, and separate-agent review flow. Watch Ouroboros in 75 seconds · Original video (1080p <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-razzant-ouroboros",
+    "license": "MIT",
+    "charCount": 328
+  },
+  {
+    "id": "dat_edac745c6c8b_my7q8pdf",
+    "createdAt": "2026-12-28T20:25:48.915Z",
+    "updatedAt": "2026-12-28T20:25:48.915Z",
+    "hash": "f6d19548c459a60b81bd11a688ea3f8f7f494d15b14c36860741cc652ab7dca5",
+    "text": "<|user|> Jelaskan konsep ouroboros (ai-agent) <|assistant|> MP4, 35 MB) Download Ouroboros > **Just want to use Ouroboros? Click the download for your platform below. You do not need to clone this repository or install Python or uv.** Desktop downloads bundle CPython 3.12.15 and SQLite 3.53.1. In-app Update replaces <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-razzant-ouroboros",
+    "license": "MIT",
+    "charCount": 325
   }
 ]
