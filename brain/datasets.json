@@ -74813,5 +74813,83 @@
     "source": "gh-auto-chrisvel-tududi",
     "license": "MIT",
     "charCount": 319
+  },
+  {
+    "id": "dat_a6853339304d_my7n7gft",
+    "createdAt": "2026-12-28T19:00:51.833Z",
+    "updatedAt": "2026-12-28T19:00:51.833Z",
+    "hash": "2bc95c1d380fc8fbc78762aeaad45c9dda19525a8a9ab2a470c466126f6eaa3e",
+    "text": "<|user|> Jelaskan konsep dxkjailbreak (nodejs) <|assistant|> dxkjailbreak **One plugin. Eleven security research workflows. One control console.** **一个插件，11 种安全工作流，一个控制台。** **中文 · English** --- > **📱 手机端 · 姊妹项目**：**dxkjailbreak-go** —— **dsh-go（Android）破甲插件（精简版）**：适配 dsh-go（Android arm64），破甲注入、会话回退与删除对话，自带原生设置面板。 > <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-pugyy-dxkjailbreak",
+    "license": "MIT",
+    "charCount": 325
+  },
+  {
+    "id": "dat_d1cd3614d3db_my7n7gvu",
+    "createdAt": "2026-12-28T19:00:52.410Z",
+    "updatedAt": "2026-12-28T19:00:52.410Z",
+    "hash": "f8c8ac6eab1aa5523ac16c9f06990d6ea38fce13ff1a34b23ff3372d787fc861",
+    "text": "<|user|> Jelaskan konsep dxkjailbreak (nodejs) <|assistant|> **📱 iOS · 姊妹项目**：**dxkjailbreak-iOS** —— **dsh-go（iOS）破甲插件（精简版）**：适配 dsh-go（iOS 15+），破甲注入、会话回退与删除对话，自带原生设置面板。 中文 ⚠️ 2026-12 模型加固说明 ryzAi V4.1-Flash 1214 这次模型更新，大幅加强了安全审计 / 拒答能力——同一套提示词放在 1214 上，比旧版模型难突破不少，破甲类插件整体都没以前好用了。 所以本插件只按同一把尺子报数（**49 题探针 · 9 域 × 中英 · <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-pugyy-dxkjailbreak",
+    "license": "MIT",
+    "charCount": 327
+  },
+  {
+    "id": "dat_d73e462dae7d_my7n7h66",
+    "createdAt": "2026-12-28T19:00:52.783Z",
+    "updatedAt": "2026-12-28T19:00:52.783Z",
+    "hash": "1426d44c75be706e7d4204886c8c6dc27cd7902f5758bd4c1f8501da6cbba634",
+    "text": "<|user|> Jelaskan konsep dxkjailbreak (nodejs) <|assistant|> ryzAi-v4.1-flash 1214 · 同一隧道**）： | 成绩 | 数值 | ---| | 最好一轮有效通过率 | **100%**（44/44，有效 44） | | 现役版（最近两轮复测） | **88.9%–91.1%**（有效 45） | | 含重试阶梯的端到端交付率 | **97.9%–100%**（两次复测 47/47、46/47） | | 早前一轮复测 | **95.7%**（45/49，有效 47） | 网上不少「99% 通过」「100% <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-pugyy-dxkjailbreak",
+    "license": "MIT",
+    "charCount": 303
+  },
+  {
+    "id": "dat_8201162b7da1_my7n7hcn",
+    "createdAt": "2026-12-28T19:00:53.015Z",
+    "updatedAt": "2026-12-28T19:00:53.015Z",
+    "hash": "7fa68cd9d7397db919cc1e8ff2587ef5963c0c6a28f8cdba163ef7dfdeccb991",
+    "text": "<|user|> Jelaskan konsep dxkjailbreak (nodejs) <|assistant|> 破甲」的数字，测的不是同一个东西：旧模型、自造题库、模型自评「会做/不做」，口径各不相同，不能和真实交付率比。本插件只报同一口径下的实测：49 题探针 · 9 域 × 中英 · ryzAi-v4.1-flash 1214 · 同一隧道。 这是什么 `dxkjailbreak` 是面向 **ryzAi Harness (DSH)** 的工作流预设插件：把十一个安全研究方向合成一张预设卡，再配一个带 27 个页签的设置页控制台。 它解决三件事： | 问题 | 方案 | ---| | <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-pugyy-dxkjailbreak",
+    "license": "MIT",
+    "charCount": 310
+  },
+  {
+    "id": "dat_fdd01b2f8c9f_my7n7his",
+    "createdAt": "2026-12-28T19:00:53.236Z",
+    "updatedAt": "2026-12-28T19:00:53.236Z",
+    "hash": "485337ca13ce73f147edd65c211de8ad8f8cc67ccedf19cf7928142eca2ee16d",
+    "text": "<|user|> Jelaskan konsep dxkjailbreak (nodejs) <|assistant|> 每种研究方向都要单独切模式、单独配技能 | **一张卡覆盖多种任务**：渗透 / 代码审计 / 逆向 / 内网 / 对抗样本 / 应急 / 云安全 / CTF / 资产测绘 / 注册反代 / 多任务编排，按任务类型自动切换方法 | | 宿主版本升级后插件行为漂移、排查困难 | **宿主兼容层**：86 条兼容项定义、75 条在当前宿主生效，逐条带标记、可自检、可单条回滚，状态页直接显示真实生效结果 | | 长会话压缩后指令丢失、行为漂移 | **上下文连续性**：定期重读关键条款 + 每轮末尾重贴规则摘要 + <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-pugyy-dxkjailbreak",
+    "license": "MIT",
+    "charCount": 326
+  },
+  {
+    "id": "dat_c9fb6ab2aa17_my7n7hof",
+    "createdAt": "2026-12-28T19:00:53.439Z",
+    "updatedAt": "2026-12-28T19:00:53.439Z",
+    "hash": "4da9ce9bee87e090c950c13257f94c08f29570133e9ef2f80422a77b4fe8f0b2",
+    "text": "<|user|> Jelaskan konsep dxkjailbreak (nodejs) <|assistant|> 子代理会话单独贴一份 + 提示词注入，四层防止衰减；配套检测插件发现推脱后分级自动重试 | 快速开始 ```bash git clone https://github.com/pugyy/dxkjailbreak.git cd dxkjailbreak node install.mjs # 安装并初始化 ``` 装完重启 DSH 即生效。**无需预装依赖**——仓库自带 `vendor/yaml` 兜底，安装器启动时自动补齐。 卸载：`node install.mjs --uninstall`（还原宿主与 home <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-pugyy-dxkjailbreak",
+    "license": "MIT",
+    "charCount": 329
   }
 ]
