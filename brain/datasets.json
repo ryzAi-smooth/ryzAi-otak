@@ -83315,5 +83315,83 @@
     "source": "gh-auto-johnpapa-shopathome",
     "license": "MIT",
     "charCount": 329
+  },
+  {
+    "id": "dat_ab878d8a30ff_my7rl1a0",
+    "createdAt": "2026-12-28T21:03:23.832Z",
+    "updatedAt": "2026-12-28T21:03:23.832Z",
+    "hash": "daf0dddf1dd176cc73e882f11d752ead8cca658c00e42b9695e97cdfd71275ce",
+    "text": "<|user|> Jelaskan konsep Nerdy-RMMScripts (bash) <|assistant|> Production-ready Windows and Linux scripts for **TacticalRMM** and any other RMM. Every script uses the same header, exit codes and environment-variable settings, and CI runs each one on real Windows and Linux runners. **Browse the searchable catalog →** **217 <|eos|>",
+    "split": "train",
+    "category": "bash",
+    "language": "en",
+    "source": "gh-auto-nerdy-technician-nerdy-rmmscripts",
+    "license": "MIT",
+    "charCount": 331
+  },
+  {
+    "id": "dat_3761713da330_my7rl1g1",
+    "createdAt": "2026-12-28T21:03:24.049Z",
+    "updatedAt": "2026-12-28T21:03:24.049Z",
+    "hash": "14d96001fecf67c2fcdd30f5904ab06176c7e7f3116ec3e97918b2281236b2e2",
+    "text": "<|user|> Jelaskan konsep Nerdy-RMMScripts (bash) <|assistant|> scripts** (99 Windows, 118 Linux) across 29 folders. Windows | Folder | Scripts | What's inside | --- | Batch | 14 | Classic batch scripts for common admin tasks. | | AV | 2 | Antivirus install and removal. | | Apps | 2 | Software inventory and generic <|eos|>",
+    "split": "train",
+    "category": "bash",
+    "language": "en",
+    "source": "gh-auto-nerdy-technician-nerdy-rmmscripts",
+    "license": "MIT",
+    "charCount": 323
+  },
+  {
+    "id": "dat_2c6d99381134_my7rl1ol",
+    "createdAt": "2026-12-28T21:03:24.358Z",
+    "updatedAt": "2026-12-28T21:03:24.358Z",
+    "hash": "421ecd7fa3e85c125f9f8eefcc501d27fb79916ae4f874d15f96dc83893a27fd",
+    "text": "<|user|> Jelaskan konsep Nerdy-RMMScripts (bash) <|assistant|> installers. | | Checks | 32 | Health, security and compliance checks with tiered exit codes. | | Collect | 6 | Inventory and diagnostic reports. | | Collector Scripts | 7 | Single-value scripts for RMM collector tasks and custom fields. | | Identity | 4 | <|eos|>",
+    "split": "train",
+    "category": "bash",
+    "language": "en",
+    "source": "gh-auto-nerdy-technician-nerdy-rmmscripts",
+    "license": "MIT",
+    "charCount": 326
+  },
+  {
+    "id": "dat_35cc2d29eb7e_my7rl1yn",
+    "createdAt": "2026-12-28T21:03:24.719Z",
+    "updatedAt": "2026-12-28T21:03:24.719Z",
+    "hash": "6f695a3ebfef35280fe2106a49ddc4dce8e09b823e568306d3fb0d52f14112f7",
+    "text": "<|user|> Jelaskan konsep Nerdy-RMMScripts (bash) <|assistant|> Entra ID, Intune, LAPS and BitLocker key-escrow checks. | | Maintain | 3 | Cleanup and housekeeping tasks. | | Network | 9 | Network diagnostics and configuration. | | Quick Fixes | 2 | One-shot remediations for common problems. | | Remediation | 5 | Fix <|eos|>",
+    "split": "train",
+    "category": "bash",
+    "language": "en",
+    "source": "gh-auto-nerdy-technician-nerdy-rmmscripts",
+    "license": "MIT",
+    "charCount": 325
+  },
+  {
+    "id": "dat_a01d3c369149_my7rl26o",
+    "createdAt": "2026-12-28T21:03:25.008Z",
+    "updatedAt": "2026-12-28T21:03:25.008Z",
+    "hash": "7d0ecbeb362ed0f03528f074f4e372fb877fdd8cc0db3babd5032b9aa60a8f96",
+    "text": "<|user|> Jelaskan konsep Nerdy-RMMScripts (bash) <|assistant|> scripts paired with the checks that detect each problem. | | Security | 4 | Apply and report Windows security settings. | | Settings | 4 | Change Windows settings. | | TRMM Agent | 1 | Tactical RMM agent information. | | Wazuh Agent | 4 | Wazuh agent install <|eos|>",
+    "split": "train",
+    "category": "bash",
+    "language": "en",
+    "source": "gh-auto-nerdy-technician-nerdy-rmmscripts",
+    "license": "MIT",
+    "charCount": 329
+  },
+  {
+    "id": "dat_07c6fa3866a6_my7rl2cf",
+    "createdAt": "2026-12-28T21:03:25.215Z",
+    "updatedAt": "2026-12-28T21:03:25.215Z",
+    "hash": "948599187de0134e4f60d9848b68f62396d47c49137a8541ca6fafa287ab3544",
+    "text": "<|user|> Jelaskan konsep Nerdy-RMMScripts (bash) <|assistant|> and configuration. | Linux | Folder | Scripts | What's inside | --- | Audit | 1 | Inventory and audit reports for hypervisors and hosts. | | Backup | 3 | Backup freshness and storage-health checks. | | Collector Tasks | 15 | Single-value scripts for RMM <|eos|>",
+    "split": "train",
+    "category": "bash",
+    "language": "en",
+    "source": "gh-auto-nerdy-technician-nerdy-rmmscripts",
+    "license": "MIT",
+    "charCount": 324
   }
 ]
