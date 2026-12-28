@@ -50048,5 +50048,44 @@
     "source": "gh-auto-el-12stu-relamind",
     "license": "MIT",
     "charCount": 305
+  },
+  {
+    "id": "dat_5174ed8b5243_my78y33e",
+    "createdAt": "2026-12-28T12:21:40.010Z",
+    "updatedAt": "2026-12-28T12:21:40.010Z",
+    "hash": "61c956dde80e48ec584fdda8c849251648de447d7fea1314ae092bb1717be04b",
+    "text": "<|user|> Jelaskan konsep jianhao-travel-planner (ai-agent) <|assistant|> 见好 · 旅行路书 **让 AI 把行程、预约和预算做成一份路书，出门后用手机离线查。** **试阅路书（下载后打开）** · 首次使用 · 安装包 · English 勾选出发清单 · 第 2 天怎么走 · 查 2,050 元明细 **在 GitHub 上**，点封面进入文件页，下载 `yunxi-3days.html`，用浏览器打开。手机点「目录」，电脑看左栏。云溪镇为虚构示例，三天行程和六张插画可离线查看，无需安装。 换成你的行程 按入门教程把完整的技能文件夹交给能联网、读写文件并运行 Python 的 AI <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-awangwang123-jianhao-travel-planner",
+    "license": "MIT",
+    "charCount": 341
+  },
+  {
+    "id": "dat_4c5f4f623f7e_my78y3ji",
+    "createdAt": "2026-12-28T12:21:40.590Z",
+    "updatedAt": "2026-12-28T12:21:40.590Z",
+    "hash": "67fa203c528bd307505f36694eb2e0d5a82e35a4cffd5cdfd22fea0f0b1d16d1",
+    "text": "<|user|> Jelaskan konsep jianhao-travel-planner (ai-agent) <|assistant|> 助手。填好日期后，试试这段话。 > 请用见好旅行路书规划一次南昌三日游。我和朋友两人从武汉出发，【出发日期】去，【返回日期】回。每人预算 1,500 元，含往返高铁和两晚住宿。想逛老街、吃赣菜、看江景，上午九点半以后开始逛。请标出需要预约的地方、最赶的一段和雨天备选。查不到的票价请标为未核实，有估算依据再单列说明。要导览图，不要每日照片，最后给我一份手机能离线打开的 HTML 路书。 出发前，翻这三处 | 先问自己 | 在路书里看什么 | --- | | 来得及吗 | <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-awangwang123-jianhao-travel-planner",
+    "license": "MIT",
+    "charCount": 317
+  },
+  {
+    "id": "dat_87c82d046853_my78y3kz",
+    "createdAt": "2026-12-28T12:21:40.643Z",
+    "updatedAt": "2026-12-28T12:21:40.643Z",
+    "hash": "2c2a5f0662bf2b385a85cae8109fc1bafb8e38fcf70a1ac7dfe8b94d42fb8151",
+    "text": "<|user|> Jelaskan konsep jianhao-travel-planner (ai-agent) <|assistant|> 对照每日行程和交通时间，留出换乘、寄存行李和入场的时间。 | | 要订票吗 | 查门票和预约方式，再看下雨或约不上时能换去哪儿。 | | 够不够花 | 看合计、人均和明细，分清已计入、待核实和自选花费。 | 导览图和每日照片可分别选择。两项都关，仍保留文字行程、目录与预算。已有路书要切换选项，请按教程重新生成。 保存到手机后可离线阅读，实时导航和购票仍需联网。出发前请核对订单、场馆公告和天气，分享前请移除个人信息。 版本 - **v1.22** 查看更新记录 · 下载稳定版 工具说明 · 制作计时 · 数据填写 · <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-awangwang123-jianhao-travel-planner",
+    "license": "MIT",
+    "charCount": 341
   }
 ]
