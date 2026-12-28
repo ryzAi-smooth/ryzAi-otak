@@ -66181,5 +66181,83 @@
     "source": "gh-auto-hypit-ai-hypit",
     "license": "NOASSERTION",
     "charCount": 320
+  },
+  {
+    "id": "dat_7937fbaf9c94_my7h6am0",
+    "createdAt": "2026-12-28T16:11:59.928Z",
+    "updatedAt": "2026-12-28T16:11:59.928Z",
+    "hash": "535822f9de9e7a90cf774aa506666ec9f30c42fb3c6c39f89127a0a641bc4777",
+    "text": "<|user|> Jelaskan konsep esbmc (kotlin) <|assistant|> The ESBMC model checker ESBMC (the Efficient SMT-based Context-Bounded Model Checker) is a mature, permissively licensed open-source context-bounded model checker that automatically detects or proves the absence of runtime errors in single- and multi-threaded <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-esbmc-esbmc",
+    "license": "NOASSERTION",
+    "charCount": 321
+  },
+  {
+    "id": "dat_1582372dbbe4_my7h6bfu",
+    "createdAt": "2026-12-28T16:12:01.002Z",
+    "updatedAt": "2026-12-28T16:12:01.002Z",
+    "hash": "7b70db7077c93163ffba44391ce29b422662c12f49a1452e09f11d5f02b08b48",
+    "text": "<|user|> Jelaskan konsep esbmc (kotlin) <|assistant|> C, C++, CUDA, CHERI, Kotlin, Python, Rust, and Solidity programs. It can automatically verify predefined safety properties (e.g., bounds check, pointer safety, overflow) and user-defined program assertions. ESBMC supports: - The Clang compiler as its <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-esbmc-esbmc",
+    "license": "NOASSERTION",
+    "charCount": 312
+  },
+  {
+    "id": "dat_ad75e86822b3_my7h6bua",
+    "createdAt": "2026-12-28T16:12:01.522Z",
+    "updatedAt": "2026-12-28T16:12:01.522Z",
+    "hash": "01f97c29bb97db156268180f36faa38f642ba23f7a20f946d3185ca7920cf04b",
+    "text": "<|user|> Jelaskan konsep esbmc (kotlin) <|assistant|> C/C++/CHERI/CUDA frontend; - The Soot framework via Jimple as its Java/Kotlin frontend; - The CPython 3.10 parser as its Python frontend; the first SMT-based bounded model checker for Python programs; - Implements the Solidity grammar production rules as its <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-esbmc-esbmc",
+    "license": "NOASSERTION",
+    "charCount": 320
+  },
+  {
+    "id": "dat_8ae5e5bc6df9_my7h6c9m",
+    "createdAt": "2026-12-28T16:12:02.074Z",
+    "updatedAt": "2026-12-28T16:12:02.074Z",
+    "hash": "519b03f169cccbb3759346694fb689021f6e6f2b592646d8b1701c95b843c8af",
+    "text": "<|user|> Jelaskan konsep esbmc (kotlin) <|assistant|> Solidity frontend; - The ESBMC-PLC frontend for verifying IEC 61131-3 Ladder Diagram programs for programmable logic controllers (PLCs); - Supports IEEE floating-point arithmetic for various SMT solvers. ESBMC implements state-of-the-art incremental BMC and <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-esbmc-esbmc",
+    "license": "NOASSERTION",
+    "charCount": 319
+  },
+  {
+    "id": "dat_45c61fe1b6f9_my7h6cn6",
+    "createdAt": "2026-12-28T16:12:02.562Z",
+    "updatedAt": "2026-12-28T16:12:02.562Z",
+    "hash": "417bd4b1fe4296ce655aae7afebe84f0b383da1c0a9f3dbc586d4ad7c4471247",
+    "text": "<|user|> Jelaskan konsep esbmc (kotlin) <|assistant|> *k*-induction proof-rule algorithms based on Satisfiability Modulo Theories (SMT) and Constraint Programming (CP) solvers. We provide background materials and publications to help you understand what ESBMC can offer. These are available online. For further <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-esbmc-esbmc",
+    "license": "NOASSERTION",
+    "charCount": 318
+  },
+  {
+    "id": "dat_842b91c2a8be_my7h6dag",
+    "createdAt": "2026-12-28T16:12:03.400Z",
+    "updatedAt": "2026-12-28T16:12:03.400Z",
+    "hash": "681d6fb31dad087ee824fcad8d3d9fa7b61edb8d49122a95c21d99147f98472f",
+    "text": "<|user|> Jelaskan konsep esbmc (kotlin) <|assistant|> information about our main components, check the ESBMC architecture. Our main website is esbmc.org. Using ESBMC in industry? If your organization uses ESBMC on real products or services, please tell us. Each report becomes evidence of ESBMC's impact for the UK <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-esbmc-esbmc",
+    "license": "NOASSERTION",
+    "charCount": 322
   }
 ]
