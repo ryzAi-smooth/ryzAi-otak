@@ -4041,5 +4041,83 @@
     "source": "gh-auto-rcourtman-pulse",
     "license": "MIT",
     "charCount": 320
+  },
+  {
+    "id": "dat_622cb4d2aed8_my6ss2fp",
+    "createdAt": "2026-12-28T04:49:05.365Z",
+    "updatedAt": "2026-12-28T04:49:05.365Z",
+    "hash": "612b8bccfd7530e5d1578e7c032ebd283c5950fe770e691279ab020142c211c3",
+    "text": "<|user|> Jelaskan konsep chatless (chatbot) <|assistant|> chatless 基于 Tauri 2.0 与 Next.js 的本地优先 AI 聊天客户端 English | 中文 --- 项目简介 chatless 是一个桌面 AI 聊天客户端，支持接入多种云端 AI 服务（ryzAi、ryzAi、ryzAi 等）或本地模型（Ollama、LM Studio）。数据完全存储在本地，支持文档解析与向量检索（RAG），并内置 agent 运行时与技能系统，让模型能自主处理文件、知识与轻量编码任务。 **主要特性：** - 多 AI 提供商支持 - 云端服务与本地模型 - <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-kamjin3086-chatless",
+    "license": "MIT",
+    "charCount": 322
+  },
+  {
+    "id": "dat_14ee80f7b9ba_my6ss2g7",
+    "createdAt": "2026-12-28T04:49:05.383Z",
+    "updatedAt": "2026-12-28T04:49:05.383Z",
+    "hash": "920297280e42c65a8294add9d939ee9cb9f1daa47a6f54427ca169c9a0b01867",
+    "text": "<|user|> Jelaskan konsep chatless (chatbot) <|assistant|> Agent 运行时 - 模型自主处理文件、知识与轻量编码任务 - 技能系统 - 以操作指南扩展模型能力；内置技能随应用更新，也可安装自己的技能 - 文档解析 - 支持 PDF、Word、Markdown 格式 - 图片分析 - 支持 Vision 模型进行图像理解 - 本地 RAG 知识库 - 向量检索提升回答准确性 - MCP 协议集成 - 扩展第三方工具能力 - Prompt 管理 - 快速复用常用提示词 - WebDAV 同步 - 多设备同步提示词、技能、提供商配置与设置（API 密钥除外） - 数据本地存储 <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-kamjin3086-chatless",
+    "license": "MIT",
+    "charCount": 326
+  },
+  {
+    "id": "dat_3d07d66ee455_my6ss6cd",
+    "createdAt": "2026-12-28T04:49:10.429Z",
+    "updatedAt": "2026-12-28T04:49:10.429Z",
+    "hash": "3ae7f3075586250d203a4a03bb17145da80a843d0ff8afa8ad7f4999a43469f1",
+    "text": "<|user|> Jelaskan konsep chatless (chatbot) <|assistant|> - 保护用户隐私 界面预览 更多功能演示请访问 完整文档 快速开始 下载安装 从 GitHub Releases 下载适合您系统的安装包： - **Windows** - `.exe` 或 `.msi` 安装包 - **macOS** - 根据处理器选择 `aarch64`（Apple Silicon）或 `x64`（Intel）版本 - **Linux** - `.deb`、`.rpm` 或 `.AppImage` 格式 - **Android** - `.apk`（预览版，arm64） > 详细安装步骤请参考 <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-kamjin3086-chatless",
+    "license": "MIT",
+    "charCount": 325
+  },
+  {
+    "id": "dat_30525eecef58_my6ss6g7",
+    "createdAt": "2026-12-28T04:49:10.567Z",
+    "updatedAt": "2026-12-28T04:49:10.567Z",
+    "hash": "0518c4f6fb8d8b0791fa83ac68c76567e37720f64a631f0316a83ccade5bdd68",
+    "text": "<|user|> Jelaskan konsep chatless (chatbot) <|assistant|> 安装指南 配置使用 1. 打开应用，进入设置页面 2. 添加 AI 提供商的 API 密钥 3. （可选）配置 Ollama 使用本地模型 4. 开始对话 WebDAV 同步 在 `设置 → 同步` 中配置 WebDAV： - 同步范围：提示词、技能、模型提供商与设置；API 密钥不参与同步，留在本机 - 远端目录结构：`{basePath}/ /data/{id}.json` 与同目录的 `metadata.json` - 删除策略：不直接删除远端文件；提示词与技能用 `deleted_at` <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-kamjin3086-chatless",
+    "license": "MIT",
+    "charCount": 316
+  },
+  {
+    "id": "dat_2085afcf8dfd_my6ss7wj",
+    "createdAt": "2026-12-28T04:49:12.451Z",
+    "updatedAt": "2026-12-28T04:49:12.451Z",
+    "hash": "9fc693325dee4b742602c030230c56f1cd6dd98c20167d34e7b03e62e1e444fa",
+    "text": "<|user|> Jelaskan konsep chatless (chatbot) <|assistant|> tombstone，提供商删除仅隐藏条目，设置不支持删除 > 完整使用说明请访问 使用文档 本地开发 ```bash 克隆仓库 git clone https://github.com/kamjin3086/chatless.git cd chatless 安装依赖 pnpm install 以开发模式启动桌面应用 pnpm tauri dev 构建应用 pnpm tauri build ``` **技术栈：** Tauri 2.0、Next.js 15、TypeScript、Rust、SQLite <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-kamjin3086-chatless",
+    "license": "MIT",
+    "charCount": 318
+  },
+  {
+    "id": "dat_b9a350f034a9_my6ss7x2",
+    "createdAt": "2026-12-28T04:49:12.470Z",
+    "updatedAt": "2026-12-28T04:49:12.470Z",
+    "hash": "6015c952588e7eeb67d9b7f785badf4846f6abc1d2595fba55534694eeafe297",
+    "text": "<|user|> Jelaskan konsep chatless (chatbot) <|assistant|> 开发环境要求与验证命令请查看 贡献指南。 功能文档 | 文档 | 链接 | --- | | 使用文档 | 查看文档 | | 快速开始 | 快速开始 | | 功能介绍 | 功能详情 | | 常见问题 | 常见问题与故障排查 | | 开发计划 | Roadmap | 常见问题 仓库内的常见问题与故障排查涵盖安装、提供商错误、本地模型和问题反馈。 **Q: Windows 下启动后立即退出/闪退？** 部分 Windows 环境需要安装 Microsoft Visual C++ 运行库。请下载并安装： - VC++ <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-kamjin3086-chatless",
+    "license": "MIT",
+    "charCount": 323
   }
 ]
