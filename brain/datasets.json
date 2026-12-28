@@ -52973,5 +52973,83 @@
     "source": "gh-auto-gogoymh-git-ontology-agent",
     "license": "MIT",
     "charCount": 329
+  },
+  {
+    "id": "dat_2cb1e0146782_my7a0crz",
+    "createdAt": "2026-12-28T12:51:25.487Z",
+    "updatedAt": "2026-12-28T12:51:25.487Z",
+    "hash": "a3d634308a63ed0018a908a7d22582a0a75824cd46942d3db766abc5fa36025f",
+    "text": "<|user|> Jelaskan konsep universal-audio-la-2a-classic (ffmpeg) <|assistant|> Universal Audio LA 2a Classic - Optical Tube Compressor Plugin on Windows 10/11 &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; ​ opto compressor, tube gain reduction, sidechain filtering, Windows audio plugin ​ ⚙️ Download and Install The user A mastering <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-moonio23-universal-audio-la-2a-classic",
+    "license": "NOASSERTION",
+    "charCount": 346
+  },
+  {
+    "id": "dat_95ac2e69a635_my7a0d3o",
+    "createdAt": "2026-12-28T12:51:25.908Z",
+    "updatedAt": "2026-12-28T12:51:25.908Z",
+    "hash": "1b0efc8b369ed06dcf2dc6486fcdb0bc093e60184f41286e0fcaa8da0f37d67f",
+    "text": "<|user|> Jelaskan konsep universal-audio-la-2a-classic (ffmpeg) <|assistant|> engineer who has spent six years mixing and cutting records in a small project studio, and who has leaned on the LA 2a Classic for the last three of those years, mostly on vocals, bass, and drum bus work. Opening question > Q: What does the LA 2a Classic <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-moonio23-universal-audio-la-2a-classic",
+    "license": "NOASSERTION",
+    "charCount": 340
+  },
+  {
+    "id": "dat_e79d472c92c7_my7a0daz",
+    "createdAt": "2026-12-28T12:51:26.171Z",
+    "updatedAt": "2026-12-28T12:51:26.171Z",
+    "hash": "f5d1b2e1c63e4d293b50bb4f48f9b7a4b95692a5cb8050cd0aad16acaa743de8",
+    "text": "<|user|> Jelaskan konsep universal-audio-la-2a-classic (ffmpeg) <|assistant|> actually do in your day to day? It sits on the vocal and bass inserts almost by default. I set the Peak Reduction knob until the meter shows a few dB of movement, then use the Gain knob to make up level. The opto-cell behaviour is slow and forgiving, so I can <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-moonio23-universal-audio-la-2a-classic",
+    "license": "NOASSERTION",
+    "charCount": 345
+  },
+  {
+    "id": "dat_993791eb6a84_my7a0df7",
+    "createdAt": "2026-12-28T12:51:26.323Z",
+    "updatedAt": "2026-12-28T12:51:26.323Z",
+    "hash": "097d3864913ba4442feef0060524231ad389735ff1f920d1c1eddba7a64a560a",
+    "text": "<|user|> Jelaskan konsep universal-audio-la-2a-classic (ffmpeg) <|assistant|> push it harder than a VCA without the mix sounding squashed. On the workflow > Q: How do you get a session started with it? I open the plugin as an insert and first check the sidechain filter. On a bus I usually roll the low end out of the detector so kick and <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-moonio23-universal-audio-la-2a-classic",
+    "license": "NOASSERTION",
+    "charCount": 346
+  },
+  {
+    "id": "dat_dfa14daa1065_my7a0dpn",
+    "createdAt": "2026-12-28T12:51:26.699Z",
+    "updatedAt": "2026-12-28T12:51:26.699Z",
+    "hash": "1d72eca0d9992c68517df53aac37d868e976333bee8ef73548e37911f2b401d8",
+    "text": "<|user|> Jelaskan konsep universal-audio-la-2a-classic (ffmpeg) <|assistant|> bass do not pump the whole mix. After that the controls are few enough that I am tracking within a couple of minutes. > Q: What happens in the middle of a session? I will A/B the tube amplifier modelling with the bypass to make sure I am hearing the <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-moonio23-universal-audio-la-2a-classic",
+    "license": "NOASSERTION",
+    "charCount": 335
+  },
+  {
+    "id": "dat_1e9c5327778b_my7a0e11",
+    "createdAt": "2026-12-28T12:51:27.109Z",
+    "updatedAt": "2026-12-28T12:51:27.109Z",
+    "hash": "2b689bf041e102e28989f97d7e60a7a9ef2ea6ded33af95781099f4c2a513055",
+    "text": "<|user|> Jelaskan konsep universal-audio-la-2a-classic (ffmpeg) <|assistant|> compression and not just the gain. If a vocal feels thick, I back off Peak Reduction slightly and let the opto-cell release do the work rather than reaching for an EQ. > Q: How do you finish and deliver? Before export I print a version with the plugin engaged <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-moonio23-universal-audio-la-2a-classic",
+    "license": "NOASSERTION",
+    "charCount": 345
   }
 ]
