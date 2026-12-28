@@ -85811,5 +85811,83 @@
     "source": "gh-auto-endava-cats",
     "license": "Apache-2.0",
     "charCount": 323
+  },
+  {
+    "id": "dat_03622eda9499_my7sz1lp",
+    "createdAt": "2026-12-28T21:42:17.053Z",
+    "updatedAt": "2026-12-28T21:42:17.053Z",
+    "hash": "9ce52914c61c76b34703ae776d8a212ba9625c4e499369265846bbc6abf7e1cf",
+    "text": "<|user|> Jelaskan konsep noodle (rest-api) <|assistant|> Noodle The repository is the workspace Open-source terminal REST client Write, send, inspect, and automate HTTP requests from readable files without leaving your terminal. Keep every collection versioned beside the code it exercises, ready for the TUI, CLI, <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-noodle-rest-noodle",
+    "license": "Apache-2.0",
+    "charCount": 322
+  },
+  {
+    "id": "dat_f0a0010ec9f6_my7sz1q9",
+    "createdAt": "2026-12-28T21:42:17.217Z",
+    "updatedAt": "2026-12-28T21:42:17.217Z",
+    "hash": "dd380ace0410e9c6d89458e827fbfe3e28c35c8ba9997406689860b25b05e472",
+    "text": "<|user|> Jelaskan konsep noodle (rest-api) <|assistant|> scripts, and coding agents. Get started · Website · Docs · Changelog · Security · Sponsor Install Install from Homebrew core: ```bash brew install noodle ``` Or use the standalone installer: ```bash curl -LsSf https://noodlerest.dev/install.sh | sh ``` <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-noodle-rest-noodle",
+    "license": "Apache-2.0",
+    "charCount": 317
+  },
+  {
+    "id": "dat_d2a2baed769c_my7sz1xw",
+    "createdAt": "2026-12-28T21:42:17.492Z",
+    "updatedAt": "2026-12-28T21:42:17.492Z",
+    "hash": "c1ce3a9d2280e553f4ac356db19c09658aa1fef64d6654dccf5591b53931ef82",
+    "text": "<|user|> Jelaskan konsep noodle (rest-api) <|assistant|> Prebuilt binaries support macOS and Linux (glibc) on arm64 and x86_64, plus Windows x64 in beta. See installation options for Homebrew and source builds. Run `noodle agent install` after a brew upgrade to refresh an installed skill. If you used <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-noodle-rest-noodle",
+    "license": "Apache-2.0",
+    "charCount": 309
+  },
+  {
+    "id": "dat_3f9bcb2931d9_my7sz22l",
+    "createdAt": "2026-12-28T21:42:17.661Z",
+    "updatedAt": "2026-12-28T21:42:17.661Z",
+    "hash": "3e67ac39680f7217c409b9a446ce210e0672912896d7ad50684a1b7b10d1e240",
+    "text": "<|user|> Jelaskan konsep noodle (rest-api) <|assistant|> `wilfredinni/noodle`, follow the tap migration instructions. Windows x64 (beta) Windows x64 binaries are included from v0.9.7. Install from PowerShell: ```powershell irm https://noodlerest.dev/install.ps1 | iex ``` The installer verifies the release checksum, <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-noodle-rest-noodle",
+    "license": "Apache-2.0",
+    "charCount": 324
+  },
+  {
+    "id": "dat_e6fb34b176d9_my7sz28x",
+    "createdAt": "2026-12-28T21:42:17.890Z",
+    "updatedAt": "2026-12-28T21:42:17.890Z",
+    "hash": "fece75a4215589a6950533bf25e949e79881d7ddbc0d206df1dca83892c766dd",
+    "text": "<|user|> Jelaskan konsep noodle (rest-api) <|assistant|> installs to `%LOCALAPPDATA%\\Programs\\Noodle\\noodle.exe`, and updates your user PATH. Windows executables are unsigned; browser downloads may trigger Windows trust prompts. Ordinary-account and interactive terminal testing remains pending. The v0.10.1 Defender <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-noodle-rest-noodle",
+    "license": "Apache-2.0",
+    "charCount": 324
+  },
+  {
+    "id": "dat_b1b6c6f89740_my7sz2ck",
+    "createdAt": "2026-12-28T21:42:18.020Z",
+    "updatedAt": "2026-12-28T21:42:18.020Z",
+    "hash": "a79fe86a8f13d83c66be08e6d4e631456556b86b0d691e6c5654713392cea651",
+    "text": "<|user|> Jelaskan konsep noodle (rest-api) <|assistant|> report remains unresolved; it is not a confirmed false positive or evidence about every later build. See the Windows support statement. For prerelease testing, manually dispatched CI runs provide a Windows beta ZIP containing `noodle.exe`, checksums, and build <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-noodle-rest-noodle",
+    "license": "Apache-2.0",
+    "charCount": 325
   }
 ]
