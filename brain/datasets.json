@@ -1324,5 +1324,83 @@
     "source": "ffmpeg-docs",
     "license": "LGPL/GPL Docs",
     "charCount": 335
+  },
+  {
+    "id": "dat_373a17705880_my6s843r",
+    "createdAt": "2026-12-28T04:33:34.407Z",
+    "updatedAt": "2026-12-28T04:33:34.407Z",
+    "hash": "0237f8483572aeb7572379abdebfab579c1ce6aafe9e1c303769ed723c2908e3",
+    "text": "<|user|> Jelaskan konsep Modern Web Build Tooling (GitHub) <|assistant|> Vite ⚡ > Next Generation Frontend Tooling - 💡 Instant Server Start - ⚡️ Lightning Fast HMR - 🛠️ Rich Features - 📦 Optimized Build - 🔩 Universal Plugin Interface - 🔑 Fully Typed APIs Vite (French word for \"quick\", pronounced `/viːt/`, like \"veet\") is a <|eos|>",
+    "split": "train",
+    "category": "html_css",
+    "language": "en",
+    "source": "gh-vite-readme",
+    "license": "MIT",
+    "charCount": 337
+  },
+  {
+    "id": "dat_3e523bb11a3d_my6s843u",
+    "createdAt": "2026-12-28T04:33:34.410Z",
+    "updatedAt": "2026-12-28T04:33:34.410Z",
+    "hash": "e1bcdef49df06de5b44966d2cc03755ee07f2190b061e2ec0e8ac5c9876db261",
+    "text": "<|user|> Jelaskan konsep Modern Web Build Tooling (GitHub) <|assistant|> build tool that aims to provide a faster and leaner development experience for modern web projects. It consists of two major parts: - A dev server that provides rich feature enhancements over native ES modules, for example extremely fast Hot Module Replacement <|eos|>",
+    "split": "train",
+    "category": "html_css",
+    "language": "en",
+    "source": "gh-vite-readme",
+    "license": "MIT",
+    "charCount": 341
+  },
+  {
+    "id": "dat_bc9a37e168bb_my6s843x",
+    "createdAt": "2026-12-28T04:33:34.413Z",
+    "updatedAt": "2026-12-28T04:33:34.413Z",
+    "hash": "415d6f24ccd4051258024feacc147226d6bfe4bfd56cd1fb31802dd4dc9e9d6d",
+    "text": "<|user|> Jelaskan konsep Modern Web Build Tooling (GitHub) <|assistant|> (HMR). - A build command that bundles your code with Rolldown, pre-configured to output highly optimized static assets for production. In addition, Vite is highly extensible via its Plugin API and JavaScript API with full typing support. Read the Docs to Learn <|eos|>",
+    "split": "train",
+    "category": "html_css",
+    "language": "en",
+    "source": "gh-vite-readme",
+    "license": "MIT",
+    "charCount": 341
+  },
+  {
+    "id": "dat_862f0faae236_my6s843z",
+    "createdAt": "2026-12-28T04:33:34.415Z",
+    "updatedAt": "2026-12-28T04:33:34.415Z",
+    "hash": "6d0d439d878023c5cb13454a5eb2e6972b048d59fd3960c207eb15bacd941eba",
+    "text": "<|user|> Jelaskan konsep Modern Web Build Tooling (GitHub) <|assistant|> More. Packages | Package | Version (click for changelogs) | :-------------------------------------------------------------------------------------------------------------------------------- | | vite | @vitejs/plugin-legacy | create-vite Contribution See <|eos|>",
+    "split": "train",
+    "category": "html_css",
+    "language": "en",
+    "source": "gh-vite-readme",
+    "license": "MIT",
+    "charCount": 334
+  },
+  {
+    "id": "dat_1a5c4ff92477_my6s850i",
+    "createdAt": "2026-12-28T04:33:35.586Z",
+    "updatedAt": "2026-12-28T04:33:35.586Z",
+    "hash": "2fa9c968d6d28e99f0d3171f9d3df2f575b44601bff186d863c4f2ca1c3b5347",
+    "text": "<|user|> Jelaskan konsep Utility-First CSS Patterns (GitHub) <|assistant|> A utility-first CSS framework for rapidly building custom user interfaces. --- Documentation For full documentation, visit tailwindcss.com. Community For help, discussion about best practices, or feature ideas: Discuss Tailwind CSS on GitHub Contributing If <|eos|>",
+    "split": "train",
+    "category": "html_css",
+    "language": "en",
+    "source": "gh-tailwind-readme",
+    "license": "MIT",
+    "charCount": 340
+  },
+  {
+    "id": "dat_da1b89db5bf1_my6s850k",
+    "createdAt": "2026-12-28T04:33:35.588Z",
+    "updatedAt": "2026-12-28T04:33:35.588Z",
+    "hash": "bc10ee1d1866ca1aed38c67886aeeb23e36b8b906c1ca16d80d5e97dd570c2fa",
+    "text": "<|user|> Jelaskan konsep Utility-First CSS Patterns (GitHub) <|assistant|> you're interested in contributing to Tailwind CSS, please read our contributing docs **before submitting a pull <|eos|>",
+    "split": "train",
+    "category": "html_css",
+    "language": "en",
+    "source": "gh-tailwind-readme",
+    "license": "MIT",
+    "charCount": 194
   }
 ]
