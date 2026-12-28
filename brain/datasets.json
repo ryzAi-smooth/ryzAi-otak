@@ -52193,5 +52193,83 @@
     "source": "gh-auto-coollabsio-coolify",
     "license": "Apache-2.0",
     "charCount": 323
+  },
+  {
+    "id": "dat_e1f934c46229_my79oh5e",
+    "createdAt": "2026-12-28T12:42:11.282Z",
+    "updatedAt": "2026-12-28T12:42:11.282Z",
+    "hash": "427566e796cc078b1b24f622ac4a66e2db1cdf202409fa6a46e7ee8aa95fe7dc",
+    "text": "<|user|> Jelaskan konsep LynxPrompt (prompt-engineering) <|assistant|> LynxPrompt is a self-hosted home for the files that steer your coding agents: skills, instructions such as `AGENTS.md`, agents and MCP configurations. You save them once, and `lynxp` installs them in every project for the agents that you use. Run it with <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-geiserx-lynxprompt",
+    "license": "AGPL-3.0",
+    "charCount": 333
+  },
+  {
+    "id": "dat_49c763d83c16_my79ohi2",
+    "createdAt": "2026-12-28T12:42:11.738Z",
+    "updatedAt": "2026-12-28T12:42:11.738Z",
+    "hash": "3ec24869e49399e9c1397fbf4a0985bc0b84e96a2b6d57bc3ba25cb81a37b77d",
+    "text": "<|user|> Jelaskan konsep LynxPrompt (prompt-engineering) <|assistant|> Docker Compose or Helm, or try the hosted instance at lynxprompt.com first. > Coming from 4.x? Version 5 is a new installation next to it. UPGRADING.md brings your data over. Features - **Whole folders.** A skill with its scripts and pictures is one item. <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-geiserx-lynxprompt",
+    "license": "AGPL-3.0",
+    "charCount": 334
+  },
+  {
+    "id": "dat_9cf477df962e_my79oicp",
+    "createdAt": "2026-12-28T12:42:12.841Z",
+    "updatedAt": "2026-12-28T12:42:12.841Z",
+    "hash": "8c722af2bc0ba7f1f0de64f1c10cc137705b2cbd937b93ada170f568662f6287",
+    "text": "<|user|> Jelaskan konsep LynxPrompt (prompt-engineering) <|assistant|> Every save makes a version, and you can compare and restore them. - **Installed where the agent reads.** `lynxp pull` knows where ryzAi, ryzAi, Cursor, asisten kode and many more look for their files. It never replaces a file that you changed, unless you say <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-geiserx-lynxprompt",
+    "license": "AGPL-3.0",
+    "charCount": 337
+  },
+  {
+    "id": "dat_0dfebda7c412_my79oiit",
+    "createdAt": "2026-12-28T12:42:13.061Z",
+    "updatedAt": "2026-12-28T12:42:13.061Z",
+    "hash": "5e42fe6a51a749f63da6d86b039e63d8fcc4264efad9506e6cbfa7cff5ead512",
+    "text": "<|user|> Jelaskan konsep LynxPrompt (prompt-engineering) <|assistant|> so. - **Shared on purpose.** A collection is private until you create a read link or publish it. Before you publish, a review shows its scripts, hooks, commands and hidden characters. - **Sealed.** Contents, paths and notes are encrypted before they go into <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-geiserx-lynxprompt",
+    "license": "AGPL-3.0",
+    "charCount": 336
+  },
+  {
+    "id": "dat_f92b2c2ac2f3_my79oir9",
+    "createdAt": "2026-12-28T12:42:13.365Z",
+    "updatedAt": "2026-12-28T12:42:13.365Z",
+    "hash": "ba034e7090f9c27b5096588a397c5a47e1c76a59b3f600694f32014e309cd673",
+    "text": "<|user|> Jelaskan konsep LynxPrompt (prompt-engineering) <|assistant|> the database. On your own server, you hold the key. On the hosted instance its operator holds it, and could read your files. - **Clients:** the `lynxp` CLI with an MCP server, a VS Code extension, a GitHub Action and a documented API. - **Easy to run:** one <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-geiserx-lynxprompt",
+    "license": "AGPL-3.0",
+    "charCount": 336
+  },
+  {
+    "id": "dat_fba6bd09d57a_my79oj19",
+    "createdAt": "2026-12-28T12:42:13.725Z",
+    "updatedAt": "2026-12-28T12:42:13.725Z",
+    "hash": "0a67228b88d20236534aacabf7c949621af8c0c1cb47883fec4eb04acbecd8ca",
+    "text": "<|user|> Jelaskan konsep LynxPrompt (prompt-engineering) <|assistant|> small container next to PostgreSQL, for amd64 and arm64. Sign-in by email link, GitHub or Google. Quick start You need Docker with Compose 2.24 or newer. ```sh mkdir -m 700 lynxprompt && cd lynxprompt && curl -fsSL -o compose.yml <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-geiserx-lynxprompt",
+    "license": "AGPL-3.0",
+    "charCount": 308
   }
 ]
