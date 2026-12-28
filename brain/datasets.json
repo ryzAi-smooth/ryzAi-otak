@@ -61813,5 +61813,83 @@
     "source": "gh-auto-lottiefiles-dotlottie-android",
     "license": "MIT",
     "charCount": 333
+  },
+  {
+    "id": "dat_344c85f01df3_my7e21dg",
+    "createdAt": "2026-12-28T14:44:42.484Z",
+    "updatedAt": "2026-12-28T14:44:42.484Z",
+    "hash": "1c45ea61a6f7849720531748e4230929ae6b8cd4deb801985d4f6b49c3f8d4bb",
+    "text": "<|user|> Jelaskan konsep Cyclauncher (kotlin) <|assistant|> Cyclauncher Cyclauncher is **not just yet another bicycle**. Built entirely with **Jetpack Compose**, it is designed from the ground up for comfortable one-handed navigation and instant app access. Daily workflows are streamlined through an ergonomic side <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-msbluesnow-cyclauncher",
+    "license": "GPL-3.0",
+    "charCount": 323
+  },
+  {
+    "id": "dat_0c4cd175b6e3_my7e21t1",
+    "createdAt": "2026-12-28T14:44:43.045Z",
+    "updatedAt": "2026-12-28T14:44:43.045Z",
+    "hash": "7a97f22d6b47ee46c7a0c59e7388c5a8cec3cc9bd24514057fcbc1def9b4c235",
+    "text": "<|user|> Jelaskan konsep Cyclauncher (kotlin) <|assistant|> alphabet grid, an alternative rectangular alphabet wheel with inertia physics, chromatic icon color search, interactive tag folders, adaptive Hue Angle Shift theming, and an expandable widget hub. > [!TIP] > **Cyclauncher v1.4.0 (Build 32)** lets you reverse <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-msbluesnow-cyclauncher",
+    "license": "GPL-3.0",
+    "charCount": 326
+  },
+  {
+    "id": "dat_cf997ba58132_my7e224u",
+    "createdAt": "2026-12-28T14:44:43.470Z",
+    "updatedAt": "2026-12-28T14:44:43.470Z",
+    "hash": "456bb977921df02349afc2c00617e000bafef5c12a3e288f28cc3e64969a896d",
+    "text": "<|user|> Jelaskan konsep Cyclauncher (kotlin) <|assistant|> the Highlights swipe and improves widget handling on Android 17. Download the signed APK or check the latest version on F-Droid. 📽️ Demo Showcases ✨ Key Features - **Ergonomic One-Handed Layout**: Complete interface mirroring for Left-Handed and Right-Handed <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-msbluesnow-cyclauncher",
+    "license": "GPL-3.0",
+    "charCount": 327
+  },
+  {
+    "id": "dat_337bfe98d846_my7e22j6",
+    "createdAt": "2026-12-28T14:44:43.986Z",
+    "updatedAt": "2026-12-28T14:44:43.986Z",
+    "hash": "6c66f1206b527decc03c2e817cf63cfae9e3e3cd97b788f5b086d1fbfe8c40b6",
+    "text": "<|user|> Jelaskan konsep Cyclauncher (kotlin) <|assistant|> use, placing all apps, controls, and search elements within natural thumb reach. - **Multi-Modal App Search**: Rapid app navigation via an ergonomic **Side Alphabet Grid** for instant one-handed scrubbing, an alternative **Rectangular Alphabet Wheel** (with <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-msbluesnow-cyclauncher",
+    "license": "GPL-3.0",
+    "charCount": 325
+  },
+  {
+    "id": "dat_3d31cceb0ddf_my7e22y7",
+    "createdAt": "2026-12-28T14:44:44.527Z",
+    "updatedAt": "2026-12-28T14:44:44.527Z",
+    "hash": "3997aa1e30acbaf82eab49b1b0afcc13e970ada30c1d589ef5079c335fc925c9",
+    "text": "<|user|> Jelaskan konsep Cyclauncher (kotlin) <|assistant|> inertia physics), a **Chromatic Color Search Palette** to filter apps by primary icon color (Red, Amber, Green, Blue, Purple, Rainbow, Monochrome), or instant **Text Search**. - **Tag Folder System & 2D Reordering**: Interactive tag folders with color accents, <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-msbluesnow-cyclauncher",
+    "license": "GPL-3.0",
+    "charCount": 328
+  },
+  {
+    "id": "dat_8e95e04bf7bc_my7e2367",
+    "createdAt": "2026-12-28T14:44:44.815Z",
+    "updatedAt": "2026-12-28T14:44:44.815Z",
+    "hash": "bf136a91e4365209e0e7b973f5599568dc7068ca698a76a73e74d852cc5835f2",
+    "text": "<|user|> Jelaskan konsep Cyclauncher (kotlin) <|assistant|> 2x2 live icon previews, proximity-aware popup menus, **2D drag-to-reorder** for both folder positions and apps within folders, and a sort dialog (by name / app count). Pin tag folders directly alongside favorite apps. - **Contextual & Pinned App Shortcuts**: <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-msbluesnow-cyclauncher",
+    "license": "GPL-3.0",
+    "charCount": 326
   }
 ]
