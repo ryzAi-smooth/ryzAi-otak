@@ -90387,5 +90387,83 @@
     "source": "gh-auto-microck-openvector",
     "license": "AGPL-3.0",
     "charCount": 324
+  },
+  {
+    "id": "dat_145e4a4a4eb0_my7vqul7",
+    "createdAt": "2026-12-28T22:59:53.563Z",
+    "updatedAt": "2026-12-28T22:59:53.563Z",
+    "hash": "4f1f8970144781ef26e4c59172afe6fb8aec6ce70461b823254d1e91dbc9a4bd",
+    "text": "<|user|> Jelaskan konsep noticias.dev (javascript) <|assistant|> noticias.dev Portada de noticias de programación e IA que se actualiza sola. Mezcla Hacker News, Lobsters, blogs oficiales y el contenido de midudev (vídeos, shorts, reels y posts) en un único ranking, donde lo de midu entra con ventaja. La portada y el RSS se <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-midudev-noticias-dev",
+    "license": "open-source",
+    "charCount": 333
+  },
+  {
+    "id": "dat_c304050dc36d_my7vqusu",
+    "createdAt": "2026-12-28T22:59:53.838Z",
+    "updatedAt": "2026-12-28T22:59:53.838Z",
+    "hash": "1081403850a99419fdfb59cf361ef5b2212fc01e1b74ddb987e7ef0d109e2096",
+    "text": "<|user|> Jelaskan konsep noticias.dev (javascript) <|assistant|> sirven desde Cloudflare Workers con Astro. Una tarea programada actualiza la edición en Workers KV cada 30 minutos. Si falla, se conserva la última edición válida. De dónde sale cada cosa | Sección | Fuente | Configuración | --- | Vídeos y shorts | Canales <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-midudev-noticias-dev",
+    "license": "open-source",
+    "charCount": 329
+  },
+  {
+    "id": "dat_f6c5ffe296c2_my7vqv0k",
+    "createdAt": "2026-12-28T22:59:54.116Z",
+    "updatedAt": "2026-12-28T22:59:54.116Z",
+    "hash": "454d98925ede0627deb97ca78c97bdb8975589dfdd46642f13c8d5f6611a6dc3",
+    "text": "<|user|> Jelaskan konsep noticias.dev (javascript) <|assistant|> `@midudev` y `@midulive` | `YOUTUBE_API_KEY` opcional. Sin ella se usa el RSS del canal y, si YouTube falla, su página pública. | | Reels | Instagram API de `@midu.dev` | `INSTAGRAM_ACCESS_TOKEN` (token de larga duración de cuenta profesional, caduca a los 60 <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-midudev-noticias-dev",
+    "license": "open-source",
+    "charCount": 332
+  },
+  {
+    "id": "dat_24529227d692_my7vqv9g",
+    "createdAt": "2026-12-28T22:59:54.436Z",
+    "updatedAt": "2026-12-28T22:59:54.436Z",
+    "hash": "24036f4cd4cc1d5ee72d35e43bfc35a8c9fc30f7d93d6e3ee2e509880fdb5824",
+    "text": "<|user|> Jelaskan konsep noticias.dev (javascript) <|assistant|> días). Sin él no hay reels. | | Posts | Bluesky `@midu.dev` (API pública) | Nada. | | Noticias | Hacker News, Lobsters y blogs oficiales (ryzAi, DeepMind, React, TypeScript, Node.js, GitHub, Chrome…) | Nada. | | Fichas de repos | ungh.cc (proxy cacheado de <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-midudev-noticias-dev",
+    "license": "open-source",
+    "charCount": 329
+  },
+  {
+    "id": "dat_6e904c13e5fc_my7vqvn7",
+    "createdAt": "2026-12-28T22:59:54.931Z",
+    "updatedAt": "2026-12-28T22:59:54.931Z",
+    "hash": "ba63427ce0d2935b0ce184b650873849ce0d9ee33a8ae24ba939aca1eeb36c0a",
+    "text": "<|user|> Jelaskan konsep noticias.dev (javascript) <|assistant|> GitHub) y el feed Atom de commits | Nada: no usa la API de GitHub, así que no hay límite de 60 peticiones por hora. | | Curación | Vercel AI Gateway (`ryzAi/ryzAi-haiku-5.5` por defecto) | Se activa con una clave explícita de AI Gateway. Puede generar costes. <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-midudev-noticias-dev",
+    "license": "open-source",
+    "charCount": 332
+  },
+  {
+    "id": "dat_b682e95755dc_my7vqvyp",
+    "createdAt": "2026-12-28T22:59:55.345Z",
+    "updatedAt": "2026-12-28T22:59:55.345Z",
+    "hash": "136a78a9bf7021562731a616c8960e48f4e79b50696fb4c016adf09b28e8eb75",
+    "text": "<|user|> Jelaskan konsep noticias.dev (javascript) <|assistant|> Sin estas opciones se usa la selección local. | Cómo se decide qué noticias salen 1. Se juntan las candidatas de las últimas 48 h (Hacker News y Lobsters) y 4 días (blogs), puntuadas por votos, peso de la fuente y antigüedad. 2. Se fusionan duplicados por URL <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-midudev-noticias-dev",
+    "license": "open-source",
+    "charCount": 332
   }
 ]
