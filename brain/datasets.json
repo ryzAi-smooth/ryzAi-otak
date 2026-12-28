@@ -56197,5 +56197,83 @@
     "source": "gh-auto-petrel-cn-prompt-generator",
     "license": "MIT",
     "charCount": 334
+  },
+  {
+    "id": "dat_35725230d786_my7bzxa5",
+    "createdAt": "2026-12-28T13:47:04.637Z",
+    "updatedAt": "2026-12-28T13:47:04.637Z",
+    "hash": "0e67ecb22f7227370e152ab2cc303d45ed081d8aa81e31f23e65be69e5ca1ce5",
+    "text": "<|user|> Jelaskan konsep crowdsec-web-ui (dashboard) <|assistant|> CrowdSec Web UI Investigate alerts, manage decisions, and track attack trends across one or more CrowdSec instances from a self-hosted web UI. Quick start · Configuration · Deployment · API · Development Features - **Dashboard and statistics** show attack <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-theduffman85-crowdsec-web-ui",
+    "license": "AGPL-3.0",
+    "charCount": 330
+  },
+  {
+    "id": "dat_c301294c6a49_my7bzyff",
+    "createdAt": "2026-12-28T13:47:06.123Z",
+    "updatedAt": "2026-12-28T13:47:06.123Z",
+    "hash": "3b7e526a3bf4ea75a795e918c50e386f244d6f317980afb0360213ffff4ef645",
+    "text": "<|user|> Jelaskan konsep crowdsec-web-ui (dashboard) <|assistant|> locations, active decisions, recurring IPs, and changes over time. - **IP Inspector** shows active decisions for a single IPv4 or IPv6 address, including matching networks, expiry times, linked alerts and live allowlist checks per instance. Open it from the <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-theduffman85-crowdsec-web-ui",
+    "license": "AGPL-3.0",
+    "charCount": 332
+  },
+  {
+    "id": "dat_76a33ec43d7d_my7bzz6e",
+    "createdAt": "2026-12-28T13:47:07.094Z",
+    "updatedAt": "2026-12-28T13:47:07.094Z",
+    "hash": "94f8f08a6d0f6b9ae637616999b24dbc7f436aad9498e9689c095a5749e0605b",
+    "text": "<|user|> Jelaskan konsep crowdsec-web-ui (dashboard) <|assistant|> sidebar or use the inspection icon next to an IP in Alerts or Decisions. - **Alerts and decisions** support saved searches, IP sessions, manual bans, allowlist checks, and CSV or JSON exports. - **Monitoring** includes Prometheus metrics and notifications <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-theduffman85-crowdsec-web-ui",
+    "license": "AGPL-3.0",
+    "charCount": 330
+  },
+  {
+    "id": "dat_7da029443465_my7bzzhm",
+    "createdAt": "2026-12-28T13:47:07.498Z",
+    "updatedAt": "2026-12-28T13:47:07.498Z",
+    "hash": "e3ec11ebd428d1e000420ee25f2c42e2c6f59cc57f565fd17831bab55c2177e3",
+    "text": "<|user|> Jelaskan konsep crowdsec-web-ui (dashboard) <|assistant|> through Apprise, Discord, Email, Gotify, MQTT, ntfy, Telegram, or webhooks. - **MQTT and Home Assistant** receive alert counts, active decisions, and top lists, with sensors that Home Assistant adds by itself. - **Telegram bot** lets users look up alerts and <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-theduffman85-crowdsec-web-ui",
+    "license": "AGPL-3.0",
+    "charCount": 333
+  },
+  {
+    "id": "dat_c5b80f0ea486_my7bzzxb",
+    "createdAt": "2026-12-28T13:47:08.063Z",
+    "updatedAt": "2026-12-28T13:47:08.063Z",
+    "hash": "1579ebce7c90b67a45236b5e4b3fd6b2c693445201410a50faba8b5d8bd16f24",
+    "text": "<|user|> Jelaskan konsep crowdsec-web-ui (dashboard) <|assistant|> decisions and, if you turn it on, ban or unban IPs with the rights of their account. - **Access control** includes local accounts, TOTP, passkeys, OIDC, and per-user instance restrictions. - **Personalization** includes 14 languages, light and dark themes, <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-theduffman85-crowdsec-web-ui",
+    "license": "AGPL-3.0",
+    "charCount": 331
+  },
+  {
+    "id": "dat_847c064efc42_my7c00c5",
+    "createdAt": "2026-12-28T13:47:08.597Z",
+    "updatedAt": "2026-12-28T13:47:08.597Z",
+    "hash": "ba959aeb8995dd55298c2e8ac045fa9bb2983a5dc6e3bfe3dd84b37d265e4a80",
+    "text": "<|user|> Jelaskan konsep crowdsec-web-ui (dashboard) <|assistant|> mobile layouts, and custom branding. Screenshots These examples use synthetic data from three CrowdSec instances. Select an image to see it at full size. Quick Start You need a running CrowdSec Local API (LAPI) and Docker Compose. This example uses a watcher <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-theduffman85-crowdsec-web-ui",
+    "license": "AGPL-3.0",
+    "charCount": 333
   }
 ]
