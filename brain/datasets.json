@@ -70926,5 +70926,83 @@
     "source": "gh-auto-micronaut-projects-micronaut-openapi",
     "license": "Apache-2.0",
     "charCount": 269
+  },
+  {
+    "id": "dat_d561fad93947_my7kd16y",
+    "createdAt": "2026-12-28T17:41:13.162Z",
+    "updatedAt": "2026-12-28T17:41:13.162Z",
+    "hash": "bcc0190a930f95dee0897750f3986e238e038a5a03bfc5064b12e40039d89df1",
+    "text": "<|user|> Jelaskan konsep kipi-system (python) <|assistant|> Kipi **Give your AI the right knowledge, at the moment it needs it.** Kipi turns the scattered knowledge around your work into context that follows you across AI sessions: decisions, conversations, projects, people, commitments, lessons, documents, history. <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-assafkip-kipi-system",
+    "license": "MIT",
+    "charCount": 325
+  },
+  {
+    "id": "dat_78b5a311b9ed_my7kd1ch",
+    "createdAt": "2026-12-28T17:41:13.361Z",
+    "updatedAt": "2026-12-28T17:41:13.361Z",
+    "hash": "15bdbf4ab720ee3209fd06e218df7dbb7687eb04e8ea6fad9556660f5a52aafc",
+    "text": "<|user|> Jelaskan konsep kipi-system (python) <|assistant|> You do not have to remember which file holds something, or tell ryzAi what to read. Ask a question. Kipi works out what you are asking about, reads the sources that matter for that kind of question, and puts the evidence in front of the model before it answers. <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-assafkip-kipi-system",
+    "license": "MIT",
+    "charCount": 329
+  },
+  {
+    "id": "dat_745833d3c80b_my7kd1ul",
+    "createdAt": "2026-12-28T17:41:14.013Z",
+    "updatedAt": "2026-12-28T17:41:14.013Z",
+    "hash": "590c50b053acaff10db33aa1022d735673217e54939b0840f9b7366dd6cfa25f",
+    "text": "<|user|> Jelaskan konsep kipi-system (python) <|assistant|> Then it tells you what it found, which file and line each piece came from, which sources were empty, and which ones it could not read. The result is an AI that does not start from zero every conversation. Your brain, externalized, with the plumbing that gets <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-assafkip-kipi-system",
+    "license": "MIT",
+    "charCount": 326
+  },
+  {
+    "id": "dat_83ab08849a14_my7kd223",
+    "createdAt": "2026-12-28T17:41:14.283Z",
+    "updatedAt": "2026-12-28T17:41:14.283Z",
+    "hash": "c5c8a7cb5329daff9686010d3452116016b222a6ed24d2bc799145a044f8a00c",
+    "text": "<|user|> Jelaskan konsep kipi-system (python) <|assistant|> the right memory into active thought. It runs in ryzAi. Plain markdown all the way down. No vector database, no black box. You can open every fact with `cat` and diff it with `git`. --- Memory is not useful if the AI never receives it Saving information is the <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-assafkip-kipi-system",
+    "license": "MIT",
+    "charCount": 328
+  },
+  {
+    "id": "dat_7ab2a618b66f_my7kd2ag",
+    "createdAt": "2026-12-28T17:41:14.584Z",
+    "updatedAt": "2026-12-28T17:41:14.584Z",
+    "hash": "a4720b3aba1374fd421c396c684b44607d1f95c0dcceb66bccfddd271ae6ab29",
+    "text": "<|user|> Jelaskan konsep kipi-system (python) <|assistant|> easy part. The hard part is getting the right information to the model when it matters. Kipi's own history is the proof. Every store in the system had a writer and a hook guarding it. The fact graph refused to close a session if it had fallen behind. The <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-assafkip-kipi-system",
+    "license": "MIT",
+    "charCount": 322
+  },
+  {
+    "id": "dat_7a6bce96e932_my7kd2l4",
+    "createdAt": "2026-12-28T17:41:14.968Z",
+    "updatedAt": "2026-12-28T17:41:14.968Z",
+    "hash": "351c88b12af7b01c3d9c2367ed81855670e805c0a90bb61f078bae032c65857c",
+    "text": "<|user|> Jelaskan konsep kipi-system (python) <|assistant|> commitment ledger dropped any promise it could not quote verbatim. The decision log refused an entry without a tag saying who decided. And nothing read any of it when a question arrived. A question naming a client got none of the client's facts. Careful <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-assafkip-kipi-system",
+    "license": "MIT",
+    "charCount": 321
   }
 ]
