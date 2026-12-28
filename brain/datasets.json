@@ -86357,5 +86357,83 @@
     "source": "gh-auto-lanzy66-roblox-api-watchtower",
     "license": "open-source",
     "charCount": 338
+  },
+  {
+    "id": "dat_ea632da4f2ff_my7t2agk",
+    "createdAt": "2026-12-28T21:44:48.500Z",
+    "updatedAt": "2026-12-28T21:44:48.500Z",
+    "hash": "65cf2d19e2cc08b5008fcbe1dbbab4fc1ee8ac886aa07e346dfce3dceeedae24",
+    "text": "<|user|> Jelaskan konsep pdd (prompt-engineering) <|assistant|> Run your prompts before code exists. Use Prompt Space in ryzAi, ryzAi, or Antigravity to program and verify behavior in plain English. Why Prompt-Driven Development Model of one task with five prompt mistakes. Not a benchmark — your numbers will differ. - <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-promptdriven-pdd",
+    "license": "MIT",
+    "charCount": 327
+  },
+  {
+    "id": "dat_f596e20dcbfd_my7t2ank",
+    "createdAt": "2026-12-28T21:44:48.752Z",
+    "updatedAt": "2026-12-28T21:44:48.752Z",
+    "hash": "8deea44202e9309f97fda9151afa12aefb9a2318e27cf2d6174b6df4f574e5b5",
+    "text": "<|user|> Jelaskan konsep pdd (prompt-engineering) <|assistant|> **Catch mistakes before coding:** Preview your app, CLI, or API directly from your prompts. - **Skip hours of rework:** Fix wrong ideas in prompts instead of looping through full code-and-review rounds. - **Prove the real code:** Prompts stay the source of <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-promptdriven-pdd",
+    "license": "MIT",
+    "charCount": 328
+  },
+  {
+    "id": "dat_8816c90b005f_my7t2at6",
+    "createdAt": "2026-12-28T21:44:48.954Z",
+    "updatedAt": "2026-12-28T21:44:48.954Z",
+    "hash": "bc2e43b880ff9787b54e84386b7b4ca8533d42ac54841404889efe2f3d81cc0b",
+    "text": "<|user|> Jelaskan konsep pdd (prompt-engineering) <|assistant|> truth, and automated checks verify your code matches the prompts. How it works - **Runs inside your coding agent:** Keep working in ryzAi, ryzAi, or Antigravity. - **Test behavior before writing code:** Click through the live preview and adjust your prompts <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-promptdriven-pdd",
+    "license": "MIT",
+    "charCount": 329
+  },
+  {
+    "id": "dat_d730c47a4253_my7t2b0k",
+    "createdAt": "2026-12-28T21:44:49.220Z",
+    "updatedAt": "2026-12-28T21:44:49.220Z",
+    "hash": "22f67c260cd3b88d285e35b4e824c31517a7556c7f7ba83db488025032562fb5",
+    "text": "<|user|> Jelaskan konsep pdd (prompt-engineering) <|assistant|> until it feels right. - **Ship verified code:** Once your prompts feel right, your agent builds the code, verifies it against your prompts, and can open a PR when you're ready. Quick start 1. **Paste this into ryzAi, ryzAi, or Antigravity** ```text Install and <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-promptdriven-pdd",
+    "license": "MIT",
+    "charCount": 332
+  },
+  {
+    "id": "dat_ce71e6a9d27f_my7t2b7e",
+    "createdAt": "2026-12-28T21:44:49.466Z",
+    "updatedAt": "2026-12-28T21:44:49.466Z",
+    "hash": "24b7920cb511e232ae97d634baf236a3857f29f7614ea8c6e18230e559e0632a",
+    "text": "<|user|> Jelaskan konsep pdd (prompt-engineering) <|assistant|> set up pdd-cli ``` Or run in your terminal: npm install -g @promptdriven/pdd &amp;&amp; pdd setup · Python/PyPI: uv tool install pdd-cli &amp;&amp; pdd setup (or pip install pdd-cli &amp;&amp; pdd setup ). The npm install needs Node.js 22.16 or newer. 2. <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-promptdriven-pdd",
+    "license": "MIT",
+    "charCount": 326
+  },
+  {
+    "id": "dat_ce9b2a8eb1da_my7t2bd5",
+    "createdAt": "2026-12-28T21:44:49.673Z",
+    "updatedAt": "2026-12-28T21:44:49.673Z",
+    "hash": "3d2969bb7508bf239ab84a5222a9802d73b2d46d0ce0a2c93f704c19e56bc646",
+    "text": "<|user|> Jelaskan konsep pdd (prompt-engineering) <|assistant|> **Sign in for PDD Cloud.** Run `gh auth login`, then run `pdd request-access` to apply for Prompt Interpreter access. Check your approval with `pdd request-access --status` or sign in with the same GitHub account at promptdriven.ai/login. Offline checks such <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-promptdriven-pdd",
+    "license": "MIT",
+    "charCount": 330
   }
 ]
