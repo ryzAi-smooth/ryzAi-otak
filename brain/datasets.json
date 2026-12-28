@@ -72876,5 +72876,83 @@
     "source": "gh-auto-jinndi-skeen",
     "license": "MIT",
     "charCount": 262
+  },
+  {
+    "id": "dat_f1ec93d4d4df_my7lvz4q",
+    "createdAt": "2026-12-28T18:23:56.570Z",
+    "updatedAt": "2026-12-28T18:23:56.570Z",
+    "hash": "1ac720fca7342e7d486c8d28b0f6aca98ea18d2891124756d066689d13040493",
+    "text": "<|user|> Jelaskan konsep IPMaze (rest-api) <|assistant|> IPMaze A self-hosted **IP address manager for homelabs and small networks**: sites, networks, hosts and VMs, switches and their ports, Wi-Fi, VIPs, clusters and site-to-site VPNs — in one place, with a web UI and a REST API. What it does - **Address space at a <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-amaze-labs-ipmaze",
+    "license": "AGPL-3.0",
+    "charCount": 325
+  },
+  {
+    "id": "dat_e3f9758eedf9_my7lvzf7",
+    "createdAt": "2026-12-28T18:23:56.947Z",
+    "updatedAt": "2026-12-28T18:23:56.947Z",
+    "hash": "59e9af363c8bde2036132a9f3aa2c7a87d64f781b5ade282e063fdbef83283af",
+    "text": "<|user|> Jelaskan konsep IPMaze (rest-api) <|assistant|> glance** — every network with its usage, DHCP pool, gateway and an address map; the next free address is one click away and reservations keep an address aside. - **Hosts and VMs** — physical hosts, virtual machines and the nodes they run on (HA placement <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-amaze-labs-ipmaze",
+    "license": "AGPL-3.0",
+    "charCount": 319
+  },
+  {
+    "id": "dat_ee23414d5bcb_my7lvzst",
+    "createdAt": "2026-12-28T18:23:57.437Z",
+    "updatedAt": "2026-12-28T18:23:57.437Z",
+    "hash": "b751419ef8876668fbd4c62ff255539341da76000007ad231e35206fa2b3655b",
+    "text": "<|user|> Jelaskan konsep IPMaze (rest-api) <|assistant|> included), interfaces, bonds, bridges, labels and roles. - **Switches, routers and access points** — a front panel drawn like the real one, what is plugged into each port, LAGs, PoE, the uplinks between them; a firewall that runs as a VM is one too, on the <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-amaze-labs-ipmaze",
+    "license": "AGPL-3.0",
+    "charCount": 321
+  },
+  {
+    "id": "dat_c05ad936a17d_my7lw009",
+    "createdAt": "2026-12-28T18:23:57.705Z",
+    "updatedAt": "2026-12-28T18:23:57.705Z",
+    "hash": "379f757b06a8c302099d600cefc5b989d66c65d9dbf03505ee2e6735c40b2c5d",
+    "text": "<|user|> Jelaskan konsep IPMaze (rest-api) <|assistant|> node it runs on. - **Internet lines and public addresses** — the lines of each site, the public IPs and subnets that come in on them, and which machine has which. - **Drawings of the network** — cabling per site, a logical L3 view (routers, the networks they <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-amaze-labs-ipmaze",
+    "license": "AGPL-3.0",
+    "charCount": 323
+  },
+  {
+    "id": "dat_2e9c99182be4_my7lw0d4",
+    "createdAt": "2026-12-28T18:23:58.168Z",
+    "updatedAt": "2026-12-28T18:23:58.168Z",
+    "hash": "25f71cb8b97bbc7735abac726c2a68bb3888d1d1585d54d910e9536d36782747",
+    "text": "<|user|> Jelaskan konsep IPMaze (rest-api) <|assistant|> route, site VPNs), the path from any host to the Internet, and a printable IP sheet. Export to PNG, SVG or Excalidraw. - **Documentation** — Markdown pages next to the inventory: firewall rules, procedures, why things are the way they are. `@` links a host, a <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-amaze-labs-ipmaze",
+    "license": "AGPL-3.0",
+    "charCount": 324
+  },
+  {
+    "id": "dat_1ec030cabc67_my7lw0on",
+    "createdAt": "2026-12-28T18:23:58.583Z",
+    "updatedAt": "2026-12-28T18:23:58.583Z",
+    "hash": "926bf50cf1ba2340478919fc521baab90a9a859a869a35b355230d229f8b222f",
+    "text": "<|user|> Jelaskan konsep IPMaze (rest-api) <|assistant|> network or any other record, and each record shows the pages that mention it. - **Automation** — a REST API with OpenAPI docs, static API tokens, an Ansible inventory and an `ssh_config` generated from a label, JSON export and import of the whole workspace. - <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-amaze-labs-ipmaze",
+    "license": "AGPL-3.0",
+    "charCount": 324
   }
 ]
