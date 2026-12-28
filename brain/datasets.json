@@ -48644,5 +48644,83 @@
     "source": "gh-auto-misakago-langcore-live2d-studio",
     "license": "AGPL-3.0",
     "charCount": 319
+  },
+  {
+    "id": "dat_ec57b2ff97c3_my7860f6",
+    "createdAt": "2026-12-28T11:59:50.178Z",
+    "updatedAt": "2026-12-28T11:59:50.178Z",
+    "hash": "72614b46a3dda11a51539f77259c36f2b138da7303d4361ef7844257aa72fe1a",
+    "text": "<|user|> Jelaskan konsep emailengine (nodejs) <|assistant|> EmailEngine Email API A headless email client application that provides access to IMAP, SMTP, Gmail API, and MS Graph API resources via a unified REST API. Easily integrate email accounts with your service! - Full documentation: learn.emailengine.app > <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-postalsys-emailengine",
+    "license": "NOASSERTION",
+    "charCount": 320
+  },
+  {
+    "id": "dat_8c1872e534ea_my7860qr",
+    "createdAt": "2026-12-28T11:59:50.595Z",
+    "updatedAt": "2026-12-28T11:59:50.595Z",
+    "hash": "829cb3a19f5e235d9d5f07890b20bbd1c5da1c704c55748f374f7da1dad42efd",
+    "text": "<|user|> Jelaskan konsep emailengine (nodejs) <|assistant|> [!WARNING] > EmailEngine is not free open-source software. It is \"source available\" software, meaning you can view and copy the source code, but you need a paid subscription to run it beyond the free 14-day trial. Each EmailEngine instance comes with this <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-postalsys-emailengine",
+    "license": "NOASSERTION",
+    "charCount": 323
+  },
+  {
+    "id": "dat_db59a210d9d7_my7860ue",
+    "createdAt": "2026-12-28T11:59:50.726Z",
+    "updatedAt": "2026-12-28T11:59:50.726Z",
+    "hash": "f502876504767b06ff0789ae2f4b00967669137750eeaa46f64714f7c0f2a529",
+    "text": "<|user|> Jelaskan konsep emailengine (nodejs) <|assistant|> trial, so you can test EmailEngine without any commitment. Use Cases - Sync users' emails with your service and send emails on their behalf. - Integrate your app with a dedicated email account, such as your support email. - Monitor INBOX and Junk folders of a <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-postalsys-emailengine",
+    "license": "NOASSERTION",
+    "charCount": 327
+  },
+  {
+    "id": "dat_3fa6928ebb18_my7860vn",
+    "createdAt": "2026-12-28T11:59:50.771Z",
+    "updatedAt": "2026-12-28T11:59:50.771Z",
+    "hash": "f1546cba0244f189f84805209b937e9683918bf5f383f273c8263040bd283915",
+    "text": "<|user|> Jelaskan konsep emailengine (nodejs) <|assistant|> test email account to track where sent emails land. - Ideal for lightweight webmail and mobile email apps that prefer to avoid direct IMAP and MIME processing. Features - **One REST API for every provider.** IMAP/SMTP, the Gmail API, and Microsoft Graph are <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-postalsys-emailengine",
+    "license": "NOASSERTION",
+    "charCount": 325
+  },
+  {
+    "id": "dat_e5d80724206a_my7860zk",
+    "createdAt": "2026-12-28T11:59:50.912Z",
+    "updatedAt": "2026-12-28T11:59:50.912Z",
+    "hash": "7ace05226762cf427441975f7e7f1e3c3adfa98b4e9463964bd9cec759f76996",
+    "text": "<|user|> Jelaskan konsep emailengine (nodejs) <|assistant|> all exposed through the same endpoints, so your integration does not change when a user switches provider. - **Real-time webhooks.** Get notified about new, deleted, and updated messages, sent mail, delivery errors, bounces, and account state changes. Optional <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-postalsys-emailengine",
+    "license": "NOASSERTION",
+    "charCount": 328
+  },
+  {
+    "id": "dat_c75e8be58067_my78617u",
+    "createdAt": "2026-12-28T11:59:51.210Z",
+    "updatedAt": "2026-12-28T11:59:51.210Z",
+    "hash": "ddad0f28a8c35be81424c8084ba80bcd176a0725d3eb76ffb55befd32fecb12c",
+    "text": "<|user|> Jelaskan konsep emailengine (nodejs) <|assistant|> custom routes filter and reshape payloads per destination. - **Sending.** Queued delivery with retries, stored templates, sending gateways, open and click tracking, unsubscribe handling, suppression lists, and bounce classification. - **Account onboarding.** A <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-postalsys-emailengine",
+    "license": "NOASSERTION",
+    "charCount": 328
   }
 ]
