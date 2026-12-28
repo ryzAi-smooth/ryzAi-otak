@@ -72798,5 +72798,83 @@
     "source": "gh-auto-oss-invisible-playwright",
     "license": "NOASSERTION",
     "charCount": 317
+  },
+  {
+    "id": "dat_e1961108d999_my7ls6y7",
+    "createdAt": "2026-12-28T18:21:00.079Z",
+    "updatedAt": "2026-12-28T18:21:00.079Z",
+    "hash": "f8e3a051d06d7410b810ed9843ce906e341e44f3775c9e9a958fde6a61e4776d",
+    "text": "<|user|> Jelaskan konsep SKeen (dashboard) <|assistant|> SKeen > Прозрачное проксирование на роутерах Keenetic и Netcraze на базе `sing-box`. 🇷🇺 **Русский** | 🇺🇸 English | 🧩 FAQ Особенности - 🌐 **Сетевые режимы:** TProxy, Redirect, Hybrid, Tun и DNS (IPv4 / IPv6), базовые примеры. - 🗂️ **DNS и <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-jinndi-skeen",
+    "license": "MIT",
+    "charCount": 309
+  },
+  {
+    "id": "dat_917a805615d9_my7ls7gl",
+    "createdAt": "2026-12-28T18:21:00.741Z",
+    "updatedAt": "2026-12-28T18:21:00.741Z",
+    "hash": "8976d0ab4f8184b8bdc8de4f057f6cbb79471a08afc85548b574b8c27e63cd42",
+    "text": "<|user|> Jelaskan konsep SKeen (dashboard) <|assistant|> маршрутизация:** перехват или редирект DNS, проксирование по FakeIP. - 📦 **sing-box и конфигурации:** различные каналы установки и шаблоны конфигураций. - 🧩 **Управление и API:** очень лёгкий API-сервер на Lua со встроенной панелью управления. - 🔗 <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-jinndi-skeen",
+    "license": "MIT",
+    "charCount": 315
+  },
+  {
+    "id": "dat_6c060b5dda87_my7ls7xf",
+    "createdAt": "2026-12-28T18:21:01.347Z",
+    "updatedAt": "2026-12-28T18:21:01.347Z",
+    "hash": "ddf6e4f930d90854bb24392e6923566264c9881277aa716ddc7e65deb41cd313",
+    "text": "<|user|> Jelaskan konsep SKeen (dashboard) <|assistant|> **Синхронизация:** интеграция с Sub-Store (рекомендуется) или использование Sub-Lite. - 📊 **Потребление памяти.** Панель управления использует около 2–3 МБ ОЗУ роутера. - 💾 **Место на диске.** `skeen-api` занимает ~300 КБ, `skeen` ~100 КБ, а зависимости из <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-jinndi-skeen",
+    "license": "MIT",
+    "charCount": 323
+  },
+  {
+    "id": "dat_628846ce23d3_my7ls8z7",
+    "createdAt": "2026-12-28T18:21:02.707Z",
+    "updatedAt": "2026-12-28T18:21:02.707Z",
+    "hash": "6a22d56c86ebbea31363075d94ffa1772745b96a134670b7baabdb12ed37eaa1",
+    "text": "<|user|> Jelaskan konsep SKeen (dashboard) <|assistant|> `opkg` ~2 МБ. - 🛠️ **Дополнительно:** проксирование роутера, независимость от RCI API, оптимизация сети. Требования - Актуальная прошивка роутера (версия 4.3 и выше). - Установленный и настроенный Entware. - Установленный компонент «Модули ядра подсистемы <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-jinndi-skeen",
+    "license": "MIT",
+    "charCount": 321
+  },
+  {
+    "id": "dat_a31afaa67ac8_my7ls9pa",
+    "createdAt": "2026-12-28T18:21:03.646Z",
+    "updatedAt": "2026-12-28T18:21:03.646Z",
+    "hash": "d29a87848e677d68766bc4e00c31f534c14349beaa51196ca9bc3fc7ac8b7fc0",
+    "text": "<|user|> Jelaskan konsep SKeen (dashboard) <|assistant|> Netfilter». - Установленный `curl` (`opkg install curl`). Рекомендации - Рекомендуется не менее 256 МБ ОЗУ и процессор ARM для раскрытия большего потенциала. - Настроить расписание перезагрузки роутера минимум один раз в день. - Установить Sub-Store любым <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-jinndi-skeen",
+    "license": "MIT",
+    "charCount": 320
+  },
+  {
+    "id": "dat_57cc1f0c77f3_my7lsaff",
+    "createdAt": "2026-12-28T18:21:04.587Z",
+    "updatedAt": "2026-12-28T18:21:04.587Z",
+    "hash": "fcfc60ae1c6cd08d91ce5c71e34b69984d76068a0568bf5c8d804b5975193f50",
+    "text": "<|user|> Jelaskan konsep SKeen (dashboard) <|assistant|> удобным способом для синхронизации конфигурации sing-box. - Любовь к sing-box и понимание того, как устроены его конфигурации. Установка **Выполните команду в SSH из среды Entware:** ```sh curl -Ls <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-jinndi-skeen",
+    "license": "MIT",
+    "charCount": 262
   }
 ]
