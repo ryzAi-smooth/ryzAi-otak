@@ -86903,5 +86903,83 @@
     "source": "gh-auto-coinpaprika-dexpaprika-mcp",
     "license": "MIT",
     "charCount": 326
+  },
+  {
+    "id": "dat_78c1327d7647_my7tj5as",
+    "createdAt": "2026-12-28T21:57:54.964Z",
+    "updatedAt": "2026-12-28T21:57:54.964Z",
+    "hash": "0f34a37c2cd6a11c77ed37bfee62cc84c2dac886655d84783c1defa6142f28c4",
+    "text": "<|user|> Jelaskan konsep expo (javascript) <|assistant|> Expo Try Expo in the Browser &ensp;•&ensp; Read the Documentation &ensp;•&ensp; Learn more on our blog &ensp;•&ensp; Request a feature Follow us on &nbsp; &nbsp; &nbsp; &nbsp; Introduction Expo is an open-source platform for making universal native apps that <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-expo-expo",
+    "license": "MIT",
+    "charCount": 323
+  },
+  {
+    "id": "dat_b081a07f556b_my7tj5ju",
+    "createdAt": "2026-12-28T21:57:55.290Z",
+    "updatedAt": "2026-12-28T21:57:55.290Z",
+    "hash": "038cdb6297aa2fbd76561aae0d44e0122d13ecfa6bb8707309ab88289c59d621",
+    "text": "<|user|> Jelaskan konsep expo (javascript) <|assistant|> run on Android, iOS, and the web. It includes a universal runtime and libraries that let you build native apps by writing React and JavaScript. This repository includes the Expo SDK, Modules API, Go app, CLI, Router, documentation, and various other supporting <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-expo-expo",
+    "license": "MIT",
+    "charCount": 325
+  },
+  {
+    "id": "dat_3117b799386e_my7tj5ru",
+    "createdAt": "2026-12-28T21:57:55.578Z",
+    "updatedAt": "2026-12-28T21:57:55.578Z",
+    "hash": "a53a2ae4d9abdaceb25c71fc32649d5b9ac461f7fa702faa92face1464929cc8",
+    "text": "<|user|> Jelaskan konsep expo (javascript) <|assistant|> tools. Expo Application Services (EAS) is a platform of hosted services that are deeply integrated with Expo open source tools. EAS helps you build, ship, and iterate on your app as an individual or a team. Read the Expo Community Guidelines before interacting <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-expo-expo",
+    "license": "MIT",
+    "charCount": 325
+  },
+  {
+    "id": "dat_a3fb299a705e_my7tj5yd",
+    "createdAt": "2026-12-28T21:57:55.813Z",
+    "updatedAt": "2026-12-28T21:57:55.813Z",
+    "hash": "0f95aa17362222eae91018a4920d1487a3c4307e65b463e7f62928de1f42ed3c",
+    "text": "<|user|> Jelaskan konsep expo (javascript) <|assistant|> in the repository. Thank you for helping keep the Expo community open and welcoming! Table of contents - 📚 Documentation - 🗺 Project Layout - 🏅 Badges - 👏 Contributing - ❓ FAQ - 💙 The Team - License 📚 Documentation Learn about building and deploying <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-expo-expo",
+    "license": "MIT",
+    "charCount": 320
+  },
+  {
+    "id": "dat_3bbe6d1d0d3b_my7tj677",
+    "createdAt": "2026-12-28T21:57:56.131Z",
+    "updatedAt": "2026-12-28T21:57:56.131Z",
+    "hash": "631b09eb3d4284f43baf17a325cad22bb77fa0c392ffe25c278bb3f366bc1546",
+    "text": "<|user|> Jelaskan konsep expo (javascript) <|assistant|> universal apps in our official docs ! - Getting Started - API Reference - Using Custom Native Modules 🗺 Project Layout - `packages` All the source code for Expo modules, if you want to edit a library or just see how it works this is where you'll find it. - <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-expo-expo",
+    "license": "MIT",
+    "charCount": 322
+  },
+  {
+    "id": "dat_44dfd6cdcf2a_my7tj6ic",
+    "createdAt": "2026-12-28T21:57:56.532Z",
+    "updatedAt": "2026-12-28T21:57:56.532Z",
+    "hash": "0f34a33be425af18289957c9289dbf281bf2dbfbbf2ab88d6608921ef7dc57fb",
+    "text": "<|user|> Jelaskan konsep expo (javascript) <|assistant|> `apps` This is where you can find Expo projects which are linked to the development modules. You'll do most of your testing in here. - `apps/expo-go` This is where you can find the source code for Expo Go. - `apps/expo-go/ios/Exponent.xcworkspace` is the Xcode <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-expo-expo",
+    "license": "MIT",
+    "charCount": 325
   }
 ]
