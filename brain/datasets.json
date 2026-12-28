@@ -73565,5 +73565,83 @@
     "source": "gh-auto-ankit-stylebot",
     "license": "MIT",
     "charCount": 275
+  },
+  {
+    "id": "dat_623f6d0c6ff8_my7mt7jw",
+    "createdAt": "2026-12-28T18:49:47.132Z",
+    "updatedAt": "2026-12-28T18:49:47.132Z",
+    "hash": "9f5cd0e0c4a1fb7f1c475a98887230b35cceeed21318cef4dbb2bb7700eebd85",
+    "text": "<|user|> Jelaskan konsep tabua_mare_api (rest-api) <|assistant|> Tábua de Marés – API Brasileira Uma API pública para consultar dados precisos de marés em todo o litoral brasileiro. Interface REST simples, sem necessidade de chave de API, com cobertura nacional e exemplos práticos. - Site oficial: https://tabuamare.api.br/ <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-ddiidev-tabua_mare_api",
+    "license": "MIT",
+    "charCount": 332
+  },
+  {
+    "id": "dat_4e3c245fa37d_my7mt7uo",
+    "createdAt": "2026-12-28T18:49:47.520Z",
+    "updatedAt": "2026-12-28T18:49:47.520Z",
+    "hash": "251b975a56f0cfb1f5d6c19cfb58824c9f48a9b3dcd4730823226412098997e0",
+    "text": "<|user|> Jelaskan konsep tabua_mare_api (rest-api) <|assistant|> - Documentação: `/docs` - Playground: `/playground` - Apoiar o projeto: `/apoiar` Recursos - Dados precisos e atualizados de marés. - Interface REST simples e fácil de integrar. - Cobertura nacional (todos os estados costeiros do Brasil). - Uso livre, sem <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-ddiidev-tabua_mare_api",
+    "license": "MIT",
+    "charCount": 328
+  },
+  {
+    "id": "dat_66dcbe61a4a2_my7mt82y",
+    "createdAt": "2026-12-28T18:49:47.818Z",
+    "updatedAt": "2026-12-28T18:49:47.818Z",
+    "hash": "0f55844d137a565d3c878053d023d7a5133aa9b9fc43d457b5af4517dd808ba3",
+    "text": "<|user|> Jelaskan konsep tabua_mare_api (rest-api) <|assistant|> autenticação. - Banco SQLite atualizado do ano corrente, com dados reais utilizados em produção, disponível para utilização em seus próprios projetos. - Consulta por geolocalização: obtenha a tábua de maré informando latitude, longitude e estado, sem precisar <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-ddiidev-tabua_mare_api",
+    "license": "MIT",
+    "charCount": 332
+  },
+  {
+    "id": "dat_f5ab7b61c132_my7mt8ng",
+    "createdAt": "2026-12-28T18:49:48.556Z",
+    "updatedAt": "2026-12-28T18:49:48.556Z",
+    "hash": "749accb21cf84e9f8448c18353c20e364a0183c14608a8475937af5f840cc140",
+    "text": "<|user|> Jelaskan konsep tabua_mare_api (rest-api) <|assistant|> conhecer o porto. Base de API - Prefixo V2 (Atual): `/api/v2` - Prefixo V1 (Depreciado): `/api/v1` Mudanças na V2 (Versão Atual) A versão 2 da API traz uma mudança importante na identificação dos portos: - **IDs de Portos agora são strings baseadas no estado** <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-ddiidev-tabua_mare_api",
+    "license": "MIT",
+    "charCount": 333
+  },
+  {
+    "id": "dat_4953a0ccb7b2_my7mt8xr",
+    "createdAt": "2026-12-28T18:49:48.927Z",
+    "updatedAt": "2026-12-28T18:49:48.927Z",
+    "hash": "4ae0288c0188280966b6d96f91fbe84aaf47432915a8ec71a29514aadf30238c",
+    "text": "<|user|> Jelaskan konsep tabua_mare_api (rest-api) <|assistant|> (ex: `pb01`, `rj02`, `sp03`). - Na V1, os IDs eram numéricos (ex: 1, 2, 3). - Todos os endpoints da V1 estão disponíveis na V2, mas devem ser acessados com o prefixo `/api/v2` e utilizando os novos IDs de string. Como usar a API Para saber como utilizar a API, <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-ddiidev-tabua_mare_api",
+    "license": "MIT",
+    "charCount": 333
+  },
+  {
+    "id": "dat_cdd8693c6467_my7mt9ca",
+    "createdAt": "2026-12-28T18:49:49.450Z",
+    "updatedAt": "2026-12-28T18:49:49.450Z",
+    "hash": "76e8c7ced8fdbd379588e05fcb30111a593edcbf80475ea7570f4cec81b32add",
+    "text": "<|user|> Jelaskan konsep tabua_mare_api (rest-api) <|assistant|> incluindo todos os endpoints disponíveis e estrutura de resposta, acesse: **https://tabuamare.api.br/docs** SDKs oficiais Use um cliente pronto para integrar a API v2 à sua aplicação. Os SDKs são mantidos no repositório Ddiidev/sdks-tabua-mare: - <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-ddiidev-tabua_mare_api",
+    "license": "MIT",
+    "charCount": 319
   }
 ]
