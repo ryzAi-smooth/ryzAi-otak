@@ -48566,5 +48566,83 @@
     "source": "gh-auto-cellajs-cella",
     "license": "MIT",
     "charCount": 322
+  },
+  {
+    "id": "dat_cbf801e604ae_my785t10",
+    "createdAt": "2026-12-28T11:59:40.596Z",
+    "updatedAt": "2026-12-28T11:59:40.596Z",
+    "hash": "ed8779bc273282900b41cea704174bb8cfdd7ab5345818979ae860a351d1d517",
+    "text": "<|user|> Jelaskan konsep langcore-live2d-studio (ai-agent) <|assistant|> > [!WARNING] > **安全警示：警惕冒充官方的 Windows 安装包。** 第三方发布的 `LangCore-Live2D-Studio-x64.7z` 及其中的 `LangCore-Live2D-Studio-x64.exe` 不是本项目发布的，疑似含有恶意软件。请勿下载或运行。 > > 请从 官方 GitHub 仓库、官方 Releases 或本文列出的站点获取项目。若已运行可疑程序，请将该设备断网，并使用可信的安全工具进行完整扫描。 简体中文 · English · 日本語 · 한국어 <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-misakago-langcore-live2d-studio",
+    "license": "AGPL-3.0",
+    "charCount": 336
+  },
+  {
+    "id": "dat_67e9527a7761_my785t42",
+    "createdAt": "2026-12-28T11:59:40.706Z",
+    "updatedAt": "2026-12-28T11:59:40.706Z",
+    "hash": "4e712b2efe10e3351ed2b520c13722ecd3f7d3fe9599af11968b739bf7895718",
+    "text": "<|user|> Jelaskan konsep langcore-live2d-studio (ai-agent) <|assistant|> LangCore Live2D Studio 2026 年 12 月 10–11 日 JavaScript 日榜连续两天第一 · 12 月 10 日全语言日榜第 6 名 一张设定图，47 个图层。打开摄像头，试试转头、眨眼和微笑，让语核酱跟着你动。 **打开语核酱公益站** · **国内站** · 快速开始 · 角色胶囊 · 创意工坊 **QQ 交流群 · 1137322972** · **Discord** · B 站 · X 桌面端 GIF · 移动端 GIF **语核酱源码 ZIP** · 国内下载 · <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-misakago-langcore-live2d-studio",
+    "license": "AGPL-3.0",
+    "charCount": 338
+  },
+  {
+    "id": "dat_ac16ed35e184_my785t8p",
+    "createdAt": "2026-12-28T11:59:40.873Z",
+    "updatedAt": "2026-12-28T11:59:40.873Z",
+    "hash": "896eb42e8427236392bc732444e06dab733931e688e09dd6c49c644af87a3240",
+    "text": "<|user|> Jelaskan konsep langcore-live2d-studio (ai-agent) <|assistant|> 素材使用说明 **QQ · 1137322972** 用 QQ 扫描右侧二维码，或点击图片加入交流群（支持定制）。 `WebGL2` `Physics3` `MediaPipe` `ARKit 52` AGPL-3.0-only · Artwork & credits 实机预览 · 桌面端与移动端 桌面端点左上角头像选角色，试试眨眼，再按 **W** 查看线框。手机端点底部的「表情」，可以边切换口型边看效果。 高清截图 · 桌面端工作台 / 移动端工作台 / 工作台全景 头部转动对比 <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-misakago-langcore-live2d-studio",
+    "license": "AGPL-3.0",
+    "charCount": 325
+  },
+  {
+    "id": "dat_c1eeca5db1fb_my785tel",
+    "createdAt": "2026-12-28T11:59:41.085Z",
+    "updatedAt": "2026-12-28T11:59:41.085Z",
+    "hash": "024a77afcee53c1c2b163a4567ef93f11264db845a3cbfc9306f4ab0caee0807",
+    "text": "<|user|> Jelaskan konsep langcore-live2d-studio (ai-agent) <|assistant|> 同一组动作，左边是原版，右边是新版。留意转头时远侧眼睛的宽度，以及鼻尖和下颌的位置。 @BEIzzI-awa · `#253` 桌宠模式 · 鼠标跟随 桌宠模式 · Windows 无边框透明浮窗，支持鼠标穿透和等比缩放 · 鼠标跟随 · 模拟指针输入 《IRIS · Silk》｜社区创作演示 https://github.com/user-attachments/assets/7b9a1ef7-35cb-4ea9-81a6-19f6e0a2acc9 56 秒 · 视频制作 Young-skyyy · 配乐 <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-misakago-langcore-live2d-studio",
+    "license": "AGPL-3.0",
+    "charCount": 337
+  },
+  {
+    "id": "dat_eaae9f70b055_my785tj4",
+    "createdAt": "2026-12-28T11:59:41.248Z",
+    "updatedAt": "2026-12-28T11:59:41.248Z",
+    "hash": "905cbac3d342e8a529d09375e6863acd9ea9df29cbc382c20e93b4635278e90f",
+    "text": "<|user|> Jelaskan konsep langcore-live2d-studio (ai-agent) <|assistant|> しゃろう（Sharou）《しゅわしゅわハニーレモン350ml》 · 完整署名与素材说明 本片以语核酱为主角。运镜、视线跟随节奏、深蓝压印卡背和点云均为演示定制，不代表工作台默认效果。面捕段使用预先录制的动作数据回放。配乐经节选、拼接和淡入淡出，以 1.0368 倍速播放，保持原音高。配乐使用许可 角色胶囊 点击动图，在 Studio 中试玩对应角色。 作者署名与素材来源 · CC BY-NC-ND 4.0 角色投稿与宣传授权 通过角色胶囊申请表提交完整人设、设定图和原作者授权声明，获维护者批准后再开 <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-misakago-langcore-live2d-studio",
+    "license": "AGPL-3.0",
+    "charCount": 333
+  },
+  {
+    "id": "dat_127e459e019c_my785tm9",
+    "createdAt": "2026-12-28T11:59:41.361Z",
+    "updatedAt": "2026-12-28T11:59:41.361Z",
+    "hash": "953d2a5f189daafc9a4876132113426dcd110f4e9f6c32bb6bd13d9d0c2035a0",
+    "text": "<|user|> Jelaskan konsep langcore-live2d-studio (ai-agent) <|assistant|> PR。胶囊角色可署名用于非商业宣传。商业推广及其他商用须事先取得原作者书面授权。详见角色胶囊宣传授权。 AI 娘合集 点击工作台顶部头像，切换到「AI 娘合集」，即可选择 17 套角色造型。选中角色后，可以在「表情」里试试眨眼、星芒惊喜和不同口型。要直接打开某套造型，在工作台地址后加上 `?char=ai-ryzAi` 等角色参数。 合集使用社区作者创作的拟人立绘。各角色沿用原作者的授权，详见署名与逐包许可。仓库包含 17 张原图及离线还原完整图层的说明。 快速开始 1. <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-misakago-langcore-live2d-studio",
+    "license": "AGPL-3.0",
+    "charCount": 319
   }
 ]
