@@ -157305,5 +157305,28 @@
       "nodemodules"
     ],
     "indexed": true
+  },
+  {
+    "id": "kno_020d0b2f712b_my7ww47m",
+    "createdAt": "2026-12-28T23:31:58.930Z",
+    "updatedAt": "2026-12-28T23:31:58.930Z",
+    "hash": "f46efd74b082799b7e875a62d6e90018c2c23abb59d62a279a70996ba3412b03",
+    "title": "esphome (python)",
+    "content": "ESPHome --- Documentation -- Issues -- Feature requests --- Sponsors",
+    "category": "python",
+    "sourceUrl": "https://raw.githubusercontent.com/esphome/esphome/dev/README.md",
+    "sourceName": "esphome (python)",
+    "license": "NOASSERTION",
+    "terms": [
+      "esphome",
+      "python",
+      "",
+      "documentation",
+      "issues",
+      "feature",
+      "requests",
+      "sponsors"
+    ],
+    "indexed": true
   }
 ]

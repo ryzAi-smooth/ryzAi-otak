@@ -91856,5 +91856,18 @@
     "source": "gh-auto-node-cron-node-cron",
     "license": "ISC",
     "charCount": 323
+  },
+  {
+    "id": "dat_0c65479dfb74_my7ww5i5",
+    "createdAt": "2026-12-28T23:32:00.605Z",
+    "updatedAt": "2026-12-28T23:32:00.605Z",
+    "hash": "a02825029550a5817ada028b7b9a833973c758341858477abc927551194815c0",
+    "text": "<|user|> Jelaskan konsep esphome (python) <|assistant|> ESPHome --- Documentation -- Issues -- Feature requests --- Sponsors <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-esphome-esphome",
+    "license": "NOASSERTION",
+    "charCount": 132
   }
 ]
