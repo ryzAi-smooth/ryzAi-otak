@@ -86825,5 +86825,83 @@
     "source": "gh-auto-stevezau-media_preview_generator",
     "license": "MIT",
     "charCount": 340
+  },
+  {
+    "id": "dat_639218e198db_my7thn3g",
+    "createdAt": "2026-12-28T21:56:44.716Z",
+    "updatedAt": "2026-12-28T21:56:44.716Z",
+    "hash": "59501799c20dffe74976b77bff7d49417c39e49de57b86c00b792e8c7362d114",
+    "text": "<|user|> Jelaskan konsep dexpaprika-mcp (javascript) <|assistant|> DexPaprika MCP server: DEX and crypto data for AI agents English | 日本語 | 한국어 | 简体中文 | Español | Português | Français Ask ryzAi, ryzAi Build, ryzAi, ryzAi CLI or any other MCP client about token prices, liquidity pools, OHLCV candles and technical indicators on <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-coinpaprika-dexpaprika-mcp",
+    "license": "MIT",
+    "charCount": 335
+  },
+  {
+    "id": "dat_0b8dc5ab9d19_my7thn9k",
+    "createdAt": "2026-12-28T21:56:44.936Z",
+    "updatedAt": "2026-12-28T21:56:44.936Z",
+    "hash": "cbfd52699eeecf6df0723654e88ebfa468c66937718f76dcb67b15f07725c8f4",
+    "text": "<|user|> Jelaskan konsep dexpaprika-mcp (javascript) <|assistant|> 35 chains. The hosted server needs no install and no API key to start: ```bash ryzAi mcp add --transport http dexpaprika https://mcp.dexpaprika.com/streamable-http ``` For other clients, copy the config from Hosted server. To run it on your own machine over <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-coinpaprika-dexpaprika-mcp",
+    "license": "MIT",
+    "charCount": 332
+  },
+  {
+    "id": "dat_464bbef62b65_my7thnhu",
+    "createdAt": "2026-12-28T21:56:45.234Z",
+    "updatedAt": "2026-12-28T21:56:45.234Z",
+    "hash": "5e28acef399c7a39e340ee92b6b9a76a02845ae6fc17ec616d2a4f77e31baae0",
+    "text": "<|user|> Jelaskan konsep dexpaprika-mcp (javascript) <|assistant|> stdio (Node.js): ```bash npx dexpaprika-mcp@latest ``` Local install | Tools | API docs | Plans and limits What Can You Build? - **Token Analysis Tools**: Track price movements, liquidity depth changes, and volume patterns - **DEX Comparisons**: Analyze fee <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-coinpaprika-dexpaprika-mcp",
+    "license": "MIT",
+    "charCount": 332
+  },
+  {
+    "id": "dat_1c08b03fd3bc_my7thnnf",
+    "createdAt": "2026-12-28T21:56:45.435Z",
+    "updatedAt": "2026-12-28T21:56:45.435Z",
+    "hash": "be72f395181f19cad9ee8e879db2713f6a3b7d554b49fa3f3e4a6cb6a1f6bf44",
+    "text": "<|user|> Jelaskan konsep dexpaprika-mcp (javascript) <|assistant|> structures, volume, and available pools across different DEXes - **Liquidity Pool Analytics**: Monitor TVL changes, impermanent loss calculations, and price impact assessments - **Market Analysis**: Cross-chain token comparisons, volume trends, and trading <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-coinpaprika-dexpaprika-mcp",
+    "license": "MIT",
+    "charCount": 331
+  },
+  {
+    "id": "dat_bb892ddc47bc_my7thnsm",
+    "createdAt": "2026-12-28T21:56:45.622Z",
+    "updatedAt": "2026-12-28T21:56:45.622Z",
+    "hash": "ec7c343dd4c55fe8af157896d1b2373ace26b614342170d73e57477a8a1a3e50",
+    "text": "<|user|> Jelaskan konsep dexpaprika-mcp (javascript) <|assistant|> activity metrics - **Portfolio Trackers**: Current value tracking, historical performance analysis, yield opportunities - **Technical Analysis**: Perform advanced technical analysis using historical OHLCV data, including trend identification, pattern <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-coinpaprika-dexpaprika-mcp",
+    "license": "MIT",
+    "charCount": 325
+  },
+  {
+    "id": "dat_255e7c47a738_my7thnyi",
+    "createdAt": "2026-12-28T21:56:45.834Z",
+    "updatedAt": "2026-12-28T21:56:45.834Z",
+    "hash": "df8515249e615fc4dde457f1966edaa40f276e4495d7b5565753554b060236a0",
+    "text": "<|user|> Jelaskan konsep dexpaprika-mcp (javascript) <|assistant|> recognition, and indicator calculations For working code to start from, the DexPaprika agent kit has three Python agents on the hosted server: a chat agent, a new-pool alert bot for Discord or Telegram, and RSI, MACD and Bollinger Bands paper signals. <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-coinpaprika-dexpaprika-mcp",
+    "license": "MIT",
+    "charCount": 326
   }
 ]
