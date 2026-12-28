@@ -90231,5 +90231,83 @@
     "source": "gh-auto-expressjs-session",
     "license": "MIT",
     "charCount": 325
+  },
+  {
+    "id": "dat_deca886f0a58_my7vkq4w",
+    "createdAt": "2026-12-28T22:55:07.856Z",
+    "updatedAt": "2026-12-28T22:55:07.856Z",
+    "hash": "f45b5a925b87ac62d10c74702558d1a99320953c7b303500cb7f5120e7b63c6b",
+    "text": "<|user|> Jelaskan konsep merkur (nodejs) <|assistant|> Merkur The Merkur is tiny extensible javascript library for front-end microservices(micro frontends). It allows by default server side rendering for loading performance boost. You can connect it with other frameworks or languages because merkur defines easy <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-mjancarik-merkur",
+    "license": "MIT",
+    "charCount": 320
+  },
+  {
+    "id": "dat_8c7465031686_my7vkqkc",
+    "createdAt": "2026-12-28T22:55:08.412Z",
+    "updatedAt": "2026-12-28T22:55:08.412Z",
+    "hash": "ae060a672227995b71436d5e1e5a98a46e3c0b78393b30d136aa03d1b3da1d3b",
+    "text": "<|user|> Jelaskan konsep merkur (nodejs) <|assistant|> API. You can use one of six predefined template's library Preact, µhtml, Svelte and vanilla but you can easily extend for others. Features - Flexible templating engine - Usable with all tech stacks - SSR-ready by default - Easy extensible with plugins - Tiny - <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-mjancarik-merkur",
+    "license": "MIT",
+    "charCount": 323
+  },
+  {
+    "id": "dat_0177c17e89df_my7vkqyr",
+    "createdAt": "2026-12-28T22:55:08.931Z",
+    "updatedAt": "2026-12-28T22:55:08.931Z",
+    "hash": "50ab288e5381e04d685025d3cd3f82cc5f0c552ad3a0506ccec2081d6fff42a6",
+    "text": "<|user|> Jelaskan konsep merkur (nodejs) <|assistant|> 1 KB minified + gzipped Getting started ```bash npx @merkur/create-widget cd name npm run dev // Point your browser at http://localhost:4444/ ``` Documentation To check out live demo and docs, visit https://merkur.js.org. Brand assets The Merkur logo is <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-mjancarik-merkur",
+    "license": "MIT",
+    "charCount": 316
+  },
+  {
+    "id": "dat_38f09da45ae6_my7vkrf1",
+    "createdAt": "2026-12-28T22:55:09.517Z",
+    "updatedAt": "2026-12-28T22:55:09.518Z",
+    "hash": "7b19be7fa5997c9ed18a9b2860ed2d530085176df85ca59fcde8d5d109007e95",
+    "text": "<|user|> Jelaskan konsep merkur (nodejs) <|assistant|> **Precision Fold**. Its vector source is `images/merkur-logo.svg`, with a matching copy in `website/static/img/merkur-logo.svg`. Keep both SVGs and their transparent 650 x 650 PNG exports in sync. The existing PNG URLs remain available for package READMEs and <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-mjancarik-merkur",
+    "license": "MIT",
+    "charCount": 322
+  },
+  {
+    "id": "dat_d063e9b507ef_my7vkrl3",
+    "createdAt": "2026-12-28T22:55:09.735Z",
+    "updatedAt": "2026-12-28T22:55:09.735Z",
+    "hash": "000beab503bc5e6e4a493395590611716024740a1a523aca860d6cf14566f766",
+    "text": "<|user|> Jelaskan konsep merkur (nodejs) <|assistant|> external consumers. Use the single-color silhouette in `website/static/img/favicon.svg` at small sizes. The website serves its ICO export, containing 16, 32, and 48 pixel sizes. Preserve the logo's proportions and transparent background. Validate website <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-mjancarik-merkur",
+    "license": "MIT",
+    "charCount": 317
+  },
+  {
+    "id": "dat_eb67060b729f_my7vkrzh",
+    "createdAt": "2026-12-28T22:55:10.253Z",
+    "updatedAt": "2026-12-28T22:55:10.253Z",
+    "hash": "6534aa11a84f9f909a5ffaa4dbdf9921a501ffddbd1071df5582a12034c77c20",
+    "text": "<|user|> Jelaskan konsep merkur (nodejs) <|assistant|> changes with `npm run agent:website:build` and `npm run agent:website:typecheck`. These checks are separate from `npm run agent:verify`. Contribution Contribute to this project via Pull-Requests. Run `npm run agent:lint` to check monorepo JavaScript, <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-mjancarik-merkur",
+    "license": "MIT",
+    "charCount": 313
   }
 ]
