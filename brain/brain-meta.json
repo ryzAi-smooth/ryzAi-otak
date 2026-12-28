@@ -4,8 +4,8 @@
   "step": 59600,
   "paramCount": 116905,
   "vocabSize": 361,
-  "trainingLoss": 0.7983,
-  "validationLoss": 3.6279,
-  "syncedAt": "2026-12-28T02:56:59.627Z",
+  "trainingLoss": 2.5992,
+  "validationLoss": 3.4872,
+  "syncedAt": "2026-12-28T02:57:18.846Z",
   "externalLlmUsed": false
 }
