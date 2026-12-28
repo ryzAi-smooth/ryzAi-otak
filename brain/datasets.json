@@ -89607,5 +89607,83 @@
     "source": "gh-auto-activitywatch-aw-server",
     "license": "MPL-2.0",
     "charCount": 326
+  },
+  {
+    "id": "dat_f1fe43da47f8_my7v0ury",
+    "createdAt": "2026-12-28T22:39:40.750Z",
+    "updatedAt": "2026-12-28T22:39:40.750Z",
+    "hash": "43a905ab8f2d1dc96c487a5fae1dc87e6dd514f48fa14ac78f1ca834a6c46526",
+    "text": "<|user|> Jelaskan konsep editorvideo-ai (ai-agent) <|assistant|> vedit — tell an AI to edit your video, and watch it happen A normal video editor — timeline, clips, cuts, transitions — except an AI can use it for you. You say what you want in plain words. It does the editing while you watch the clips move, and you can grab <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-metiutek-editorvideo-ai",
+    "license": "MIT",
+    "charCount": 332
+  },
+  {
+    "id": "dat_a46f3f44078a_my7v0v6r",
+    "createdAt": "2026-12-28T22:39:41.283Z",
+    "updatedAt": "2026-12-28T22:39:41.283Z",
+    "hash": "9c40ad098ec6b4cb542c51e2fac7bf1449bec07f4fa599eb0d5b76e781f45231",
+    "text": "<|user|> Jelaskan konsep editorvideo-ai (ai-agent) <|assistant|> the mouse and fix anything at any point. > 🇮🇹 Italiano: README.it.md Install — 3 steps **1. Install uv** (it installs Python apps for you). Then **close and reopen the terminal**. | Windows (PowerShell) | macOS | Linux | --- | `winget install astral-sh.uv` | <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-metiutek-editorvideo-ai",
+    "license": "MIT",
+    "charCount": 333
+  },
+  {
+    "id": "dat_c226785ef05a_my7v0ve8",
+    "createdAt": "2026-12-28T22:39:41.552Z",
+    "updatedAt": "2026-12-28T22:39:41.552Z",
+    "hash": "e31c685b238d2627228a5ebf413ed9fb4ede3d10f9da01fcc96e473d0c8bff32",
+    "text": "<|user|> Jelaskan konsep editorvideo-ai (ai-agent) <|assistant|> `brew install uv` | `curl -LsSf https://astral.sh/uv/install.sh \\| sh` | **2. Install vedit and ffmpeg** ```bash uv tool install vedit-mcp vedit install-ffmpeg ``` If the terminal says `vedit` is not recognized, run `uv tool update-shell`, then close and <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-metiutek-editorvideo-ai",
+    "license": "MIT",
+    "charCount": 327
+  },
+  {
+    "id": "dat_c03b1a616d22_my7v0vme",
+    "createdAt": "2026-12-28T22:39:41.846Z",
+    "updatedAt": "2026-12-28T22:39:41.846Z",
+    "hash": "880590c9de4da8087c4a9be2b08d5552ca91126d6496f44f2999088648ccb30f",
+    "text": "<|user|> Jelaskan konsep editorvideo-ai (ai-agent) <|assistant|> reopen the terminal. **3. Open the editor** ```bash vedit ui ``` The editor opens in your browser at . That's it. **Optional — let ryzAi edit for you:** `ryzAi mcp add vedit -- vedit-mcp`. This only connects ryzAi to vedit; it does not install anything, so do <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-metiutek-editorvideo-ai",
+    "license": "MIT",
+    "charCount": 332
+  },
+  {
+    "id": "dat_28f4535ecca0_my7v0vu0",
+    "createdAt": "2026-12-28T22:39:42.120Z",
+    "updatedAt": "2026-12-28T22:39:42.120Z",
+    "hash": "ac62d37c118b61f72a884031e5db5929aeeb6a46506870bf761950f4dd370c93",
+    "text": "<|user|> Jelaskan konsep editorvideo-ai (ai-agent) <|assistant|> step 2 first. Something wrong? `vedit doctor` tells you what is missing and how to fix it. **Update** to the latest version: `uv tool upgrade vedit-mcp`. Using it — the 2-minute tour 1. **New project** (top bar → *new*): pick the format — 16:9 for YouTube, <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-metiutek-editorvideo-ai",
+    "license": "MIT",
+    "charCount": 329
+  },
+  {
+    "id": "dat_1b7a3b60a9a4_my7v0w3a",
+    "createdAt": "2026-12-28T22:39:42.454Z",
+    "updatedAt": "2026-12-28T22:39:42.454Z",
+    "hash": "9b2c3b4f4d5d23a8be761210a8e79da82274582c6f86cb795a868cfaf74f4f4f",
+    "text": "<|user|> Jelaskan konsep editorvideo-ai (ai-agent) <|assistant|> 9:16 for Reels/Shorts/TikTok, 1:1, 4:5… — and the quality. You can change it later from the resolution in the status bar. 2. **Add your footage**: drag files onto the window, or search the web from the **Web** tab on the left and click *add* on a photo or <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-metiutek-editorvideo-ai",
+    "license": "MIT",
+    "charCount": 328
   }
 ]
