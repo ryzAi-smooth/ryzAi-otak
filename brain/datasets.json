@@ -87839,5 +87839,83 @@
     "source": "gh-auto-nessli420-aurora",
     "license": "Apache-2.0",
     "charCount": 321
+  },
+  {
+    "id": "dat_49987d3ab34b_my7tv8bm",
+    "createdAt": "2026-12-28T22:07:18.754Z",
+    "updatedAt": "2026-12-28T22:07:18.754Z",
+    "hash": "68c79f8d4f045d2c274084ace5d251c47fc9fb3a581e1d10524e58624470804a",
+    "text": "<|user|> Jelaskan konsep FounderOS (dashboard) <|assistant|> FounderOS 2.0 This repo is FounderOS 2.0: a desktop app (Electron) where a business owner runs the company with agents, computers and one shared brain. It's a local fork of BusinessOS (fork base `upstream/main` `7b55da3`), with 12 modules on the BusinessOS Go <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-bennettxai-founderos",
+    "license": "Apache-2.0",
+    "charCount": 328
+  },
+  {
+    "id": "dat_a6a6e1e56c23_my7tv8gy",
+    "createdAt": "2026-12-28T22:07:18.946Z",
+    "updatedAt": "2026-12-28T22:07:18.946Z",
+    "hash": "0624f14939ec34cd23d59558017c9ce559bb2c720dee71b0d9b3479e969d03fb",
+    "text": "<|user|> Jelaskan konsep FounderOS (dashboard) <|assistant|> backend, the bundled OptimalEngine, the Content Lab service (`services/content-lab/`) and MIOSA compute, drawn with the FounderOS Glass library. It has no hosted remote, and nothing here is pushed. - `docs/founderos/SETUP.md`: prerequisites, first run, every <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-bennettxai-founderos",
+    "license": "Apache-2.0",
+    "charCount": 327
+  },
+  {
+    "id": "dat_7dd94a07f652_my7tv8la",
+    "createdAt": "2026-12-28T22:07:19.102Z",
+    "updatedAt": "2026-12-28T22:07:19.102Z",
+    "hash": "588de31e5c20a49fd1d5565872c7ec64eee591755859f1b23b175fa15bcc4f2e",
+    "text": "<|user|> Jelaskan konsep FounderOS (dashboard) <|assistant|> env var, fakes and live spend, services, tests and gates, the desktop app, the component library, upstream merges, troubleshooting. - `SPEC.md`: the build spec (v1.2, 2026-11-22), with module specs in `spec/modules/`. - `BUILD-LOG.md`: every item's state, date <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-bennettxai-founderos",
+    "license": "Apache-2.0",
+    "charCount": 329
+  },
+  {
+    "id": "dat_2878c40d9df7_my7tv8te",
+    "createdAt": "2026-12-28T22:07:19.394Z",
+    "updatedAt": "2026-12-28T22:07:19.394Z",
+    "hash": "c7251f45377d8f8d8bc4c790e1acc54fa9d5035a634fa064268b7a750025fe54",
+    "text": "<|user|> Jelaskan konsep FounderOS (dashboard) <|assistant|> and proof. `BLOCKERS.md`: what's waiting, and on what. Quick start: `FOS_HEADLESS=1 make fos-dev`, then `scripts/fos/dev-verify`, then open `http://127.0.0.1:5300`: no sign-in on a local install, it opens straight on Home as the install's owner. <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-bennettxai-founderos",
+    "license": "Apache-2.0",
+    "charCount": 314
+  },
+  {
+    "id": "dat_d5c57b9b9ede_my7tv8vo",
+    "createdAt": "2026-12-28T22:07:19.476Z",
+    "updatedAt": "2026-12-28T22:07:19.476Z",
+    "hash": "32c23d152b47597e6f9e53d8d55d12f2393f1bd24651339be0346de604d5be71",
+    "text": "<|user|> Jelaskan konsep FounderOS (dashboard) <|assistant|> `FOS_SIGN_IN=1` in `desktop/backend-go/.env` brings back accounts and sign-in (tests, hosted installs, a Mac shared between people). Stop with `make fos-stop`. **Desktop workspace (glass).** `workspace/` is a second Electron app: the glass desktop with Build <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-bennettxai-founderos",
+    "license": "Apache-2.0",
+    "charCount": 327
+  },
+  {
+    "id": "dat_bba09d818554_my7tv90v",
+    "createdAt": "2026-12-28T22:07:19.663Z",
+    "updatedAt": "2026-12-28T22:07:19.663Z",
+    "hash": "dc1768358ff41ac444643d419de1832a79372f0c39cbc844dbea15c558f8883e",
+    "text": "<|user|> Jelaskan konsep FounderOS (dashboard) <|assistant|> (a canvas of chats, terminals, machines and the agent map), Terminal, Apps, Agents, Memory and Computers, one theme for all of it (a photo, a glass color, transparency and light-to-dark sliders) and per-project canvases. `cd workspace && npm install && npm <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-bennettxai-founderos",
+    "license": "Apache-2.0",
+    "charCount": 325
   }
 ]
