@@ -49346,5 +49346,83 @@
     "source": "gh-auto-ministackorg-ministack",
     "license": "MIT",
     "charCount": 321
+  },
+  {
+    "id": "dat_86b165bfce6b_my78em74",
+    "createdAt": "2026-12-28T12:06:31.648Z",
+    "updatedAt": "2026-12-28T12:06:31.649Z",
+    "hash": "9d8bfb07410eb9d811995443661c98c90d9864c5522f596ab30e770cb18d980a",
+    "text": "<|user|> Jelaskan konsep bdFun (kotlin) <|assistant|> bdFun bdFun 是一个第三方哔哩哔哩 Android 客户端，使用 Kotlin + Jetpack Compose 编写，致力于轻快、流畅、简洁、美观的使用体验。 > 本项目为第三方非官方客户端，与哔哩哔哩（上海宽娱数码科技有限公司）及其关联方无任何隶属、授权或合作关系。项目仅用于学习、研究与技术交流，不提供、不包含、不传播任何破解内容、付费内容绕过机制或会员权益破解功能。 界面预览 整体采用 HyperOS 4 的设计风格。 安装 系统要求：Android 13+ 反馈 建议通过提交 Issue <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-qxteak-bdfun",
+    "license": "GPL-3.0",
+    "charCount": 318
+  },
+  {
+    "id": "dat_efed878de535_my78emio",
+    "createdAt": "2026-12-28T12:06:32.064Z",
+    "updatedAt": "2026-12-28T12:06:32.064Z",
+    "hash": "bf0e5e59a4323320e7fee989c5277e7bc6cf3d8f9b0c8916e40c601c53779023",
+    "text": "<|user|> Jelaskan konsep bdFun (kotlin) <|assistant|> 反馈问题、提出建议。bdFun会对每一项建议进行严格审核评估，不会提供高自定义性的选择。 构建 环境： - JDK 21 - Android SDK Platform 37.2 / Build Tools 37.0.0 - Gradle Wrapper（仓库自带） ```bash python3 tools/setup-adaptive-teakui.py python3 tools/setup-miuix.py Linux / macOS bash ./gradlew :app:assembleDebug <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-qxteak-bdfun",
+    "license": "GPL-3.0",
+    "charCount": 318
+  },
+  {
+    "id": "dat_13bd7e6f09c7_my78emvk",
+    "createdAt": "2026-12-28T12:06:32.529Z",
+    "updatedAt": "2026-12-28T12:06:32.529Z",
+    "hash": "9cd35843ba4abce28dfd486adaf79aa316c3ffef4a95faf61c9094bb25ff712f",
+    "text": "<|user|> Jelaskan konsep bdFun (kotlin) <|assistant|> Windows gradlew.bat :app:assembleDebug ``` AdaptiveTeakUI 的提交固定在 `gradle/adaptive-teakui/revision`。准备脚本检出固定源码到 `.local/`，可传 `--source /path/to/AdaptiveTeakUI` 从本地 Git 仓库离线准备。组件、双主题、适配器和编译器插件由组件库构建；宿主 `:TeakUI` 只包含 bdFun 专用设计适配。Miuix <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-qxteak-bdfun",
+    "license": "GPL-3.0",
+    "charCount": 294
+  },
+  {
+    "id": "dat_146eaeca8192_my78en5a",
+    "createdAt": "2026-12-28T12:06:32.878Z",
+    "updatedAt": "2026-12-28T12:06:32.878Z",
+    "hash": "02734c5dee5d9a453982fc7bbb8dc1ce9ec8c4c89835dc7bc486a57edb3a6aff",
+    "text": "<|user|> Jelaskan konsep bdFun (kotlin) <|assistant|> 固定快照及定制补丁由组件库的准备脚本统一维护，宿主脚本将它准备到固定组件库检出的 `.local/`，两个构建共用同一路径。 bdFun 专属的播放器图标和材质接线见 AdaptiveTeakUI 接入约定。 必须先运行准备脚本；若设置 `MIUIX_SOURCE`，两个构建都会使用由同一版本脚本准备的指定快照。工具链为 AGP 9.5.3、Kotlin 2.4.21、Compose 1.13.0-rc01。 Release： ```bash bash ./gradlew :app:assembleRelease <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-qxteak-bdfun",
+    "license": "GPL-3.0",
+    "charCount": 321
+  },
+  {
+    "id": "dat_074d85547007_my78enel",
+    "createdAt": "2026-12-28T12:06:33.213Z",
+    "updatedAt": "2026-12-28T12:06:33.213Z",
+    "hash": "86bd091df13c06883ec71595a51a348de37b6900616a193b74da5d22a95c0e53",
+    "text": "<|user|> Jelaskan konsep bdFun (kotlin) <|assistant|> ``` 如果本机没有配置 Android SDK，请在项目根目录创建 `local.properties`： ```properties sdk.dir=/path/to/Android/Sdk ``` 项目结构 ```text app/ 主应用（包名 com.aritxonly.bdfun） TeakUI/ bdFun 专用设计适配 danmaku-engine/ 基于 BiliPai / bytedance DanmakuRenderEngine 的弹幕渲染模块 ``` 公共页面骨架、玻璃材质、导航与主题来自 <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-qxteak-bdfun",
+    "license": "GPL-3.0",
+    "charCount": 321
+  },
+  {
+    "id": "dat_a78966217242_my78enn5",
+    "createdAt": "2026-12-28T12:06:33.521Z",
+    "updatedAt": "2026-12-28T12:06:33.521Z",
+    "hash": "cf7e21fe9e6484fc213230f6c8a90fc5a15677ab96fb8ef9368491b8fc590183",
+    "text": "<|user|> Jelaskan konsep bdFun (kotlin) <|assistant|> AdaptiveTeakUI；宿主 `TeakUI/` 仅包含 bdFun 专用适配。 `danmaku-engine` 是 4.0 引入的独立弹幕渲染模块，负责弹幕解析、轨道计算和绘制，保留上游 Apache-2.0 版权与许可说明。 更多页面规范见 页面规范，第三方来源清单见 来源清单。 致谢 bdFun 使用了 / 参考了以下项目，感谢作者和社区的工作： - Hyper-PiliPlus（@AritxOnly，fork @Mutx163）：玻璃材质、折射、阴影、底栏弹簧、ProgressiveTopBar 等 <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-qxteak-bdfun",
+    "license": "GPL-3.0",
+    "charCount": 322
   }
 ]
