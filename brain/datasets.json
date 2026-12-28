@@ -84953,5 +84953,83 @@
     "source": "gh-auto-vercel-eve",
     "license": "Apache-2.0",
     "charCount": 319
+  },
+  {
+    "id": "dat_72d35a98db94_my7slhrb",
+    "createdAt": "2026-12-28T21:31:44.807Z",
+    "updatedAt": "2026-12-28T21:31:44.807Z",
+    "hash": "f37652af81f00f2f24f603e38f22dbfbfa1a149a9019f1f8a8534f4612fd276a",
+    "text": "<|user|> Jelaskan konsep Framework (nodejs) <|assistant|> An opinionated C++ framework for building multiplayer modifications for AAA games. Brought to you by @Segfault , @zpl-zak , @DavoSK , and other contributors ! Introduction The Framework is the shared foundation behind every MafiaHub multiplayer mod. A mod <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-mafiahub-framework",
+    "license": "NOASSERTION",
+    "charCount": 321
+  },
+  {
+    "id": "dat_5368c4074a30_my7slhwd",
+    "createdAt": "2026-12-28T21:31:44.989Z",
+    "updatedAt": "2026-12-28T21:31:44.989Z",
+    "hash": "b64889be6b08c4693489ff14976f4c1a09d7862a6336d8b47c27abb047b36b0b",
+    "text": "<|user|> Jelaskan konsep Framework (nodejs) <|assistant|> brings the game-specific part (hooks, the game's entities, its UI); the Framework supplies everything that stays the same from one game to the next: - **Networking** - client/server transport on MafiaNet (our fork of RakNet/SLikeNet), connection admission and <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-mafiahub-framework",
+    "license": "NOASSERTION",
+    "charCount": 325
+  },
+  {
+    "id": "dat_3f2f04a9fa96_my7sli5s",
+    "createdAt": "2026-12-28T21:31:45.328Z",
+    "updatedAt": "2026-12-28T21:31:45.328Z",
+    "hash": "67ec6e9229326e100d9a851c155d5684c604ffa845c6ef5b735b6c16fef4bf83",
+    "text": "<|user|> Jelaskan konsep Framework (nodejs) <|assistant|> salted RPC identifiers. - **Replication** - native entity replication (ReplicaManager3 + RPC4) with an interest grid for world streaming, on top of a flecs ECS. - **Scripting** - JavaScript/TypeScript gamemodes: Node.js on the server, sandboxed V8 on the <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-mafiahub-framework",
+    "license": "NOASSERTION",
+    "charCount": 320
+  },
+  {
+    "id": "dat_9db3d6fadbbd_my7slid9",
+    "createdAt": "2026-12-28T21:31:45.597Z",
+    "updatedAt": "2026-12-28T21:31:45.597Z",
+    "hash": "8a4cf3150f399d7e697b69056f81c85ea4274503f5bca78f689af14332bbff9b",
+    "text": "<|user|> Jelaskan konsep Framework (nodejs) <|assistant|> client. - **GUI** - web UI through CEF (Chromium Embedded Framework) and in-game tooling through Dear ImGui. - **Voice** - proximity voice chat; the server relays Opus frames without decoding them. - **Jobs** - an opt-in fiber job system (FTL). - **Launcher** <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-mafiahub-framework",
+    "license": "NOASSERTION",
+    "charCount": 325
+  },
+  {
+    "id": "dat_31275a8652a5_my7slik7",
+    "createdAt": "2026-12-28T21:31:45.847Z",
+    "updatedAt": "2026-12-28T21:31:45.847Z",
+    "hash": "28d4aa681fd31ad19165ac3a1085ccbfb2f99a1ced341638066adcc54e9a67f9",
+    "text": "<|user|> Jelaskan konsep Framework (nodejs) <|assistant|> - maps the game into its own process and brings the client DLL up with it. - **Platform integrations** - Steam, Epic, Discord presence, Sentry crash reporting, Tracy profiling. - **Integrations** - ready-made client and server `Instance` classes wiring all of <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-mafiahub-framework",
+    "license": "NOASSERTION",
+    "charCount": 325
+  },
+  {
+    "id": "dat_dbcabd3e2003_my7slirr",
+    "createdAt": "2026-12-28T21:31:46.119Z",
+    "updatedAt": "2026-12-28T21:31:46.119Z",
+    "hash": "ab67ccf3443ade3e3ad739809ec7be182c110a027196ddb08a4f112a9f382a14",
+    "text": "<|user|> Jelaskan konsep Framework (nodejs) <|assistant|> the above together, with `PostInit` / `PostUpdate` / `PreShutdown` / `ModuleRegister` hooks for the game-specific part. **MafiaHub Services** (masterlist, accounts) are not part of this repository, but the Framework integrates with them. Ask us on Discord for <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-mafiahub-framework",
+    "license": "NOASSERTION",
+    "charCount": 325
   }
 ]
