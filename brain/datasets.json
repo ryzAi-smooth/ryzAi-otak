@@ -93845,5 +93845,83 @@
     "source": "gh-auto-kong-insomnia",
     "license": "Apache-2.0",
     "charCount": 326
+  },
+  {
+    "id": "dat_9b5d04aff544_my80k7ea",
+    "createdAt": "2026-12-29T01:14:41.650Z",
+    "updatedAt": "2026-12-29T01:14:41.650Z",
+    "hash": "bc7a9b1442e6bdcd2104d46a3db643b1b1ce2209b9c2afe23317fe7d502c870b",
+    "text": "<|user|> Jelaskan konsep YuriOS (chatbot) <|assistant|> YuriOS **A local-first companion that runs on your own machine.** yurios.org · Getting started · Documentation What it does YuriOS gives your companion a browser-based body, voice and text chat, memory, and an autonomous inner life. Your data stays on your <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-yuri-os-yurios",
+    "license": "Apache-2.0",
+    "charCount": 320
+  },
+  {
+    "id": "dat_07c59dc69899_my80k7tt",
+    "createdAt": "2026-12-29T01:14:42.209Z",
+    "updatedAt": "2026-12-29T01:14:42.209Z",
+    "hash": "56c6fb8c5bceec96219c914b15ed40d739efbafafc1fc68403ef02b049f4eb72",
+    "text": "<|user|> Jelaskan konsep YuriOS (chatbot) <|assistant|> machine, with no account required. The part that makes her feel alive runs whether or not you're looking: she pursues small goals while you're away, consolidates memory while you sleep, keeps the promises she makes in conversation, reads whatever you drop on <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-yuri-os-yurios",
+    "license": "Apache-2.0",
+    "charCount": 322
+  },
+  {
+    "id": "dat_bf46ac53d08a_my80k82f",
+    "createdAt": "2026-12-29T01:14:42.519Z",
+    "updatedAt": "2026-12-29T01:14:42.519Z",
+    "hash": "c33f9f35aa899369e305502851713984d97197fc0495cc4e62a026eef1f5bed4",
+    "text": "<|user|> Jelaskan konsep YuriOS (chatbot) <|assistant|> her shelf, and — only when it's genuinely welcome — reaches out *first*. Everything she does lands in a journal you can read, so \"what did you do while I was gone?\" is a page you open, not a vibe. What she is | ---| | **A body** | A VRM body that lives in a 3D <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-yuri-os-yurios",
+    "license": "Apache-2.0",
+    "charCount": 324
+  },
+  {
+    "id": "dat_aeb0a1a357f5_my80k8bm",
+    "createdAt": "2026-12-29T01:14:42.850Z",
+    "updatedAt": "2026-12-29T01:14:42.850Z",
+    "hash": "1aa0b4e028b3fb3fc0fff7577bdf9a0134b94605c4deaff0a2e4dc33f7da11a7",
+    "text": "<|user|> Jelaskan konsep YuriOS (chatbot) <|assistant|> World — a highland pavilion by default — with visemes, gaze and expression; or a Live2D body, or just her, floating transparently on your desktop | | **A voice** | A real-time loop with barge-in: faster-ryzAi ears, the kokoro voice, silero turn-taking — all <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-yuri-os-yurios",
+    "license": "Apache-2.0",
+    "charCount": 321
+  },
+  {
+    "id": "dat_a92aef89e187_my80k8pb",
+    "createdAt": "2026-12-29T01:14:43.343Z",
+    "updatedAt": "2026-12-29T01:14:43.343Z",
+    "hash": "55c6f427ad6c820de5adada0c133d0fcce8d43cea82379bce4098cc83cdd5294",
+    "text": "<|user|> Jelaskan konsep YuriOS (chatbot) <|assistant|> CPU-only, all local | | **A mind** | SENSE → APPRAISE → DECIDE → ACT → REFLECT → REGULATE, forever. Activity states, a budget governor, salience gates, a DREAM pipeline that consolidates and keeps a diary, a desk and skills she writes herself, goals with <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-yuri-os-yurios",
+    "license": "Apache-2.0",
+    "charCount": 318
+  },
+  {
+    "id": "dat_62f10668a504_my80k93f",
+    "createdAt": "2026-12-29T01:14:43.851Z",
+    "updatedAt": "2026-12-29T01:14:43.851Z",
+    "hash": "c7e2e9c512304068f09903bbafc0f401c49def4eff35d6ab26ddad2f8e16f29f",
+    "text": "<|user|> Jelaskan konsep YuriOS (chatbot) <|assistant|> provenance, gated self-edits | | **Hands** | Tools over real MCP — timer, `take_selfie`, `show_picture`, and the web hands `web_search` / `read_page` / `research` — behind an allowlist, rate limits and a JSONL audit of every call | | **A shelf** | Drop a <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-yuri-os-yurios",
+    "license": "Apache-2.0",
+    "charCount": 318
   }
 ]
