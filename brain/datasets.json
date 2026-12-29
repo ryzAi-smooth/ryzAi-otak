@@ -93039,5 +93039,83 @@
     "source": "gh-auto-xiaochangxu-avbox",
     "license": "AGPL-3.0",
     "charCount": 274
+  },
+  {
+    "id": "dat_405459f5624f_my7y23xh",
+    "createdAt": "2026-12-29T00:04:38.117Z",
+    "updatedAt": "2026-12-29T00:04:38.117Z",
+    "hash": "fa10653829c4b935c3c4f52fdef1fc8dcd8534fe61c13a343c686970978b5f3d",
+    "text": "<|user|> Jelaskan konsep aspire (javascript) <|assistant|> Aspire What is Aspire? Aspire is a multi-language, code-first toolchain for building, running, and deploying distributed applications. Describe how services, frontends, containers, databases, caches, and connections fit together in code. The Aspire CLI runs <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-microsoft-aspire",
+    "license": "MIT",
+    "charCount": 324
+  },
+  {
+    "id": "dat_bb987406ee1d_my7y246x",
+    "createdAt": "2026-12-29T00:04:38.457Z",
+    "updatedAt": "2026-12-29T00:04:38.457Z",
+    "hash": "1a149e8ad9eee3842f5ed3e9967eed0b84c5277cb6804f279014824a4d79d3d2",
+    "text": "<|user|> Jelaskan konsep aspire (javascript) <|assistant|> the whole app locally, exposes OpenTelemetry-based observability, and carries the same definition into deployment. A simple app definition The same application definition can be written in different languages. **C#** (`apphost.cs`) ```csharp var builder = <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-microsoft-aspire",
+    "license": "MIT",
+    "charCount": 322
+  },
+  {
+    "id": "dat_90bc42dcca74_my7y24f5",
+    "createdAt": "2026-12-29T00:04:38.753Z",
+    "updatedAt": "2026-12-29T00:04:38.753Z",
+    "hash": "cf45433a2f8a8f212a13255344acbf0e590cef89ca52d503541a4a14851183ae",
+    "text": "<|user|> Jelaskan konsep aspire (javascript) <|assistant|> DistributedApplication.CreateBuilder(args); var cache = builder.AddRedis(\"cache\"); var api = builder.AddNodeApp(\"api\", \"./api\", \"src/index.ts\") .WithReference(cache) .WaitFor(cache) .WithHttpEndpoint(env: \"PORT\") .WithExternalHttpEndpoints(); <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-microsoft-aspire",
+    "license": "MIT",
+    "charCount": 309
+  },
+  {
+    "id": "dat_c617fbbac877_my7y24lo",
+    "createdAt": "2026-12-29T00:04:38.988Z",
+    "updatedAt": "2026-12-29T00:04:38.988Z",
+    "hash": "e18e5e6536357e2783501c42988341078f99f6e7b92b7fddc3ea662baa0e2436",
+    "text": "<|user|> Jelaskan konsep aspire (javascript) <|assistant|> builder.AddViteApp(\"frontend\", \"./frontend\") .WithReference(api) .WaitFor(api); builder.Build().Run(); ``` **TypeScript** (`apphost.ts`) ```typescript import { createBuilder } from './.aspire/modules/aspire.js'; const builder = await createBuilder(); const <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-microsoft-aspire",
+    "license": "MIT",
+    "charCount": 323
+  },
+  {
+    "id": "dat_d183451c0938_my7y24t1",
+    "createdAt": "2026-12-29T00:04:39.253Z",
+    "updatedAt": "2026-12-29T00:04:39.253Z",
+    "hash": "80e726aa972540410ca6f25bb2cc86f96bcf288456facf1006fef8254af6175c",
+    "text": "<|user|> Jelaskan konsep aspire (javascript) <|assistant|> cache = await builder.addRedis(\"cache\"); const api = await builder .addNodeApp(\"api\", \"./api\", \"src/index.ts\") .withReference(cache) .waitFor(cache) .withHttpEndpoint({ env: \"PORT\" }) .withExternalHttpEndpoints(); await builder .addViteApp(\"frontend\", <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-microsoft-aspire",
+    "license": "MIT",
+    "charCount": 318
+  },
+  {
+    "id": "dat_0787bf6f079c_my7y257t",
+    "createdAt": "2026-12-29T00:04:39.785Z",
+    "updatedAt": "2026-12-29T00:04:39.785Z",
+    "hash": "2485ef25c17c97ff471cbd1573a343acd0f67b7f1fee28d18a84f0c37381c732",
+    "text": "<|user|> Jelaskan konsep aspire (javascript) <|assistant|> \"./frontend\") .w Getting started Install the Aspire CLI To install the latest released version of the Aspire CLI: On Windows: ```powershell irm https://aspire.dev/install.ps1 | iex ``` On Linux or macOS: ```sh curl -sSL https://aspire.dev/install.sh | bash ``` <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-microsoft-aspire",
+    "license": "MIT",
+    "charCount": 327
   }
 ]
