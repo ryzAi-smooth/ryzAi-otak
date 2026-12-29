@@ -96874,5 +96874,83 @@
     "source": "gh-auto-yuyanyyt-aircue",
     "license": "Apache-2.0",
     "charCount": 291
+  },
+  {
+    "id": "dat_3a37ed059843_my812sfs",
+    "createdAt": "2026-12-29T01:29:08.728Z",
+    "updatedAt": "2026-12-29T01:29:08.728Z",
+    "hash": "be8f89e14f903bab1e4917e06b679db37d143a7567f212b8950dee5c79e2dd67",
+    "text": "<|user|> Jelaskan konsep Photon_Gallery (kotlin) <|assistant|> Photon Gallery **Open-source, privacy-first Android gallery built with Jetpack Compose and Material 3 Expressive.** --- Screenshots --- Key Features - **Media Timeline**: Configurable grid columns, burst photo stacks, fast scrolling, and pinned albums. - <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-bn5prs-photon_gallery",
+    "license": "NOASSERTION",
+    "charCount": 325
+  },
+  {
+    "id": "dat_854c27735bce_my812sxi",
+    "createdAt": "2026-12-29T01:29:09.366Z",
+    "updatedAt": "2026-12-29T01:29:09.366Z",
+    "hash": "513a864c2b34f317ff82c6e2c1c7c443cbea363619baef5320ffff5b89d66fb9",
+    "text": "<|user|> Jelaskan konsep Photon_Gallery (kotlin) <|assistant|> **Material 3 Expressive**: 16 curated color palettes, AMOLED black mode, shape morphing, 5 home screen icon styles, and variable typography. - **Viewer & Video Player**: Edge-to-edge zoom, Ultra HDR support, EXIF sheet, capsule scrubber, auto-loop playback <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-bn5prs-photon_gallery",
+    "license": "NOASSERTION",
+    "charCount": 327
+  },
+  {
+    "id": "dat_8e7fe6921474_my812taq",
+    "createdAt": "2026-12-29T01:29:09.842Z",
+    "updatedAt": "2026-12-29T01:29:09.842Z",
+    "hash": "0802131fbdbb7b94268970671480ea0dbb3abeab92a4c4df575e6e4e082bdcaa",
+    "text": "<|user|> Jelaskan konsep Photon_Gallery (kotlin) <|assistant|> toggle, and organized video controls. - **Subject Cutout & QR Links**: Press and hold any photo to lift its main subject with Copy/Save/Share pills, plus automatic floating pills for links inside QR codes and barcodes. - **Smart Search & Text Scan**: Find <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-bn5prs-photon_gallery",
+    "license": "NOASSERTION",
+    "charCount": 326
+  },
+  {
+    "id": "dat_aae6d91c6a4c_my812tki",
+    "createdAt": "2026-12-29T01:29:10.194Z",
+    "updatedAt": "2026-12-29T01:29:10.194Z",
+    "hash": "97f029882b37ddfef97c3923b82d9230f764c86bf402481acfa717d89082f2eb",
+    "text": "<|user|> Jelaskan konsep Photon_Gallery (kotlin) <|assistant|> photos by natural-language description (MobileCLIP2) and copy text directly from images (PaddleOCR PP-OCRv5). - **People & Places**: Face clustering (YuNet + MobileFaceNet) with merge controls plus an interactive OpenStreetMap photo map. - **Collections & <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-bn5prs-photon_gallery",
+    "license": "NOASSERTION",
+    "charCount": 326
+  },
+  {
+    "id": "dat_9fce38629455_my812tut",
+    "createdAt": "2026-12-29T01:29:10.565Z",
+    "updatedAt": "2026-12-29T01:29:10.565Z",
+    "hash": "fa0a556e94247650b5b2e5b438d8bdb5dd304555bc9cb3d5eb47dfdbca4d4efc",
+    "text": "<|user|> Jelaskan konsep Photon_Gallery (kotlin) <|assistant|> Albums**: Auto-grouped documents, capture modes, favorites, screenshots, videos, separate same-name albums with merge toggle, and folder exclusions. - **Editor & Stitch Tool**: Filters, color adjustments, markup (pen, highlighter, blur redaction, text), and <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-bn5prs-photon_gallery",
+    "license": "NOASSERTION",
+    "charCount": 328
+  },
+  {
+    "id": "dat_c35698df075d_my812ueg",
+    "createdAt": "2026-12-29T01:29:11.272Z",
+    "updatedAt": "2026-12-29T01:29:11.272Z",
+    "hash": "f86bded4a0ee1c5a4d72e47c6c77fc53d57663408758d77dc77bd38871b2e73d",
+    "text": "<|user|> Jelaskan konsep Photon_Gallery (kotlin) <|assistant|> multi-frame stitching. - **Cleaner & Trash**: Perceptual duplicate detection and soft-delete trash ordered by deletion time. - **Private Space**: Biometric and PIN-locked vault hidden from Android's media store. --- Network Usage & Privacy Photon Gallery <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-bn5prs-photon_gallery",
+    "license": "NOASSERTION",
+    "charCount": 325
   }
 ]
