@@ -97108,5 +97108,83 @@
     "source": "gh-auto-asachs01-beacon",
     "license": "MIT",
     "charCount": 318
+  },
+  {
+    "id": "dat_154340d97bde_my81byna",
+    "createdAt": "2026-12-29T01:36:16.678Z",
+    "updatedAt": "2026-12-29T01:36:16.678Z",
+    "hash": "642d4efef09139dea2a940d422f4c80c3cda8c5c8cebf57d9462a013ef0ea9fa",
+    "text": "<|user|> Jelaskan konsep insomnia (rest-api) <|assistant|> Insomnia API Client Insomnia is an open-source, cross-platform API client for GraphQL, REST, WebSockets, Server-Sent Events (SSE), gRPC and any other HTTP compatible protocol. With Insomnia you can: - **Debug APIs** using the most popular protocols and formats. <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-kong-insomnia",
+    "license": "Apache-2.0",
+    "charCount": 328
+  },
+  {
+    "id": "dat_d8fa1cfed1bd_my81bz5e",
+    "createdAt": "2026-12-29T01:36:17.330Z",
+    "updatedAt": "2026-12-29T01:36:17.330Z",
+    "hash": "5a3156cdfd9b872803e5b997e18d61adf7fcff91368560f09ada36d5f19a19b7",
+    "text": "<|user|> Jelaskan konsep insomnia (rest-api) <|assistant|> - **Design APIs** using the native OpenAPI editor and visual preview. - **Test APIs** using native test suites and collection runner. - **Mock APIs** using a cloud or self-hosted mocking server. - **Build CI/CD pipelines** using the native Insomnia CLI for <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-kong-insomnia",
+    "license": "Apache-2.0",
+    "charCount": 323
+  },
+  {
+    "id": "dat_cc25daa94500_my81bzvg",
+    "createdAt": "2026-12-29T01:36:18.268Z",
+    "updatedAt": "2026-12-29T01:36:18.268Z",
+    "hash": "c1463ea13f15779b6fdd7d8abc9913c9376372bc03f908e7a994a704a9a9b7a0",
+    "text": "<|user|> Jelaskan konsep insomnia (rest-api) <|assistant|> linting and testing. - **Collaborate with others** using the many collaboration features. - **And more** including the ability to use 3rd party plugins. The following storage options are supported for your Insomnia projects, collections, design specs and all <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-kong-insomnia",
+    "license": "Apache-2.0",
+    "charCount": 325
+  },
+  {
+    "id": "dat_95bd15a9c8e8_my81c084",
+    "createdAt": "2026-12-29T01:36:18.724Z",
+    "updatedAt": "2026-12-29T01:36:18.724Z",
+    "hash": "fc27d31111abb0257b9afc8a6ed5fa67e4e74ea9b3152a61d598f375daafd66c",
+    "text": "<|user|> Jelaskan konsep insomnia (rest-api) <|assistant|> other resources: - **Local Vault**: for 100% local storage of collections, design specs and every other resource. - **Git Sync**: for Git storage using any 3rd party Git repository, without going through the cloud. - **Cloud Sync**: for cloud collaboration, <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-kong-insomnia",
+    "license": "Apache-2.0",
+    "charCount": 324
+  },
+  {
+    "id": "dat_5a7a72f4f978_my81c0ig",
+    "createdAt": "2026-12-29T01:36:19.096Z",
+    "updatedAt": "2026-12-29T01:36:19.096Z",
+    "hash": "a84a1dcbfbeea0eefe560faaf3b65ac00d3442034b09ee5d9c3f0f44f2b89b03",
+    "text": "<|user|> Jelaskan konsep insomnia (rest-api) <|assistant|> optionally end-to-end encrypted (E2EE) in the cloud. Get started for free Insomnia is available for Mac, Windows, and Linux and can be downloaded from the website: **https://insomnia.rest** Account & Subscriptions You can use Insomnia without an account with <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-kong-insomnia",
+    "license": "Apache-2.0",
+    "charCount": 325
+  },
+  {
+    "id": "dat_93b0b48cf9e8_my81c8ry",
+    "createdAt": "2026-12-29T01:36:29.806Z",
+    "updatedAt": "2026-12-29T01:36:29.806Z",
+    "hash": "2026efb856d2f01ac98e5ccdcfc4ba598c28da8090ca24843a319fe2c6b40519",
+    "text": "<|user|> Jelaskan konsep insomnia (rest-api) <|assistant|> the local **Scratch Pad**, or you can create an account for free to get access to the full capabilities of the product. Even with an account, Insomnia only stores your projects and files accordingly to the **storage backend** that you have selected, which can <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-kong-insomnia",
+    "license": "Apache-2.0",
+    "charCount": 326
   }
 ]
