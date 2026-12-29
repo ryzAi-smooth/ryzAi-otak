@@ -97966,5 +97966,83 @@
     "source": "gh-auto-thejaustin-shizukuplus",
     "license": "Apache-2.0",
     "charCount": 321
+  },
+  {
+    "id": "dat_f5c4e094f192_my82871g",
+    "createdAt": "2026-12-29T02:01:20.548Z",
+    "updatedAt": "2026-12-29T02:01:20.548Z",
+    "hash": "fe0075ce82139f40cd76725f77a13ea3f4273de36afc7dff67eb6a7e35963edc",
+    "text": "<|user|> Jelaskan konsep mitchIvin-xp (javascript) <|assistant|> MitchIvin XP An interactive Windows XP desktop in your browser. Explore Mitch Ivin's work, play some music, and stay for a game. **Explore the desktop** Works on desktop and phone. Open the site, log in, and dig around. On the desktop - **Portfolio.** Browse <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-mitchivin-mitchivin-xp",
+    "license": "open-source",
+    "charCount": 331
+  },
+  {
+    "id": "dat_ecd8a2a3ede7_my8287jy",
+    "createdAt": "2026-12-29T02:01:21.214Z",
+    "updatedAt": "2026-12-29T02:01:21.214Z",
+    "hash": "065bac981084319e2265025ef850d29a08b810fe658b32799b6fce5e3ce6eebb",
+    "text": "<|user|> Jelaskan konsep mitchIvin-xp (javascript) <|assistant|> My Projects, learn about Mitch, view his resume, or get in touch from the desktop. - **Music.** Listen with iPod Classic or switch between Media Player's Headspace and Corona skins. - **Games.** Open PSP, Game Boy Color, Minesweeper and 3D Pinball, or revisit <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-mitchivin-mitchivin-xp",
+    "license": "open-source",
+    "charCount": 332
+  },
+  {
+    "id": "dat_e52cdd732eba_my8287si",
+    "createdAt": "2026-12-29T02:01:21.522Z",
+    "updatedAt": "2026-12-29T02:01:21.523Z",
+    "hash": "c98b3fdc9422d74817203cc26005c691b719a448426c0d96cf2bf78e80890292",
+    "text": "<|user|> Jelaskan konsep mitchIvin-xp (javascript) <|assistant|> the World of Warcraft login screen. - **Other programs.** Chat with MitchBot in Live Messenger, draw in Paint, or write a note in Notepad. - **Desktop controls.** Move windows, arrange shortcuts, and explore the menus. The CRT effect can be turned on or off. <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-mitchivin-mitchivin-xp",
+    "license": "open-source",
+    "charCount": 331
+  },
+  {
+    "id": "dat_b520c4a554c7_my8287z5",
+    "createdAt": "2026-12-29T02:01:21.761Z",
+    "updatedAt": "2026-12-29T02:01:21.761Z",
+    "hash": "d7d3f5ba2ab6c7e23edb09360244bddd3aa9eef9b2bfb642cf36d1f87b2c8006",
+    "text": "<|user|> Jelaskan konsep mitchIvin-xp (javascript) <|assistant|> Get started 1. Open mitchivin.com and select Mitch's login tile. 2. Double-click a desktop icon, or double-tap on your phone. 3. Open Start to find more programs. Right-click on desktop or long-press on phone for context menus. Some programs are available on <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-mitchivin-mitchivin-xp",
+    "license": "open-source",
+    "charCount": 331
+  },
+  {
+    "id": "dat_722bad322475_my82888u",
+    "createdAt": "2026-12-29T02:01:22.110Z",
+    "updatedAt": "2026-12-29T02:01:22.110Z",
+    "hash": "6633031e93f109424e5f6cbff8eb53f9eae041c4ffb4122a134cf4290f81c2ef",
+    "text": "<|user|> Jelaskan konsep mitchIvin-xp (javascript) <|assistant|> desktop only. This repository contains public product information. The application source is not published here. Related - DoodleDev - PSP - Game Boy - Game Boy Color - BUDDY - iPod Classic - iPod Original - Kindle Keyboard - OP-XY - OP-1 Field - Rugby 08 - <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-mitchivin-mitchivin-xp",
+    "license": "open-source",
+    "charCount": 330
+  },
+  {
+    "id": "dat_e2b3d3c732d5_my8288fu",
+    "createdAt": "2026-12-29T02:01:22.362Z",
+    "updatedAt": "2026-12-29T02:01:22.362Z",
+    "hash": "3944ead208230c026c91773a3e9b73008df5ddb08daf25dc9c3f04c05509c227",
+    "text": "<|user|> Jelaskan konsep mitchIvin-xp (javascript) <|assistant|> Frostbolt Player - uScore Credits Built by Mitch Ivin. - XP.css by botoxparty - JS Paint by Isaiah Odhner - WLMOnline by Anna Rodrigues - WoWLoginScreens by Xiexe - GameBoy-Online by Grant Galitz - 98.js by 1j01 - Minesweeper by Jon Ziebell (desktop, via <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-mitchivin-mitchivin-xp",
+    "license": "open-source",
+    "charCount": 327
   }
 ]
