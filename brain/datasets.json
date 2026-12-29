@@ -97498,5 +97498,83 @@
     "source": "gh-auto-r-uby-dev-llm",
     "license": "MIT",
     "charCount": 315
+  },
+  {
+    "id": "dat_05346109b54f_my81pbhi",
+    "createdAt": "2026-12-29T01:46:39.846Z",
+    "updatedAt": "2026-12-29T01:46:39.846Z",
+    "hash": "f1a1226a14f4c0676b19bac4a4a70bd5a3f0a652faca83867239ffa91b7ce3c0",
+    "text": "<|user|> Jelaskan konsep anymd (rag) <|assistant|> anymd PDF, Word, PowerPoint, Excel, EPUB, HTML and web pages, images (OCR), audio and video (metadata, subtitles, transcripts). A fast Rust MCP server and CLI that runs on your machine. No API key. Need verifiable PDF quote checks and video frames? Get anymd <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-sylphxai-anymd",
+    "license": "MIT",
+    "charCount": 317
+  },
+  {
+    "id": "dat_836dd5c2513a_my81pbng",
+    "createdAt": "2026-12-29T01:46:40.060Z",
+    "updatedAt": "2026-12-29T01:46:40.060Z",
+    "hash": "a0770fca1f6de48569c35b62db7882b1985c1733da8578088b843fab8c5706a4",
+    "text": "<|user|> Jelaskan konsep anymd (rag) <|assistant|> Pro to verify PDF quotes and cite exact video frames offline for US$29 once. Install · Benchmarks · Tools · CLI · Formats · Docs · Studio · Pro, US$29 once Formerly **pdf-reader-mcp**. Migrating from pdf-reader-mcp A real, unedited terminal recording <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-sylphxai-anymd",
+    "license": "MIT",
+    "charCount": 309
+  },
+  {
+    "id": "dat_0bd92f10caac_my81pbtr",
+    "createdAt": "2026-12-29T01:46:40.287Z",
+    "updatedAt": "2026-12-29T01:46:40.287Z",
+    "hash": "044f0f47b1de469af78f94ed5f9b66beff5c610d3a251699e0afaa989e9c320e",
+    "text": "<|user|> Jelaskan konsep anymd (rag) <|assistant|> (asciinema + agg, script ). The last command is ryzAi answering from the PDF through the anymd MCP server. ```bash npx -y @sylphx/anymd setup # add anymd to every MCP client on this machine npx -y @sylphx/anymd setup --client cursor,ryzAi-code,ryzAi # or only <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-sylphxai-anymd",
+    "license": "MIT",
+    "charCount": 318
+  },
+  {
+    "id": "dat_700dea88ff7f_my81pc24",
+    "createdAt": "2026-12-29T01:46:40.588Z",
+    "updatedAt": "2026-12-29T01:46:40.588Z",
+    "hash": "b8e66d7186bc6efb6a5bb311d676f9b0e410ff25ee2a29df95af5b39c63a025b",
+    "text": "<|user|> Jelaskan konsep anymd (rag) <|assistant|> the clients you name npx -y @sylphx/anymd report.pdf > report.md # or convert from the shell ``` From PyPI: `pip install anymd` to install the CLI and Python API, or `uvx anymd` to run the CLI without a separate install. Also on Homebrew (`brew install <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-sylphxai-anymd",
+    "license": "MIT",
+    "charCount": 311
+  },
+  {
+    "id": "dat_ab348e5f5ae2_my81pc8u",
+    "createdAt": "2026-12-29T01:46:40.830Z",
+    "updatedAt": "2026-12-29T01:46:40.830Z",
+    "hash": "22a2d8f6fc2e57592af4fe253eb7cbb80cbf493aa63d032abe8278bdfd044034",
+    "text": "<|user|> Jelaskan konsep anymd (rag) <|assistant|> sylphxai/tap/anymd`), crates.io (`cargo install anymd`) and Docker (`ghcr.io/sylphxai/anymd`). See every install option. **Head to head on the same 38 documents** (AgentDocBench score · time for all 38 · output tokens): - vs Docling: **96.4** vs 93.0 · **11.5 <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-sylphxai-anymd",
+    "license": "MIT",
+    "charCount": 318
+  },
+  {
+    "id": "dat_e3770096d452_my81pcj1",
+    "createdAt": "2026-12-29T01:46:41.197Z",
+    "updatedAt": "2026-12-29T01:46:41.197Z",
+    "hash": "5eaa351e46801c8157d80acf793dfca7aca48d4dde97bb1d2008212fcc9f3e07",
+    "text": "<|user|> Jelaskan konsep anymd (rag) <|assistant|> s** vs 2,432.4 s · **14% fewer tokens** - vs Kreuzberg: **96.4** vs 81.7 · **11.5 s** vs 16.0 s · **19% fewer tokens** - vs Unstructured: **96.4** vs 81.2 · **11.5 s** vs 346.5 s · **11% fewer tokens** - vs MarkItDown: **96.4** vs 76.8 · **11.5 s** vs 75.6 s · <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-sylphxai-anymd",
+    "license": "MIT",
+    "charCount": 319
   }
 ]
