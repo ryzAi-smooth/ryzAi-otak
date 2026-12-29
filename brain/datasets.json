@@ -99058,5 +99058,83 @@
     "source": "gh-auto-gunkl-climateadvisor",
     "license": "MIT",
     "charCount": 325
+  },
+  {
+    "id": "dat_1868bde03eab_my82s4uy",
+    "createdAt": "2026-12-29T02:16:50.842Z",
+    "updatedAt": "2026-12-29T02:16:50.842Z",
+    "hash": "a8cc87814adcfe493354ca87e21fad952c0f6f3b45815699dac78efbea56a0aa",
+    "text": "<|user|> Jelaskan konsep academic-commercialization-agent (ai-agent) <|assistant|> Academic Commercialization Assessment Agent **Paper in, cited commercialization triage out.** A multi-agent LLM pipeline turns a research paper or topic into a scorecard for technology readiness, manufacturing, patents and market, with citations to registered <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-shuxiachai-academic-commercialization-agent",
+    "license": "MIT",
+    "charCount": 350
+  },
+  {
+    "id": "dat_c962b4c2741e_my82s5fp",
+    "createdAt": "2026-12-29T02:16:51.589Z",
+    "updatedAt": "2026-12-29T02:16:51.589Z",
+    "hash": "75b8b94f210823ea65b9a882a354cdde653247ed28ff0aaf64dd2e889adb0a85",
+    "text": "<|user|> Jelaskan konsep academic-commercialization-agent (ai-agent) <|assistant|> sources and the risks spelled out. Its experiments are published with their protocols, failures included. **▶ Read a finished report — no key, no sign-up** · Open the application · Run locally · 中文 *A real run from 2026-11-20 (perovskite-silicon tandem solar <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-shuxiachai-academic-commercialization-agent",
+    "license": "MIT",
+    "charCount": 349
+  },
+  {
+    "id": "dat_8694d55bc024_my82s5yj",
+    "createdAt": "2026-12-29T02:16:52.267Z",
+    "updatedAt": "2026-12-29T02:16:52.267Z",
+    "hash": "ed4e85fe2f5b32afffe98a0b8273001ad78aff35533758ef0aa3a439aadb302c",
+    "text": "<|user|> Jelaskan konsep academic-commercialization-agent (ai-agent) <|assistant|> cells, `ryzAi-opus-5-5`, for a technology transfer office deciding whether to license), captured the same day in the current interface from a local copy. The form shows the topic and context the run was started with; the finished run is then opened from the <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-shuxiachai-academic-commercialization-agent",
+    "license": "MIT",
+    "charCount": 348
+  },
+  {
+    "id": "dat_53e3b4832b8e_my82s64b",
+    "createdAt": "2026-12-29T02:16:52.475Z",
+    "updatedAt": "2026-12-29T02:16:52.475Z",
+    "hash": "b044ea7ae58ce123ef93e520ebf8770ff921ab541f89f7d2b51744483e984e43",
+    "text": "<|user|> Jelaskan konsep academic-commercialization-agent (ai-agent) <|assistant|> history list. The recording made no model or search request. It is one run on one model, not a benchmark.* Try it | Way in | What you need --- | **Read sample reports** | Nothing. Seven finished assessments, one in Chinese and one with a decision context and <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-shuxiachai-academic-commercialization-agent",
+    "license": "MIT",
+    "charCount": 349
+  },
+  {
+    "id": "dat_b256146242fe_my82s6my",
+    "createdAt": "2026-12-29T02:16:53.146Z",
+    "updatedAt": "2026-12-29T02:16:53.146Z",
+    "hash": "f49f5d08e504a2748888d16d359954dc5221af9a2f80700dcfc670cae88049b8",
+    "text": "<|user|> Jelaskan konsep academic-commercialization-agent (ai-agent) <|assistant|> its stated conclusion; opening one makes no model or search request | Open samples | | **Run a new analysis online** | A free account (email and password; sign-up is open) with your own LLM API key and model plus a Tavily or Serper search key, which your runs <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-shuxiachai-academic-commercialization-agent",
+    "license": "MIT",
+    "charCount": 350
+  },
+  {
+    "id": "dat_0bb27633c655_my82s73c",
+    "createdAt": "2026-12-29T02:16:53.736Z",
+    "updatedAt": "2026-12-29T02:16:53.736Z",
+    "hash": "cb59681f7e2bc604e13f2b4064998cf26935faadba6265c21618cf4d4e6c9b24",
+    "text": "<|user|> Jelaskan konsep academic-commercialization-agent (ai-agent) <|assistant|> are billed to. Incurs provider usage | Open the app | | **Try the keyless local demo** | Python 3.11 or 3.12 and uv; no keys or account | Try the interface without keys | | **Run it on your machine** | Python 3.11 or 3.12, uv and your own keys | Quick start | <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-shuxiachai-academic-commercialization-agent",
+    "license": "MIT",
+    "charCount": 350
   }
 ]
