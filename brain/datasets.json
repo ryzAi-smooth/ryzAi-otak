@@ -98980,5 +98980,83 @@
     "source": "gh-auto-proyecto26-projectx",
     "license": "MIT",
     "charCount": 323
+  },
+  {
+    "id": "dat_339f8bf9465c_my82ogxt",
+    "createdAt": "2026-12-29T02:13:59.873Z",
+    "updatedAt": "2026-12-29T02:13:59.873Z",
+    "hash": "c10b0df84f81064ab3b0ace97447079ee80c346dfc0eb1f9c2a2f029596c7314",
+    "text": "<|user|> Jelaskan konsep ClimateAdvisor (python) <|assistant|> Climate Advisor for Home Assistant Climate Advisor runs your thermostat from the weather forecast, your daily schedule, occupancy and your door and window sensors. It learns how your house heats and cools, and tells you when opening or closing the windows <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-gunkl-climateadvisor",
+    "license": "MIT",
+    "charCount": 326
+  },
+  {
+    "id": "dat_00af01a42bcb_my82oh96",
+    "createdAt": "2026-12-29T02:14:00.282Z",
+    "updatedAt": "2026-12-29T02:14:00.282Z",
+    "hash": "7f5646e54bc1dc24f977a7d4a0e1cfa13a9eb51cde03756df0b5261ceddf9f3d",
+    "text": "<|user|> Jelaskan konsep ClimateAdvisor (python) <|assistant|> would help. *Screenshots show a simulated example house.* | Temperature forecast | Status | ---| | | 24-hour view | Analysis | ---| | **Rooms** **Your week** Ask Home Assistant's assistant Ask about your heating and cooling in plain words, by voice or chat. <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-gunkl-climateadvisor",
+    "license": "MIT",
+    "charCount": 328
+  },
+  {
+    "id": "dat_d6dc3d9e3486_my82ohi8",
+    "createdAt": "2026-12-29T02:14:00.608Z",
+    "updatedAt": "2026-12-29T02:14:00.608Z",
+    "hash": "cc81c61c8e4f798a637700274a711f45458c5fd9684c475102804499cae05a29",
+    "text": "<|user|> Jelaskan konsep ClimateAdvisor (python) <|assistant|> Home Assistant's own assistant answers from what Climate Advisor knows about your house: today's plan, what it is doing and why, how long the heating ran today, when the next high-cost hours are, which registers to adjust, how to set up each feature, what you <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-gunkl-climateadvisor",
+    "license": "MIT",
+    "charCount": 330
+  },
+  {
+    "id": "dat_a40a3f3d0daa_my82ohw3",
+    "createdAt": "2026-12-29T02:14:01.107Z",
+    "updatedAt": "2026-12-29T02:14:01.107Z",
+    "hash": "f5d386c6d69defcdfa35bfd81713e8efdb9c2a31328bbd41f17ed5edc41d0dff",
+    "text": "<|user|> Jelaskan konsep ClimateAdvisor (python) <|assistant|> haven't set up yet and what to fix. For a ventilator, smart vents, changing electricity prices or your heating cost, it also gives you a ready-made example with your zone's entity names filled in. It works with the AI conversation agent you already have; see <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-gunkl-climateadvisor",
+    "license": "MIT",
+    "charCount": 329
+  },
+  {
+    "id": "dat_51887a5fcfd1_my82oi5i",
+    "createdAt": "2026-12-29T02:14:01.446Z",
+    "updatedAt": "2026-12-29T02:14:01.446Z",
+    "hash": "c13f844111177cd906f34c2b9473a22752debdf2a98ab2979d98c249776d9869",
+    "text": "<|user|> Jelaskan konsep ClimateAdvisor (python) <|assistant|> Assistant options. What it does - Each morning it classifies the day from the forecast (hot, warm, mild, cool or cold) and sends a short briefing: what it will do, and what you can do, such as opening the windows in the morning. - It keeps the house inside <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-gunkl-climateadvisor",
+    "license": "MIT",
+    "charCount": 327
+  },
+  {
+    "id": "dat_8c7b4d1a613c_my82oin8",
+    "createdAt": "2026-12-29T02:14:02.084Z",
+    "updatedAt": "2026-12-29T02:14:02.084Z",
+    "hash": "f7e3265e20c2e77ea4808ddb7376b7d1147aa0f1899d3fb19be8e4b71364a6c1",
+    "text": "<|user|> Jelaskan konsep ClimateAdvisor (python) <|assistant|> your comfort range by setting one heat or cool setpoint at the edge of the range, and changes it at wake-up, bedtime and when you leave or come home. You choose how long it waits after everyone leaves, so a short errand changes nothing. - Your week, your <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-gunkl-climateadvisor",
+    "license": "MIT",
+    "charCount": 325
   }
 ]
