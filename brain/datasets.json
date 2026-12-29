@@ -94209,5 +94209,83 @@
     "source": "gh-auto-kitionai-kition",
     "license": "Apache-2.0",
     "charCount": 323
+  },
+  {
+    "id": "dat_4cf96b27ad5d_my7yxth3",
+    "createdAt": "2026-12-29T00:29:17.559Z",
+    "updatedAt": "2026-12-29T00:29:17.559Z",
+    "hash": "523795d92196237ee19c25a2d29a45f2f4013d6b33fe904c016dbb9295b0c17b",
+    "text": "<|user|> Jelaskan konsep V-Agent (ai-agent) <|assistant|> V-Agent **A local-first AI agent for Windows.** Run GGUF models on your own PC with four local engines (or your own custom builds), or connect an ryzAi / ryzAi / Azure / ryzAi API. V-Agent brings prompt-cache reuse, agent memory and reusable skills, scheduled <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-isvalorum-v-agent",
+    "license": "Apache-2.0",
+    "charCount": 325
+  },
+  {
+    "id": "dat_ff6a75779a2b_my7yxuj3",
+    "createdAt": "2026-12-29T00:29:18.927Z",
+    "updatedAt": "2026-12-29T00:29:18.927Z",
+    "hash": "ea1700e2dd016bcb66c3022898fdbc25ee35f430377cbdb90174e86dd990b83c",
+    "text": "<|user|> Jelaskan konsep V-Agent (ai-agent) <|assistant|> tasks, built-in web search, document reading, browser tools and clear per-action permissions. Windows 10/11 · x64 · free and open source · no account, no telemetry **Website** · Discussions · Architecture · Quality · Local API · Changelog > [!IMPORTANT] > <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-isvalorum-v-agent",
+    "license": "Apache-2.0",
+    "charCount": 321
+  },
+  {
+    "id": "dat_7fef775ebc8f_my7yxus2",
+    "createdAt": "2026-12-29T00:29:19.250Z",
+    "updatedAt": "2026-12-29T00:29:19.250Z",
+    "hash": "f68e2ca8ae0e67435987b7b3a986d698de18f264d050df7eed9cda7b72fee71d",
+    "text": "<|user|> Jelaskan konsep V-Agent (ai-agent) <|assistant|> **Built and tested independently, funded 100% out-of-pocket.** > > V-Agent has no ads, no accounts and no telemetry. If it helps you in your day-to-day work, consider > supporting it on Ko-fi. Every contribution goes into the hardware and > compute time used <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-isvalorum-v-agent",
+    "license": "Apache-2.0",
+    "charCount": 324
+  },
+  {
+    "id": "dat_b3695895e96f_my7yxv5u",
+    "createdAt": "2026-12-29T00:29:19.746Z",
+    "updatedAt": "2026-12-29T00:29:19.746Z",
+    "hash": "a7e694256fbc3f2ade23b6ca59babd95f86087c737bca57de119daa2be6779b2",
+    "text": "<|user|> Jelaskan konsep V-Agent (ai-agent) <|assistant|> to test new models, engines and releases, and helps support my university studies. Install 1. Download `V-Agent_ _x64-setup.exe` from the latest release. 2. Run it. No administrator rights are needed; by default V-Agent installs in <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-isvalorum-v-agent",
+    "license": "Apache-2.0",
+    "charCount": 297
+  },
+  {
+    "id": "dat_a7f4a0e18d0d_my7yxvds",
+    "createdAt": "2026-12-29T00:29:20.032Z",
+    "updatedAt": "2026-12-29T00:29:20.032Z",
+    "hash": "b509ad00357e6cf6943f0bb7d189a1753fdfec901eead8d598d6c88664116a08",
+    "text": "<|user|> Jelaskan konsep V-Agent (ai-agent) <|assistant|> `%LOCALAPPDATA%\\Programs\\V-Agent` and keeps your chats, settings, engines and models in `%LOCALAPPDATA%\\V-Agent-Data`. 3. Pick one of the 14 languages and follow the optional tour to choose an engine (or connect an API) and add a model. > [!NOTE] > **\"Windows <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-isvalorum-v-agent",
+    "license": "Apache-2.0",
+    "charCount": 325
+  },
+  {
+    "id": "dat_5b9238356923_my7yxvm6",
+    "createdAt": "2026-12-29T00:29:20.334Z",
+    "updatedAt": "2026-12-29T00:29:20.334Z",
+    "hash": "3ebe050d6f5238ed913d3cc01536a37d720fd7013a52024068fa357638ed9cea",
+    "text": "<|user|> Jelaskan konsep V-Agent (ai-agent) <|assistant|> protected your PC\".** The installer is not signed with a paid Microsoft certificate yet, so > SmartScreen warns about new downloads. Click **More info → Run anyway** only for installers from this > repository's Releases. To check a download first, > run <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-isvalorum-v-agent",
+    "license": "Apache-2.0",
+    "charCount": 319
   }
 ]
