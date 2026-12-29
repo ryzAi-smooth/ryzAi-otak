@@ -95457,5 +95457,83 @@
     "source": "gh-auto-bitwarden-android",
     "license": "GPL-3.0",
     "charCount": 321
+  },
+  {
+    "id": "dat_5abb3fb46243_my7zsxeo",
+    "createdAt": "2026-12-29T00:53:28.992Z",
+    "updatedAt": "2026-12-29T00:53:28.992Z",
+    "hash": "a26a92743f2380f17258ac9441ed6c87a8cd9867faac1257302269df79ad64e0",
+    "text": "<|user|> Jelaskan konsep amethyst (kotlin) <|assistant|> Amethyst Nostr Client for Android Join the social network you control. Download and Install Android Desktop | OS | CLI install | Direct download | --- | macOS (Apple Silicon) | `brew install --cask amethyst-nostr` | .dmg arm64 | | Windows 10/11 | `winget <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-vitorpamplona-amethyst",
+    "license": "MIT",
+    "charCount": 319
+  },
+  {
+    "id": "dat_d97f37322601_my7zsxny",
+    "createdAt": "2026-12-29T00:53:29.326Z",
+    "updatedAt": "2026-12-29T00:53:29.326Z",
+    "hash": "47d01f9ccb39da5922b41f2b25e8e152f82a7d747764cff0958dfcf0d7191e39",
+    "text": "<|user|> Jelaskan konsep amethyst (kotlin) <|assistant|> install VitorPamplona.Amethyst` | .msi · .zip portable | | Debian/Ubuntu | — | .deb | | Fedora/RHEL/openSUSE | — | .rpm | | Any Linux (Flatpak) | — | .flatpak | | Any glibc Linux | — | AppImage · .tar.gz | **Linux phones and tablets** (Phosh, Plasma Mobile): <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-vitorpamplona-amethyst",
+    "license": "MIT",
+    "charCount": 323
+  },
+  {
+    "id": "dat_26a833f9021c_my7zsxxn",
+    "createdAt": "2026-12-29T00:53:29.675Z",
+    "updatedAt": "2026-12-29T00:53:29.675Z",
+    "hash": "1ab8dd3e783526b01f5824041da0601c8e6b6ba585afacc629152241a0e6f411",
+    "text": "<|user|> Jelaskan konsep amethyst (kotlin) <|assistant|> take the `linux-arm64.flatpak`, or the `aarch64.AppImage` where the distribution uses glibc. postmarketOS, Alpine and Chimera use musl, so there only the Flatpak runs. See BUILDING.md. _Coming soon (separate PR): Scoop (Windows), AUR (Arch Linux)._ **Build <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-vitorpamplona-amethyst",
+    "license": "MIT",
+    "charCount": 321
+  },
+  {
+    "id": "dat_a5c70ffdb8ab_my7zsyah",
+    "createdAt": "2026-12-29T00:53:30.137Z",
+    "updatedAt": "2026-12-29T00:53:30.137Z",
+    "hash": "a9c12bdd77bb440372571f1682a7c961717171e0c991656ca11a3f820ca40e59",
+    "text": "<|user|> Jelaskan konsep amethyst (kotlin) <|assistant|> from source:** see BUILDING.md. **Install troubleshooting** (Gatekeeper / SmartScreen / AppImage): see BUILDING.md § Troubleshooting installs. Verifying the APK signature If you sideload Amethyst (Obtainium, GitHub Releases, Zap Store), verify that your APK is <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-vitorpamplona-amethyst",
+    "license": "MIT",
+    "charCount": 325
+  },
+  {
+    "id": "dat_00c8b9ce60ff_my7zsymx",
+    "createdAt": "2026-12-29T00:53:30.585Z",
+    "updatedAt": "2026-12-29T00:53:30.585Z",
+    "hash": "fba57d9fd09ee11bc821d7cf46a9091d0cdbc01c26991fffd0740580e9b0c713",
+    "text": "<|user|> Jelaskan konsep amethyst (kotlin) <|assistant|> signed by the official release key before installing. All official Amethyst APKs — both the `googleplay` and `fdroid` flavors — are signed with the same certificate, whose SHA-256 fingerprint is: ``` <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-vitorpamplona-amethyst",
+    "license": "MIT",
+    "charCount": 264
+  },
+  {
+    "id": "dat_3f546d3825e3_my7zsyzp",
+    "createdAt": "2026-12-29T00:53:31.045Z",
+    "updatedAt": "2026-12-29T00:53:31.046Z",
+    "hash": "31668a3a7d74159b996892836d7542768749e38825224dbac8bc9fc2388ccf44",
+    "text": "<|user|> Jelaskan konsep amethyst (kotlin) <|assistant|> C2:D0:AA:86:BC:B6:B6:20:90:56:1A:41:BB:E3:36:E9:8B:78:C2:D0:21:0A:49:8D:C8:85:F2:8E:13:48:CF:17 ``` To check a downloaded APK yourself, run (`apksigner` ships with the Android SDK build-tools): ```bash apksigner verify --print-certs amethyst-*.apk ``` and <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-vitorpamplona-amethyst",
+    "license": "MIT",
+    "charCount": 320
   }
 ]
