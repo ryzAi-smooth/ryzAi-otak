@@ -95301,5 +95301,83 @@
     "source": "gh-auto-open-atmos-pysdm",
     "license": "GPL-3.0",
     "charCount": 319
+  },
+  {
+    "id": "dat_5d221f1471d8_my7zostk",
+    "createdAt": "2026-12-29T00:50:16.424Z",
+    "updatedAt": "2026-12-29T00:50:16.424Z",
+    "hash": "eb9941ef118d10ba0bcec0727f8e710e69a4d3c267f7ee35ccdf3cf20a940d09",
+    "text": "<|user|> Jelaskan konsep Forven (python) <|assistant|> A self-hosted workspace where AI agents research crypto trading strategies, and a strict evidence pipeline decides which ones deserve your attention. --- > [!WARNING] > **Forven 1.0.0 is research software.** Paper mode is the default and the only supported <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-judder659-forven",
+    "license": "AGPL-3.0",
+    "charCount": 319
+  },
+  {
+    "id": "dat_1e50137de6fe_my7zote5",
+    "createdAt": "2026-12-29T00:50:17.165Z",
+    "updatedAt": "2026-12-29T00:50:17.165Z",
+    "hash": "68e5bb718ea73e287f61250c73e8a298ae87f19303b9f5f4a3a6798a4f861b06",
+    "text": "<|user|> Jelaskan konsep Forven (python) <|assistant|> execution mode. It simulates fills. Testnet sends orders to a test exchange. Mainnet can spend real funds, including during probation. Neither a backtest nor a paper result establishes profitability. See the disclaimer. What you can do Start with a built-in <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-judder659-forven",
+    "license": "AGPL-3.0",
+    "charCount": 320
+  },
+  {
+    "id": "dat_62ffac7d6cdf_my7zots8",
+    "createdAt": "2026-12-29T00:50:17.672Z",
+    "updatedAt": "2026-12-29T00:50:17.672Z",
+    "hash": "30f3b4be75187aa72829c637f720f09ff00d03c98e58ce5fa89724e736636934",
+    "text": "<|user|> Jelaskan konsep Forven (python) <|assistant|> strategy and historical BTC prices on your own machine. You can run a manual backtest, read the report and compare results without an AI subscription or an exchange account. There is no Forven account. Connecting a provider sends requests and relevant context <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-judder659-forven",
+    "license": "AGPL-3.0",
+    "charCount": 322
+  },
+  {
+    "id": "dat_56edce17f5b4_my7zou4h",
+    "createdAt": "2026-12-29T00:50:18.113Z",
+    "updatedAt": "2026-12-29T00:50:18.113Z",
+    "hash": "79944022d4a70008aa149917308bebf90615c0f448f12bba85892fa30135fc53",
+    "text": "<|user|> Jelaskan konsep Forven (python) <|assistant|> to that provider and can incur charges. - **Research** covers data coverage, Strategy Creator, manual backtests, searchable history and The Forge. Reports show their engine version, costs and missing observations. - **Trading** separates simulated fills, <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-judder659-forven",
+    "license": "AGPL-3.0",
+    "charCount": 317
+  },
+  {
+    "id": "dat_a018a3517139_my7zout5",
+    "createdAt": "2026-12-29T00:50:19.001Z",
+    "updatedAt": "2026-12-29T00:50:19.001Z",
+    "hash": "ee9f8943bfa0aba4a633da1a26e4d8f867151f3989eb3aa4ebd5e663f19cd001",
+    "text": "<|user|> Jelaskan konsep Forven (python) <|assistant|> exchange activity and the combined trade history. Risk shows limits and the kill switch. - **Automation** includes AI research agents, Brain and Bot Factory. Create a grid, DCA, signal follower or AI bot, replay its saved settings and compare results in Arena. <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-judder659-forven",
+    "license": "AGPL-3.0",
+    "charCount": 323
+  },
+  {
+    "id": "dat_89e6a9a992fc_my7zov0e",
+    "createdAt": "2026-12-29T00:50:19.262Z",
+    "updatedAt": "2026-12-29T00:50:19.262Z",
+    "hash": "26dc99dfaa5452bed73b1d51567da7acf6bf307b458af21c59d62e0a3c948c88",
+    "text": "<|user|> Jelaskan konsep Forven (python) <|assistant|> - **System** includes pipeline activity in Operations, Diagnostics, Integrations and Settings. Use the agent client or MCP server to inspect the same backend from other tools. Quick start from source **Already used Forven on this machine?** Read the upgrade <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-judder659-forven",
+    "license": "AGPL-3.0",
+    "charCount": 320
   }
 ]
