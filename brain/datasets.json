@@ -95223,5 +95223,83 @@
     "source": "gh-auto-thingsapi-things-py",
     "license": "Apache-2.0",
     "charCount": 323
+  },
+  {
+    "id": "dat_b24c7ff0a2c6_my7zm2w3",
+    "createdAt": "2026-12-29T00:48:09.507Z",
+    "updatedAt": "2026-12-29T00:48:09.507Z",
+    "hash": "52622c7f754cce029d1f025661c8653ab62c4816ecf02fb4abb38e8e4a3d508a",
+    "text": "<|user|> Jelaskan konsep PySDM (python) <|assistant|> PySDM is a package for simulating the dynamics of population of particles. It is intended to serve as a building block for simulation systems modelling fluid flows involving a dispersed phase, with PySDM being responsible for representation of the dispersed <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-open-atmos-pysdm",
+    "license": "GPL-3.0",
+    "charCount": 319
+  },
+  {
+    "id": "dat_e870ec85d9f3_my7zm3sx",
+    "createdAt": "2026-12-29T00:48:10.689Z",
+    "updatedAt": "2026-12-29T00:48:10.689Z",
+    "hash": "a641e863c31f55910aef675dede9ad74a9df94ae4f3a9974700a87caf00141be",
+    "text": "<|user|> Jelaskan konsep PySDM (python) <|assistant|> phase. Currently, the development is focused on atmospheric cloud physics applications, in particular on modelling the dynamics of particles immersed in moist air using the particle-based (a.k.a. super-droplet) approach to represent aerosol/cloud/rain <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-open-atmos-pysdm",
+    "license": "GPL-3.0",
+    "charCount": 313
+  },
+  {
+    "id": "dat_61605948f06a_my7zm44j",
+    "createdAt": "2026-12-29T00:48:11.107Z",
+    "updatedAt": "2026-12-29T00:48:11.107Z",
+    "hash": "55e12dc3e6192380593233dce5dadd3d8ce39a96153bb621472b37dd05b189af",
+    "text": "<|user|> Jelaskan konsep PySDM (python) <|assistant|> microphysics. PySDM supports a range of cloud microphysical processes, including condensational growth, collisional coalescence and breakup, and freezing. The package features a Pythonic high-performance implementation of the Super-Droplet Method (SDM) <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-open-atmos-pysdm",
+    "license": "GPL-3.0",
+    "charCount": 314
+  },
+  {
+    "id": "dat_a13e9248b9c5_my7zm4c7",
+    "createdAt": "2026-12-29T00:48:11.383Z",
+    "updatedAt": "2026-12-29T00:48:11.383Z",
+    "hash": "8e66093e62d55fd1c465000712bcb76bc0e46061dc15447298625f701e7397c6",
+    "text": "<|user|> Jelaskan konsep PySDM (python) <|assistant|> Monte-Carlo algorithm for representing collisional growth (Shima et al. 2009), hence the name. PySDM documentation is maintained at: https://open-atmos.github.io/PySDM There is a growing set of example Jupyter notebooks exemplifying how to perform various <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-open-atmos-pysdm",
+    "license": "GPL-3.0",
+    "charCount": 317
+  },
+  {
+    "id": "dat_f4993ac6d11d_my7zm4nc",
+    "createdAt": "2026-12-29T00:48:11.784Z",
+    "updatedAt": "2026-12-29T00:48:11.784Z",
+    "hash": "5d58d6c8e154b16f18b0d6cbf928a53c497f7cfdf122a7f380cead71d939c758",
+    "text": "<|user|> Jelaskan konsep PySDM (python) <|assistant|> types of calculations and simulations using PySDM. Most of the example notebooks reproduce results and plot from literature, see below for a list of examples and links to the notebooks (which can be either executed or viewed \"in the cloud\"). Among the <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-open-atmos-pysdm",
+    "license": "GPL-3.0",
+    "charCount": 313
+  },
+  {
+    "id": "dat_4b1023bb4d7f_my7zm4yk",
+    "createdAt": "2026-12-29T00:48:12.188Z",
+    "updatedAt": "2026-12-29T00:48:12.188Z",
+    "hash": "fdb0b9ae284eebfc75fd581662917bee7d0c01d2be37905ce5cdd6b5b62e2bfd",
+    "text": "<|user|> Jelaskan konsep PySDM (python) <|assistant|> examples, there is also a growing collection of tutorials, also in the form of Jupyter notebooks. The collection includes practical howtos covering specific aspects of using PySDM and its supporting tools, as well as teaching-oriented tutorials designed for <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-open-atmos-pysdm",
+    "license": "GPL-3.0",
+    "charCount": 319
   }
 ]
