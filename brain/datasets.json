@@ -97030,5 +97030,83 @@
     "source": "gh-auto-saroo98-klipino",
     "license": "GPL-3.0",
     "charCount": 322
+  },
+  {
+    "id": "dat_b648d9064d6b_my817ber",
+    "createdAt": "2026-12-29T01:32:39.939Z",
+    "updatedAt": "2026-12-29T01:32:39.939Z",
+    "hash": "529d61c4def2aa84743248f8229e784c6a55c2c6911194ef475ff65d44ffda36",
+    "text": "<|user|> Jelaskan konsep beacon (dashboard) <|assistant|> Your family's daily signal Beacon is a free, open-source family command center for wall-mounted displays. It runs as a Home Assistant add-on or standalone — turn any tablet or spare screen into a beautiful family dashboard with no subscription fees and no <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-asachs01-beacon",
+    "license": "MIT",
+    "charCount": 321
+  },
+  {
+    "id": "dat_a5f132b76c4d_my817bpm",
+    "createdAt": "2026-12-29T01:32:40.330Z",
+    "updatedAt": "2026-12-29T01:32:40.330Z",
+    "hash": "1ef2b92a82d98b8e75df06515c6cd45dd283ff604c165768677ac6b194427e72",
+    "text": "<|user|> Jelaskan konsep beacon (dashboard) <|assistant|> cloud dependency. --- Skylight Calendar alternative — without the subscription Skylight Calendar is a polished wall calendar that charges for hardware **and** locks meal planning, photos, and other family features behind Calendar Plus (~$79/year). Beacon is <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-asachs01-beacon",
+    "license": "MIT",
+    "charCount": 323
+  },
+  {
+    "id": "dat_ed94b6b4114f_my817c0q",
+    "createdAt": "2026-12-29T01:32:40.730Z",
+    "updatedAt": "2026-12-29T01:32:40.730Z",
+    "hash": "012acce3092c1ecb04bfff04b8b96b98ed271f48188cfc02b2ed53570d22649e",
+    "text": "<|user|> Jelaskan konsep beacon (dashboard) <|assistant|> the self-hosted answer: run it as a Home Assistant add-on (or standalone), keep data on your network, and use any tablet you already own. → Getting started · Beacon vs Skylight Calendar · Android app · Install with the Home Assistant badge above **Beacon is <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-asachs01-beacon",
+    "license": "MIT",
+    "charCount": 323
+  },
+  {
+    "id": "dat_994e09e8ad07_my817cl3",
+    "createdAt": "2026-12-29T01:32:41.463Z",
+    "updatedAt": "2026-12-29T01:32:41.463Z",
+    "hash": "94f0ea9db9525a5b3792639502c02e03b18470e717e48afa96a0584af5ff78e5",
+    "text": "<|user|> Jelaskan konsep beacon (dashboard) <|assistant|> the free, MIT-licensed family command center that installs as a Home Assistant add-on in one click — open source all the way down, running in any tablet's browser or as a signed Android app, in your language.** > **Looking at other self-hosted options?** <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-asachs01-beacon",
+    "license": "MIT",
+    "charCount": 320
+  },
+  {
+    "id": "dat_b9d6bff47e02_my817cr1",
+    "createdAt": "2026-12-29T01:32:41.677Z",
+    "updatedAt": "2026-12-29T01:32:41.677Z",
+    "hash": "dc363cb911774d8ce8843e40672ab29e07e5c338f00b2b4e1e7ed6f24e5b3069",
+    "text": "<|user|> Jelaskan konsep beacon (dashboard) <|assistant|> Kinboard is a self-hosted family dashboard with doorbell popups and \"today\" hints. It runs on Docker with Postgres and is free for noncommercial use under the PolyForm Noncommercial license. Beacon is MIT-licensed, installs as a one-click Home Assistant <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-asachs01-beacon",
+    "license": "MIT",
+    "charCount": 319
+  },
+  {
+    "id": "dat_c0611d10e5b8_my817d3l",
+    "createdAt": "2026-12-29T01:32:42.129Z",
+    "updatedAt": "2026-12-29T01:32:42.129Z",
+    "hash": "a5244ae4a8d22c92da256ec77c784d1664da71a6a8d17b379693dcf4d48c3b89",
+    "text": "<|user|> Jelaskan konsep beacon (dashboard) <|assistant|> add-on, and ships in nine languages. Pick the one that fits your setup. Features - **Weekly Calendar** -- Beautiful week view with color-coded family members; supports HA calendar entities and a built-in local calendar - **Grocery & Shopping Lists** -- <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-asachs01-beacon",
+    "license": "MIT",
+    "charCount": 318
   }
 ]
