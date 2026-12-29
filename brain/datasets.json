@@ -93117,5 +93117,83 @@
     "source": "gh-auto-microsoft-aspire",
     "license": "MIT",
     "charCount": 327
+  },
+  {
+    "id": "dat_c924a18b44d7_my7y2tv7",
+    "createdAt": "2026-12-29T00:05:11.731Z",
+    "updatedAt": "2026-12-29T00:05:11.731Z",
+    "hash": "9c355fada493ddc427c2af1bd2311e72ab1400ee13a5e2d16678b983df9fbdad",
+    "text": "<|user|> Jelaskan konsep discourse (javascript) <|assistant|> The online home for your community. > You can self-host Discourse on your own infrastructure. But if you'd rather skip the setup, maintenance, and server management, we offer official Discourse hosting. > > 👉 Learn more about Discourse hosting Discourse is a <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-discourse-discourse",
+    "license": "GPL-2.0",
+    "charCount": 329
+  },
+  {
+    "id": "dat_33b204797e81_my7y2v3p",
+    "createdAt": "2026-12-29T00:05:13.333Z",
+    "updatedAt": "2026-12-29T00:05:13.333Z",
+    "hash": "627892e4d68ae7cffbc0522135bbd5f9ac7e5b94cd0310cd5b65b03fdb6eb093",
+    "text": "<|user|> Jelaskan konsep discourse (javascript) <|assistant|> 100% open-source community platform for those who want complete control over how and where their site is run. Our platform has been battle-tested for over a decade and continues to evolve to meet users’ needs for a powerful community platform. **With <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-discourse-discourse",
+    "license": "GPL-2.0",
+    "charCount": 320
+  },
+  {
+    "id": "dat_f12b7f8868e3_my7y2vkl",
+    "createdAt": "2026-12-29T00:05:13.941Z",
+    "updatedAt": "2026-12-29T00:05:13.941Z",
+    "hash": "f28d710865ace2f66d8aa038cb0ceed816c49684385dfdd714462d439e33141e",
+    "text": "<|user|> Jelaskan konsep discourse (javascript) <|assistant|> Discourse, you can:** * 💬 **Create discussion topics** to foster meaningful conversations. * ⚡️ **Connect in real-time** with built-in chat. * 🎨 **Customize your experience** with an ever-growing selection of official and community themes. * 🤖 **Enhance <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-discourse-discourse",
+    "license": "GPL-2.0",
+    "charCount": 326
+  },
+  {
+    "id": "dat_a3a976114307_my7y2wko",
+    "createdAt": "2026-12-29T00:05:15.240Z",
+    "updatedAt": "2026-12-29T00:05:15.240Z",
+    "hash": "a259af03484a8728f29399ec554eea5feb843beda9cac9822c5b1e4b55c6e357",
+    "text": "<|user|> Jelaskan konsep discourse (javascript) <|assistant|> your community** with plugins, from chatbots powered by Discourse AI to advanced tools like SQL analysis with the Data Explorer plugin. To learn more, visit discourse.org and join our support community at meta.discourse.org. Here are just a few of the <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-discourse-discourse",
+    "license": "GPL-2.0",
+    "charCount": 321
+  },
+  {
+    "id": "dat_bc5a05ed8755_my7y2xe0",
+    "createdAt": "2026-12-29T00:05:16.296Z",
+    "updatedAt": "2026-12-29T00:05:16.296Z",
+    "hash": "c6e7226b0de359019469438f3519a9bd4baf48635a5b2cec8a9f9c4c6920d7da",
+    "text": "<|user|> Jelaskan konsep discourse (javascript) <|assistant|> incredible communities using Discourse: 👉 Discover more communities using Discourse Development To get your environment set up, follow one of the setup guides: - Docker - Dev Container in VS Code (recommended) - CLI - macOS - Ubuntu/Debian - Windows Before <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-discourse-discourse",
+    "license": "GPL-2.0",
+    "charCount": 327
+  },
+  {
+    "id": "dat_39eaf16703ee_my7y2xxg",
+    "createdAt": "2026-12-29T00:05:16.996Z",
+    "updatedAt": "2026-12-29T00:05:16.996Z",
+    "hash": "4701045de2766701d093cd198bc2690120d9b2897fe4ecd6ba518a17659bb3fe",
+    "text": "<|user|> Jelaskan konsep discourse (javascript) <|assistant|> you get started, ensure you have the following minimum versions: Ruby 4.0, PostgreSQL 18+, Redis 7. For more information, check out the Developer Documentation. Setting up Discourse See discourse.org/pricing for official Discourse hosting plans, including the <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-discourse-discourse",
+    "license": "GPL-2.0",
+    "charCount": 329
   }
 ]
