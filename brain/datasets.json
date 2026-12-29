@@ -93429,5 +93429,83 @@
     "source": "gh-auto-pdfmathtranslate-pdfmathtranslate",
     "license": "AGPL-3.0",
     "charCount": 316
+  },
+  {
+    "id": "dat_698e8594aed9_my7ydpfb",
+    "createdAt": "2026-12-29T00:13:39.191Z",
+    "updatedAt": "2026-12-29T00:13:39.191Z",
+    "hash": "dc4c8a72a8e1adc16f745c9d0be6387facd644d6acf976044804a2bf537f951d",
+    "text": "<|user|> Jelaskan konsep DoorOpener (python) <|assistant|> 🚨 Help Wanted (expand) **Home Assistant Add-on:** I couldn't figure out how to package this as a proper HA add-on. If you know how, please open a PR. Any solution must keep standalone Docker usage working. --- 🚪 DoorOpener A web-based keypad for controlling <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-sloth-on-meth-dooropener",
+    "license": "MIT",
+    "charCount": 326
+  },
+  {
+    "id": "dat_60b63cfd94c2_my7ydpq6",
+    "createdAt": "2026-12-29T00:13:39.582Z",
+    "updatedAt": "2026-12-29T00:13:39.582Z",
+    "hash": "41e9556d0e26c3f0eb5b5d80937b7620ca858eabf612a2f75d26eb086b3d79e5",
+    "text": "<|user|> Jelaskan konsep DoorOpener (python) <|assistant|> smart door locks via Home Assistant. PIN-protected with per-user codes, SSO login, rate limiting, and a dark glassmorphism UI. Features - Visual 3×4 keypad that submits on its own 2 seconds after the last digit (or press ✓) - Per-user PINs (4–8 digits), stored <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-sloth-on-meth-dooropener",
+    "license": "MIT",
+    "charCount": 327
+  },
+  {
+    "id": "dat_bbc357b0b244_my7ydq32",
+    "createdAt": "2026-12-29T00:13:40.046Z",
+    "updatedAt": "2026-12-29T00:13:40.046Z",
+    "hash": "2648bbff6211c09329cfcf1c1b141854cd7bf7e16a9c34849d091cfcc43876ee",
+    "text": "<|user|> Jelaskan konsep DoorOpener (python) <|assistant|> in a JSON user store - Random PIN generator in the add-user form; it never reuses an existing PIN (including disabled users') or an obvious one like 1111 or 1234 - Admin dashboard — user management, audit logs, leaderboard, 24-hour activity chart - Public <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-sloth-on-meth-dooropener",
+    "license": "MIT",
+    "charCount": 322
+  },
+  {
+    "id": "dat_9deb997b96c6_my7ydqaa",
+    "createdAt": "2026-12-29T00:13:40.306Z",
+    "updatedAt": "2026-12-29T00:13:40.306Z",
+    "hash": "32cb670a8032396445eb6274035c68f237fd0eeb98642a418fbb46b5ec8017e0",
+    "text": "<|user|> Jelaskan konsep DoorOpener (python) <|assistant|> notice — admin can post a message displayed above the keypad - Custom background image — upload, preview, and reset from the admin panel - OIDC/SSO login (Authentik) with PKCE and optional pinless door open - Pushbullet notifications — users can report <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-sloth-on-meth-dooropener",
+    "license": "MIT",
+    "charCount": 319
+  },
+  {
+    "id": "dat_79d188486029_my7ydqgn",
+    "createdAt": "2026-12-29T00:13:40.535Z",
+    "updatedAt": "2026-12-29T00:13:40.535Z",
+    "hash": "276c0b174dbf50b6885f75ebf506935f3c645a4ebefa5466d401d85b15e86fc8",
+    "text": "<|user|> Jelaskan konsep DoorOpener (python) <|assistant|> problems directly from the keypad - Terminal-style \"ACCESS GRANTED\" animation on successful open - Audio feedback (success chimes, failure sounds) and haptic on mobile - Real-time battery monitoring for Zigbee devices (polls every 60 s) - Multi-layer rate <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-sloth-on-meth-dooropener",
+    "license": "MIT",
+    "charCount": 322
+  },
+  {
+    "id": "dat_575c131b0652_my7ydqq4",
+    "createdAt": "2026-12-29T00:13:40.876Z",
+    "updatedAt": "2026-12-29T00:13:40.877Z",
+    "hash": "3177c255483b4f32d197943f291618530eeb969c334d84e86ae4974a424022f1",
+    "text": "<|user|> Jelaskan konsep DoorOpener (python) <|assistant|> limiting: per-IP (per /64 network for IPv6), per-session, and global; applies to both PIN and admin auth endpoints - Brute-force lockout with visual countdown on the keypad - Security headers: CSP with per-request nonces, CSRF protection on all admin <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-sloth-on-meth-dooropener",
+    "license": "MIT",
+    "charCount": 317
   }
 ]
