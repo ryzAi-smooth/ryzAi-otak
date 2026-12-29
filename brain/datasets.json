@@ -98902,5 +98902,83 @@
     "source": "gh-auto-future-agi-omega",
     "license": "Apache-2.0",
     "charCount": 317
+  },
+  {
+    "id": "dat_9710e025a9d8_my82lwsa",
+    "createdAt": "2026-12-29T02:12:00.442Z",
+    "updatedAt": "2026-12-29T02:12:00.442Z",
+    "hash": "b509510836d3cdd1a6e10a0392d4d0ea285c5d677c7545c46bc4420aae021608",
+    "text": "<|user|> Jelaskan konsep projectx (nodejs) <|assistant|> ProjectX > **ProjectX** is a comprehensive full-stack template designed to simplify the development of scalable and resilient applications using **React** and **Temporal**. By integrating Temporal's advanced workflow orchestration with React's dynamic frontend <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-proyecto26-projectx",
+    "license": "MIT",
+    "charCount": 325
+  },
+  {
+    "id": "dat_8099417d4440_my82lx57",
+    "createdAt": "2026-12-29T02:12:00.907Z",
+    "updatedAt": "2026-12-29T02:12:00.907Z",
+    "hash": "d1e5cc15c4f095c34918387b935363c6b576c710ab2c862b49f8b6df70bc534b",
+    "text": "<|user|> Jelaskan konsep projectx (nodejs) <|assistant|> framework, ProjectX enables developers to build applications with durable executions and seamless communication between services. Features 🧰 - ⏳ Temporal TypeScript SDK running from a Turborepo monorepo - 🧭 React Router v7 (Framework mode) + React Query - 🎨 <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-proyecto26-projectx",
+    "license": "MIT",
+    "charCount": 325
+  },
+  {
+    "id": "dat_13ce7777c99b_my82lxi1",
+    "createdAt": "2026-12-29T02:12:01.369Z",
+    "updatedAt": "2026-12-29T02:12:01.369Z",
+    "hash": "5afc039e18e22a00faf6c77e8606e90d565612fb0bc1efdabd88fef034962b85",
+    "text": "<|user|> Jelaskan konsep projectx (nodejs) <|assistant|> TailwindCSS v4 - 🧱 NestJS for APIs & microservices - 🐳 Docker setup to run everything locally on any machine - 🤖 AI-first with Cursor Rules + MCP servers & ryzAi Subagents + Skills - 📚 Storybook for building UI components - 📧 MJML for lightning-fast email <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-proyecto26-projectx",
+    "license": "MIT",
+    "charCount": 325
+  },
+  {
+    "id": "dat_969fb9e54efa_my82lxv1",
+    "createdAt": "2026-12-29T02:12:01.837Z",
+    "updatedAt": "2026-12-29T02:12:01.837Z",
+    "hash": "01224acbe581aba781a878130c5bfef2f8aa4a99745e7623642c1693c1db68f8",
+    "text": "<|user|> Jelaskan konsep projectx (nodejs) <|assistant|> templates - 🛒 Stripe for checkout & payments - 🪝 Ngrok for local integrations and webhooks Why Temporal? 🤔 ████████╗███████╗███╗ ███╗██████╗ ██████╗ ██████╗ █████╗ ██╗ ╚══██╔══╝██╔════╝████╗ ████║██╔══██╗██╔═══██╗██╔══██╗██╔══██╗██║ ██║ █████╗ <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-proyecto26-projectx",
+    "license": "MIT",
+    "charCount": 311
+  },
+  {
+    "id": "dat_0fc41ca4e5db_my82ly6l",
+    "createdAt": "2026-12-29T02:12:02.253Z",
+    "updatedAt": "2026-12-29T02:12:02.253Z",
+    "hash": "a1bccb1b99b65f5246f34fd367c1198a3770824f03a3ed98b4ab5b6566bbf0a1",
+    "text": "<|user|> Jelaskan konsep projectx (nodejs) <|assistant|> ██╔████╔██║██████╔╝██║ ██║██████╔╝███████║██║ ██║ ██╔══╝ ██║╚██╔╝██║██╔═══╝ ██║ ██║██╔══██╗██╔══██║██║ ██║ ███████╗██║ ╚═╝ ██║██║ ╚██████╔╝██║ ██║██║ ██║███████╗ ╚═╝ ╚══════╝╚═╝ ╚═╝╚═╝ ╚═════╝ ╚═╝ ╚═╝╚═╝ ╚═╝╚══════╝ Challenges of Maintaining State in <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-proyecto26-projectx",
+    "license": "MIT",
+    "charCount": 315
+  },
+  {
+    "id": "dat_69a2f1e2be86_my82lydj",
+    "createdAt": "2026-12-29T02:12:02.503Z",
+    "updatedAt": "2026-12-29T02:12:02.503Z",
+    "hash": "b9bb10f29fd56dff6d4d4e62919858a2b4e62558d7cf87adfdf66d3580d04179",
+    "text": "<|user|> Jelaskan konsep projectx (nodejs) <|assistant|> Distributed Systems - Consistency - Fault Tolerance - Scalability - Concurrency Control - Security **Temporal** is introduced here as a **Workflow Orchestration** tool for managing long-running operations **(durable execution)**, human-in-the-loop and system <|eos|>",
+    "split": "train",
+    "category": "nodejs",
+    "language": "en",
+    "source": "gh-auto-proyecto26-projectx",
+    "license": "MIT",
+    "charCount": 323
   }
 ]
