@@ -96250,5 +96250,83 @@
     "source": "gh-auto-razshare-frizzante",
     "license": "open-source",
     "charCount": 330
+  },
+  {
+    "id": "dat_0a8d0947614e_my80t3ek",
+    "createdAt": "2026-12-29T01:21:36.380Z",
+    "updatedAt": "2026-12-29T01:21:36.380Z",
+    "hash": "04b27dbce70f39ad015372c722c1a1cd4b7482aee15672c4942e8182cf4b5ed9",
+    "text": "<|user|> Jelaskan konsep boa (javascript) <|assistant|> Boa Boa is an experimental JavaScript lexer, parser and interpreter written in Rust 🦀, it has support for **more** than 90% of the latest ECMAScript specification. We continuously improve the conformance to keep up with the ever-evolving standard. [![Build <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-boa-dev-boa",
+    "license": "MIT",
+    "charCount": 321
+  },
+  {
+    "id": "dat_ac8881635618_my80t3o0",
+    "createdAt": "2026-12-29T01:21:36.720Z",
+    "updatedAt": "2026-12-29T01:21:36.720Z",
+    "hash": "bceda18e5a61973967b2290e46d9626ccbdc930b36331348167f1ca4065db80f",
+    "text": "<|user|> Jelaskan konsep boa (javascript) <|assistant|> Status][build_badge]][build_link] [build_badge]: https://github.com/boa-dev/boa/actions/workflows/rust.yml/badge.svg?event=push&branch=main [build_link]: https://github.com/boa-dev/boa/actions/workflows/rust.yml?query=event%3Apush+branch%3Amain ⚡️ Live Demo <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-boa-dev-boa",
+    "license": "MIT",
+    "charCount": 321
+  },
+  {
+    "id": "dat_eb1bab5414aa_my80t3zp",
+    "createdAt": "2026-12-29T01:21:37.141Z",
+    "updatedAt": "2026-12-29T01:21:37.141Z",
+    "hash": "3e488425f81bc460c389ef3addafc2765eab59a9f064497d9aeaa8b4131cc9d6",
+    "text": "<|user|> Jelaskan konsep boa (javascript) <|assistant|> (Wasm) Try out the engine now at the live Wasm playground here! Prefer a CLI? Feel free to try out `boa_cli`! 📦 Crates Boa currently publishes and actively maintains the following crates: - **`boa_ast`** - Boa's ECMAScript Abstract Syntax Tree - **`boa_cli`** <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-boa-dev-boa",
+    "license": "MIT",
+    "charCount": 324
+  },
+  {
+    "id": "dat_67e9842592a2_my80t49x",
+    "createdAt": "2026-12-29T01:21:37.509Z",
+    "updatedAt": "2026-12-29T01:21:37.509Z",
+    "hash": "7a3591aac0797573d55730f89c08bf6d6673683ebb43c3572aa2428d764f0fd3",
+    "text": "<|user|> Jelaskan konsep boa (javascript) <|assistant|> - Boa's CLI && REPL implementation - **`boa_engine`** - Boa's implementation of ECMAScript builtin objects and execution - **`boa_gc`** - Boa's garbage collector - **`boa_interner`** - Boa's string interner - **`boa_parser`** - Boa's lexer and parser - <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-boa-dev-boa",
+    "license": "MIT",
+    "charCount": 316
+  },
+  {
+    "id": "dat_01d39daf3c7d_my80t4kr",
+    "createdAt": "2026-12-29T01:21:37.899Z",
+    "updatedAt": "2026-12-29T01:21:37.899Z",
+    "hash": "9b206f34e13e2c4d1ebefed3973fa8b33b9002e954f131132f1b7a862cac34f9",
+    "text": "<|user|> Jelaskan konsep boa (javascript) <|assistant|> **`boa_icu_provider`** - Boa's ICU4X data provider - **`boa_runtime`** - Boa's WebAPI features - **`boa_string`** - Boa's ECMAScript string implementation. - **`tag_ptr`** - Utility library that enables a pointer to be associated with a tag of type `usize`. > <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-boa-dev-boa",
+    "license": "MIT",
+    "charCount": 323
+  },
+  {
+    "id": "dat_dea72fa12624_my80t518",
+    "createdAt": "2026-12-29T01:21:38.492Z",
+    "updatedAt": "2026-12-29T01:21:38.493Z",
+    "hash": "4ac08a36b3cc3a3466ba7ae2075f864ca4ee3aa6219ed81ab30bf6d0fcf924b4",
+    "text": "<|user|> Jelaskan konsep boa (javascript) <|assistant|> [!NOTE] > > The `Boa` and `boa_unicode` crates are deprecated. 🚀 Example To start using Boa simply add the `boa_engine` crate to your `Cargo.toml`: ```toml [dependencies] boa_engine = \"0.21.0\" ``` Then in `main.rs`, copy the below: ```rust use <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-boa-dev-boa",
+    "license": "MIT",
+    "charCount": 308
   }
 ]
