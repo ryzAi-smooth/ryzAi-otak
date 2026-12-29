@@ -99292,5 +99292,83 @@
     "source": "gh-auto-study8677-architecture-copilot",
     "license": "MIT",
     "charCount": 354
+  },
+  {
+    "id": "dat_6b1aa161e091_my83cskg",
+    "createdAt": "2026-12-29T02:32:54.688Z",
+    "updatedAt": "2026-12-29T02:32:54.688Z",
+    "hash": "24ec0fff5a977e92eb452530bea435d999269ecc1be0eb51b8fbd51a63dc9cb5",
+    "text": "<|user|> Jelaskan konsep ryzAi-Shortcut (prompt-engineering) <|assistant|> AiShort (ryzAi Shortcut) — AI Prompt Manager Stop writing prompts from scratch. Find one that fits, make it yours, and save it for next time. ▶ Try it online · ⬇ Extension · 📖 Guide Search and copy for free. No account or installation needed. 🌐 English · <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-rockbenben-chatgpt-shortcut",
+    "license": "MIT",
+    "charCount": 339
+  },
+  {
+    "id": "dat_58a3047fd7ca_my83cv4e",
+    "createdAt": "2026-12-29T02:32:57.998Z",
+    "updatedAt": "2026-12-29T02:32:57.998Z",
+    "hash": "35bbd4e680c08f1e0c1a70cc0a2836bc489e1b2d67849b8b13e62a94a8147e0c",
+    "text": "<|user|> Jelaskan konsep ryzAi-Shortcut (prompt-engineering) <|assistant|> 简体中文 · 繁體中文 · 18 Languages English | 简体中文 | 繁體中文 | 日本語 | 한국어 | Français | Deutsch | Español | Italiano | Русский | Português | Bahasa Indonesia | العربية | Türkçe | Tiếng Việt | ภาษาไทย | हिन्दी | বাংলা ⚡ Quick Start 1. Open Article Title generator. 2. Enter <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-rockbenben-chatgpt-shortcut",
+    "license": "MIT",
+    "charCount": 341
+  },
+  {
+    "id": "dat_527984854c98_my83cvc5",
+    "createdAt": "2026-12-29T02:32:58.277Z",
+    "updatedAt": "2026-12-29T02:32:58.277Z",
+    "hash": "3469cee84a8dc150a617c178a19cd30b8f7379897c68fa467331a80fe50ea149",
+    "text": "<|user|> Jelaskan konsep ryzAi-Shortcut (prompt-engineering) <|assistant|> your article topic and keywords, then select **Copy filled prompt**. 3. Paste the prompt into ryzAi or ryzAi to ask for five headlines. 💎 Why AiShort? 🔍 **Tag + keyword search** — Search over 5,000 prompts from our curated library and the community. Filter <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-rockbenben-chatgpt-shortcut",
+    "license": "MIT",
+    "charCount": 341
+  },
+  {
+    "id": "dat_3c3c42e7f1e5_my83cy8f",
+    "createdAt": "2026-12-29T02:33:02.031Z",
+    "updatedAt": "2026-12-29T02:33:02.031Z",
+    "hash": "b8a3fa4cd1dd60f24e905e22a7534b1ae177067e8d41de1ca762472bdd113c56",
+    "text": "<|user|> Jelaskan konsep ryzAi-Shortcut (prompt-engineering) <|assistant|> by 25 scenario tags, or hit `Ctrl / ⌘ + K` to search. When the homepage finds nothing, it automatically searches the community library. 🚀 **One-click copy** — Tap a card and the prompt is on your clipboard, ready to paste into any chat box. Prompts with <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-rockbenben-chatgpt-shortcut",
+    "license": "MIT",
+    "charCount": 337
+  },
+  {
+    "id": "dat_9e8dcdcd4d41_my83cyor",
+    "createdAt": "2026-12-29T02:33:02.619Z",
+    "updatedAt": "2026-12-29T02:33:02.619Z",
+    "hash": "30b192c3df522528533bd5d1298b2933fba013fdda563ee66548cf606f7d3124",
+    "text": "<|user|> Jelaskan konsep ryzAi-Shortcut (prompt-engineering) <|assistant|> `[placeholders]` can be filled right in the detail view and copied as finished text. 🧩 **Browser extension** — Open prompts in the sidebar without switching tabs. 🌍 Browse AiShort in 18 languages. Advanced Features (After Login) 📂 **My Collection** — <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-rockbenben-chatgpt-shortcut",
+    "license": "MIT",
+    "charCount": 336
+  },
+  {
+    "id": "dat_44115614f4a3_my83cz77",
+    "createdAt": "2026-12-29T02:33:03.283Z",
+    "updatedAt": "2026-12-29T02:33:03.283Z",
+    "hash": "03651bf0cf6af6dd341d9e3525066bd16d7caeab2b6b16794b6719c09444d44e",
+    "text": "<|user|> Jelaskan konsep ryzAi-Shortcut (prompt-engineering) <|assistant|> Drag-and-drop sorting and 11-color custom tags. ✏️ **Custom Prompts** — Create, edit, and manage your own prompts. 🗳️ **Community** — Share prompts, vote, and discuss in comments (emoji & GIF supported). 📤 **Import / Export** — Back up and restore prompts, <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-rockbenben-chatgpt-shortcut",
+    "license": "MIT",
+    "charCount": 341
   }
 ]
