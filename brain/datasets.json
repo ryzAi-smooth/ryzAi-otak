@@ -97420,5 +97420,83 @@
     "source": "gh-auto-tingaicompass-ai-compass",
     "license": "NOASSERTION",
     "charCount": 320
+  },
+  {
+    "id": "dat_32847d536e05_my81ncjg",
+    "createdAt": "2026-12-29T01:45:07.900Z",
+    "updatedAt": "2026-12-29T01:45:07.900Z",
+    "hash": "7b6de1f3666e5a7a4c8803359d6da2b0b2fae9295f82112fb241e443d708c573",
+    "text": "<|user|> Jelaskan konsep llm (rag) <|assistant|> **Welcome** > An agentic runtime for system programmers - in Ruby. The runtime supports concurrent and parallel tool execution. 14+ providers. Parallel execution is provided by Ractor, and the fork system call. Concurrent execution is provided by Thread, <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-r-uby-dev-llm",
+    "license": "MIT",
+    "charCount": 311
+  },
+  {
+    "id": "dat_880555eaeea4_my81ncw3",
+    "createdAt": "2026-12-29T01:45:08.355Z",
+    "updatedAt": "2026-12-29T01:45:08.355Z",
+    "hash": "5ab18ae64cd8dab428a3ec754b761d4aadb7b61e5831c98dcd7cf89cabe9e16c",
+    "text": "<|user|> Jelaskan konsep llm (rag) <|assistant|> Fiber, and the 'async' gem (optional). Works with ActiveRecord, and Sequel. Works with and without Rails. It requires nothing but Ruby's standard library. It can be extended with optional, opt-in dependencies. It ships builtin tools that are loaded on-demand. <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-r-uby-dev-llm",
+    "license": "MIT",
+    "charCount": 316
+  },
+  {
+    "id": "dat_dcc9e526241d_my81ndc0",
+    "createdAt": "2026-12-29T01:45:08.929Z",
+    "updatedAt": "2026-12-29T01:45:08.929Z",
+    "hash": "f9c7b163aa7c701ab370c0d305d94acaad03d19806dce7b4761aff1702fcc59e",
+    "text": "<|user|> Jelaskan konsep llm (rag) <|assistant|> All builtin tools and MCP/A2A tools are Ractor-safe **by default**. **Badges** Install Latest (v25) v25 is the recommended release. Requires Ruby4+, JSON v3, and the latest versions of ActiveRecord|Sequel (optional). ```bash gem install llm.rb ``` Quick start <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-r-uby-dev-llm",
+    "license": "MIT",
+    "charCount": 316
+  },
+  {
+    "id": "dat_8d0fe6c635ab_my81ndom",
+    "createdAt": "2026-12-29T01:45:09.382Z",
+    "updatedAt": "2026-12-29T01:45:09.382Z",
+    "hash": "bc28ae55ff46adc08662cc1cb0e32d93ccde6a868bd0575aff58c8402667c01c",
+    "text": "<|user|> Jelaskan konsep llm (rag) <|assistant|> Agents The `LLM::Agent` class is the default high-level interface, and it is recommended for most use-cases. It manages the tool loop and provides configurable features on top of it. For example you can manage the tool loop with a retry budget and a tool call <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-r-uby-dev-llm",
+    "license": "MIT",
+    "charCount": 316
+  },
+  {
+    "id": "dat_1d46fbb4035d_my81ndzn",
+    "createdAt": "2026-12-29T01:45:09.779Z",
+    "updatedAt": "2026-12-29T01:45:09.779Z",
+    "hash": "5e095eb9438c6ffe6c73548f7af0339300f75b1a26e34544333c51b51c5cdf91",
+    "text": "<|user|> Jelaskan konsep llm (rag) <|assistant|> budget - alongside other features. The runtime is designed to keep the tool loop alive and it will rescue exceptions. When an exception is encountered in a tool it is reported back to the model as an in-band error that allows the model to change course or <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-r-uby-dev-llm",
+    "license": "MIT",
+    "charCount": 312
+  },
+  {
+    "id": "dat_59e81c1e23d7_my81ne8w",
+    "createdAt": "2026-12-29T01:45:10.112Z",
+    "updatedAt": "2026-12-29T01:45:10.112Z",
+    "hash": "d3ae5665ba4adab42c4cb2e781f367e3d07cf47847f370b755aeb10e41b88654",
+    "text": "<|user|> Jelaskan konsep llm (rag) <|assistant|> retry with different parameters. A tool call requires a tool return (or response), and the lack of one can corrupt the conversation and lead to API-level errors from a provider. But sometimes it is unavoidable (for example, via an interrupt or power loss) so <|eos|>",
+    "split": "train",
+    "category": "rag",
+    "language": "en",
+    "source": "gh-auto-r-uby-dev-llm",
+    "license": "MIT",
+    "charCount": 315
   }
 ]
