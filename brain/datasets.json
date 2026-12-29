@@ -97654,5 +97654,83 @@
     "source": "gh-auto-weftcut-weftcut",
     "license": "MIT",
     "charCount": 319
+  },
+  {
+    "id": "dat_1e20ed9c5ef2_my81vlhx",
+    "createdAt": "2026-12-29T01:51:32.757Z",
+    "updatedAt": "2026-12-29T01:51:32.757Z",
+    "hash": "6fc486aa9a28284ce787ab879927e62f124decf2efae14c897b33a62af7d9132",
+    "text": "<|user|> Jelaskan konsep webdriverio (javascript) <|assistant|> Next-gen browser and mobile automation test framework for Node.js. *** Homepage | Developer Guide | API Reference | Contribute | Changelog | Roadmap *** WebdriverIO is a test automation framework, for e2e as well as unit and component testing in the browser, <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-webdriverio-webdriverio",
+    "license": "MIT",
+    "charCount": 330
+  },
+  {
+    "id": "dat_7f81196cb185_my81vlsr",
+    "createdAt": "2026-12-29T01:51:33.147Z",
+    "updatedAt": "2026-12-29T01:51:33.147Z",
+    "hash": "a40d11ed30227840891a9928951e232cd6fea907b518329cfd36bbdbecc70e1c",
+    "text": "<|user|> Jelaskan konsep webdriverio (javascript) <|assistant|> that allows you to run tests based on the WebDriver and WebDriver BiDi as well as Appium automation technology. It provides support for your favorite BDD/TDD test framework and will run your tests locally or in the cloud using Sauce Labs, BrowserStack, <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-webdriverio-webdriverio",
+    "license": "MIT",
+    "charCount": 324
+  },
+  {
+    "id": "dat_7379f172c9a8_my81vm3o",
+    "createdAt": "2026-12-29T01:51:33.540Z",
+    "updatedAt": "2026-12-29T01:51:33.540Z",
+    "hash": "0158cd479977d256349fe9a61914371c5628755bbd2def1d9762319bc77d4851",
+    "text": "<|user|> Jelaskan konsep webdriverio (javascript) <|assistant|> TestingBot or TestMu AI (Formerly LambdaTest). :woman_technologist: :man_technologist: Contributing Do you like WebdriverIO and want to help make it better? Awesome! Have a look into our Contributor Documentation to get started and find out what contributions <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-webdriverio-webdriverio",
+    "license": "MIT",
+    "charCount": 331
+  },
+  {
+    "id": "dat_6a5ab002cdce_my81vmdj",
+    "createdAt": "2026-12-29T01:51:33.895Z",
+    "updatedAt": "2026-12-29T01:51:33.895Z",
+    "hash": "5435690c305dc468132d987794d4518e2381f80a5b2dd570f72bc37fc7f69b97",
+    "text": "<|user|> Jelaskan konsep webdriverio (javascript) <|assistant|> can be and how to make them. AI coding agents should start with `AGENTS.md`. Getting started with GitHub Codespaces To get started, create a codespace for this repository by clicking this 👇 A codespace will open in a web-based version of Visual Studio Code. <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-webdriverio-webdriverio",
+    "license": "MIT",
+    "charCount": 330
+  },
+  {
+    "id": "dat_a33437f5a9f8_my81vmji",
+    "createdAt": "2026-12-29T01:51:34.110Z",
+    "updatedAt": "2026-12-29T01:51:34.110Z",
+    "hash": "618938a9fbccc15348e1fbe11089c3be8823db9e1020d388fc3aa756f6b893c4",
+    "text": "<|user|> Jelaskan konsep webdriverio (javascript) <|assistant|> The dev container is fully configured with the software needed for this project. **Note**: Dev containers are an open spec that is supported by GitHub Codespaces and other tools. Getting started with Gitpod You can also just click on: to get a ready-to-use <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-webdriverio-webdriverio",
+    "license": "MIT",
+    "charCount": 328
+  },
+  {
+    "id": "dat_6e95ac43136e_my81vmuw",
+    "createdAt": "2026-12-29T01:51:34.520Z",
+    "updatedAt": "2026-12-29T01:51:34.520Z",
+    "hash": "b8da4fbbe43397bc671f973cf47cc914c866fd56d007d52c73f48394b9010863",
+    "text": "<|user|> Jelaskan konsep webdriverio (javascript) <|assistant|> development environment for you to start working on this code base. If you're looking for issues to help out with, check out the issues labeled \"good first pick\". You can also reach out to our Matrix Channel if you have questions on where to start contributing. <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-webdriverio-webdriverio",
+    "license": "MIT",
+    "charCount": 333
   }
 ]
