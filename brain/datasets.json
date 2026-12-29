@@ -93897,5 +93897,83 @@
     "source": "gh-auto-danikf-tik4net",
     "license": "Apache-2.0",
     "charCount": 300
+  },
+  {
+    "id": "dat_eb91cb7d2791_my7yp5zq",
+    "createdAt": "2026-12-29T00:22:33.878Z",
+    "updatedAt": "2026-12-29T00:22:33.878Z",
+    "hash": "5a494c9f046523fe0c0cd333286055cf9154f00b92997f8e9caef7750eb77211",
+    "text": "<|user|> Jelaskan konsep utoipa (rest-api) <|assistant|> utoipa - Auto-generated OpenAPI documentation Pronounced **_/u:ˈtoʊ:i.pɑ/_** or **_/u:ˈtoʊˌaɪ.piˈeɪ/_** whatever works better for you. Want to have your API documented with OpenAPI? But don't want to be bothered with manual YAML or JSON tweaking? Would like it <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-juhaku-utoipa",
+    "license": "Apache-2.0",
+    "charCount": 325
+  },
+  {
+    "id": "dat_4272dcef8238_my7yp6ao",
+    "createdAt": "2026-12-29T00:22:34.272Z",
+    "updatedAt": "2026-12-29T00:22:34.272Z",
+    "hash": "46d25e9303bf9cb2bc8bf3591ec93f7954bcf97dd087d6323eb5d163c3a43909",
+    "text": "<|user|> Jelaskan konsep utoipa (rest-api) <|assistant|> to be so easy that it would almost be utopic? Don't worry: utoipa is here to fill this gap. It aims to do, if not all, then most of the heavy lifting for you, enabling you to focus on writing the actual API logic instead of documentation. It aims to be <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-juhaku-utoipa",
+    "license": "Apache-2.0",
+    "charCount": 317
+  },
+  {
+    "id": "dat_9be0c6300066_my7yp6jo",
+    "createdAt": "2026-12-29T00:22:34.596Z",
+    "updatedAt": "2026-12-29T00:22:34.596Z",
+    "hash": "101415a69e348585c20e7b6c40dabcd4e1ad7c95721069ee434935cf56f153ed",
+    "text": "<|user|> Jelaskan konsep utoipa (rest-api) <|assistant|> _minimal_, _simple_ and _fast_. It uses simple `proc` macros which you can use to annotate your code to have items documented. The `utoipa` crate provides auto-generated OpenAPI documentation for Rust REST APIs. It treats code-first approach as a first class <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-juhaku-utoipa",
+    "license": "Apache-2.0",
+    "charCount": 323
+  },
+  {
+    "id": "dat_3c85098c9d04_my7yp6so",
+    "createdAt": "2026-12-29T00:22:34.920Z",
+    "updatedAt": "2026-12-29T00:22:34.920Z",
+    "hash": "c0b9575dc64b398713395eeaa3777ff758e6394568057a2da5eef24e2ba30bea",
+    "text": "<|user|> Jelaskan konsep utoipa (rest-api) <|assistant|> citizen and simplifies API documentation by providing simple macros for generating the documentation from your code. It also contains Rust types of the OpenAPI spec, allowing you to write the OpenAPI spec only using Rust if auto generation is not your flavor <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-juhaku-utoipa",
+    "license": "Apache-2.0",
+    "charCount": 323
+  },
+  {
+    "id": "dat_03e17211d389_my7yp76o",
+    "createdAt": "2026-12-29T00:22:35.424Z",
+    "updatedAt": "2026-12-29T00:22:35.424Z",
+    "hash": "6dcf916355d208b3b13d44bb130d9b92d40824d2debcea4da647277027915af7",
+    "text": "<|user|> Jelaskan konsep utoipa (rest-api) <|assistant|> or does not fit your purpose. Long term goal of the library is to be the place to go when OpenAPI documentation is needed in any Rust codebase. Utoipa is framework-agnostic, and could be used together with any web framework, or even without one. While being <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-juhaku-utoipa",
+    "license": "Apache-2.0",
+    "charCount": 322
+  },
+  {
+    "id": "dat_a0031cec0862_my7yp7cg",
+    "createdAt": "2026-12-29T00:22:35.632Z",
+    "updatedAt": "2026-12-29T00:22:35.632Z",
+    "hash": "df3b8040d51e1d6dc630594bbd88e0aea816798d43edddae5519b46911c97d99",
+    "text": "<|user|> Jelaskan konsep utoipa (rest-api) <|assistant|> portable and standalone, one of its key aspects is simple integration with web frameworks. Choose your flavor and document your API with ice-cold IPA |Flavor|Support| --| |actix-web|Parse path, path parameters and query parameters, recognize request body and <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-juhaku-utoipa",
+    "license": "Apache-2.0",
+    "charCount": 323
   }
 ]
