@@ -93507,5 +93507,83 @@
     "source": "gh-auto-sloth-on-meth-dooropener",
     "license": "MIT",
     "charCount": 317
+  },
+  {
+    "id": "dat_2a4dc121d840_my7yfh4t",
+    "createdAt": "2026-12-29T00:15:01.757Z",
+    "updatedAt": "2026-12-29T00:15:01.757Z",
+    "hash": "1e088c96fcf834c5cc4c263caf8fa8e5f5d8c19f1ae798c521b2fcfd02bbf195",
+    "text": "<|user|> Jelaskan konsep lean-leanfran (kotlin) <|assistant|> Write it in Lean. Prove it in Lean. Run it in your language. Quick start | Languages | Capabilities | Docs | Ecosystem | Development leanfran Keeping production code aligned with a formal specification usually means maintaining two separate codebases or <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-conao3-lean-leanfran",
+    "license": "Apache-2.0",
+    "charCount": 323
+  },
+  {
+    "id": "dat_3e50321a7717_my7yfhiz",
+    "createdAt": "2026-12-29T00:15:02.267Z",
+    "updatedAt": "2026-12-29T00:15:02.267Z",
+    "hash": "febeafc88290c4f8e5877a83720bc25001031008e35433e1394e6d2d8e29991f",
+    "text": "<|user|> Jelaskan konsep lean-leanfran (kotlin) <|assistant|> shipping a heavy proof runtime. `leanfran` embeds Lean 4 definitions, proof-bearing boundary types, and theorems directly inside host source files across 16 languages, checks proofs at build time, and compiles them into native code that runs in production with <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-conao3-lean-leanfran",
+    "license": "Apache-2.0",
+    "charCount": 330
+  },
+  {
+    "id": "dat_5bc3266a062c_my7yfinj",
+    "createdAt": "2026-12-29T00:15:03.727Z",
+    "updatedAt": "2026-12-29T00:15:03.727Z",
+    "hash": "ea26a04f38afd06fea938b92a00a40aa0ae3f21744cbdab182f41eca5f0163f3",
+    "text": "<|user|> Jelaskan konsep lean-leanfran (kotlin) <|assistant|> zero Lean dependency. Quick start Install the prebuilt compiler (Linux and macOS): ```sh curl -fsSL https://github.com/conao3/lean-leanfran/releases/latest/download/install.sh | sh ``` Embed a Lean specification next to your host code (shown in TypeScript; the <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-conao3-lean-leanfran",
+    "license": "Apache-2.0",
+    "charCount": 330
+  },
+  {
+    "id": "dat_15312f95766c_my7yfjmw",
+    "createdAt": "2026-12-29T00:15:05.000Z",
+    "updatedAt": "2026-12-29T00:15:05.000Z",
+    "hash": "e4818a7dacac28c48edbdf10e166705450b8bb9ffce75f767aed6e2aa42a0a52",
+    "text": "<|user|> Jelaskan konsep lean-leanfran (kotlin) <|assistant|> same workflow applies to all 16 host languages) and bind a fast implementation with `model(...)`: ```ts // src/pricing.ts import { lean } from \"leanfran\" import { model } from \"leanfran/verify\" import * as pricing from \"./_lean/pricing.ts\" import type { Order <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-conao3-lean-leanfran",
+    "license": "Apache-2.0",
+    "charCount": 329
+  },
+  {
+    "id": "dat_06c095e0be22_my7yfk1p",
+    "createdAt": "2026-12-29T00:15:05.533Z",
+    "updatedAt": "2026-12-29T00:15:05.533Z",
+    "hash": "77839c0ff08a04bda114018fc246b6f1cbb069bc875e5d5d2549ea92963aa24d",
+    "text": "<|user|> Jelaskan konsep lean-leanfran (kotlin) <|assistant|> } from \"./_lean/pricing.ts\" export const block = lean(\"pricing\", String.raw` inductive Discount where | none | percent (p : Nat) (h : p ≤ 100) | fixed (amount : Nat) structure LineItem where qty : Nat; unitPrice : Nat structure Order where items : List L Run <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-conao3-lean-leanfran",
+    "license": "Apache-2.0",
+    "charCount": 328
+  },
+  {
+    "id": "dat_33e71838749b_my7yfkac",
+    "createdAt": "2026-12-29T00:15:05.844Z",
+    "updatedAt": "2026-12-29T00:15:05.844Z",
+    "hash": "ad5d02794b5124f70786570bf8b8c30e16b20f6efe072f44b88aedd05abd11d6",
+    "text": "<|user|> Jelaskan konsep lean-leanfran (kotlin) <|assistant|> `sync` to verify `total_le` in Lean 4.37.1 and emit native types, runtime validators, and functions, then run `checkModel(fastTotal)` to catch the floor-rounding bug with a shrunk counterexample: ```console $ leanfran --lang typescript sync Build completed <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-conao3-lean-leanfran",
+    "license": "Apache-2.0",
+    "charCount": 326
   }
 ]
