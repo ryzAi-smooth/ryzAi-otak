@@ -93975,5 +93975,83 @@
     "source": "gh-auto-juhaku-utoipa",
     "license": "Apache-2.0",
     "charCount": 323
+  },
+  {
+    "id": "dat_36e3048916d8_my7yrjbe",
+    "createdAt": "2026-12-29T00:24:24.458Z",
+    "updatedAt": "2026-12-29T00:24:24.458Z",
+    "hash": "f6653f205ca7c2471636e80ced04facca031412193cbf99941ebfb55e44e0cf5",
+    "text": "<|user|> Jelaskan konsep whisplay-ai-chatbot (chatbot) <|assistant|> Whisplay-AI-Chatbot This is a pocket-sized AI chatbot device built using a Raspberry Pi Zero 2w / 5. Just press the button, speak, and it talks back—like a futuristic walkie-talkie with a mind of its own. Test Video Playlist: <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-pisugar-whisplay-ai-chatbot",
+    "license": "GPL-3.0",
+    "charCount": 302
+  },
+  {
+    "id": "dat_778b7e9a7fab_my7yrjjo",
+    "createdAt": "2026-12-29T00:24:24.756Z",
+    "updatedAt": "2026-12-29T00:24:24.756Z",
+    "hash": "45a09c41773ea4979eb760c1cec7c3551465cef59c9ead801dbd1829587a076c",
+    "text": "<|user|> Jelaskan konsep whisplay-ai-chatbot (chatbot) <|assistant|> https://www.youtube.com/watch?v=lOVA0Gui-4Q Tutorial: https://www.youtube.com/watch?v=Nwu2DruSuyI Tutorial (offline version build on RPi 5): https://youtu.be/kFmhSTh167U https://youtu.be/QNbHdJUW6z8 https://youtu.be/xGzvFzdBAwc Hardware - Raspberry Pi zero 2w <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-pisugar-whisplay-ai-chatbot",
+    "license": "GPL-3.0",
+    "charCount": 336
+  },
+  {
+    "id": "dat_9bf4419bd8cc_my7yrk3n",
+    "createdAt": "2026-12-29T00:24:25.475Z",
+    "updatedAt": "2026-12-29T00:24:25.475Z",
+    "hash": "8822c633f490795bec0573284ac651d266d52f3ed9511b02ed7c5ae33a553462",
+    "text": "<|user|> Jelaskan konsep whisplay-ai-chatbot (chatbot) <|assistant|> (Recommand RRi 5, 8G RAM for offline build) - PiSugar Whisplay HAT (SPI LCD) or Whisplay HAT+ (MIPI DSI touchscreen), with on-board speaker and microphone - PiSugar 3 1200mAh (Plus version 5000mAh for RPi 5) Pre-build Image GitHub Actions builds four images <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-pisugar-whisplay-ai-chatbot",
+    "license": "GPL-3.0",
+    "charCount": 334
+  },
+  {
+    "id": "dat_94d9052ada60_my7yrke9",
+    "createdAt": "2026-12-29T00:24:25.857Z",
+    "updatedAt": "2026-12-29T00:24:25.857Z",
+    "hash": "bd42bed988f05dcbaeaacbf3459c537bf572d10498568ef207580cd975c41863",
+    "text": "<|user|> Jelaskan konsep whisplay-ai-chatbot (chatbot) <|assistant|> for each version tag. Choose the image that matches your HAT and whether you want bundled offline models. Release assets | HAT | Basic | Pi 5 Offline | --- | Whisplay HAT (SPI LCD) | `whisplay-basic.img.xz` · Setup | `whisplay-pi5-offline.img.gz` · Setup | | <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-pisugar-whisplay-ai-chatbot",
+    "license": "GPL-3.0",
+    "charCount": 335
+  },
+  {
+    "id": "dat_e123a03e4286_my7yrkni",
+    "createdAt": "2026-12-29T00:24:26.190Z",
+    "updatedAt": "2026-12-29T00:24:26.190Z",
+    "hash": "98e1d77dff7cc9693e64ad6762ab39fd8894cd2e979e7ce1ca2577c4bbdb88c4",
+    "text": "<|user|> Jelaskan konsep whisplay-ai-chatbot (chatbot) <|assistant|> Whisplay HAT+ (MIPI DSI touchscreen) | `whisplay-basic-plus.img.xz` · Setup | `whisplay-pi5-offline-plus.img.gz` · Setup | The Pi 5 Offline images require a Raspberry Pi 5 and bundle models for local speech recognition, chat, and speech synthesis. If the <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-pisugar-whisplay-ai-chatbot",
+    "license": "GPL-3.0",
+    "charCount": 331
+  },
+  {
+    "id": "dat_17d8199e80c0_my7yrkvt",
+    "createdAt": "2026-12-29T00:24:26.489Z",
+    "updatedAt": "2026-12-29T00:24:26.489Z",
+    "hash": "d7474458c61e0b7b35cdcd5952a531648f484c2280e9a746991f281a63654ff7",
+    "text": "<|user|> Jelaskan konsep whisplay-ai-chatbot (chatbot) <|assistant|> release lists numbered parts for your image, download every part and verify and join them before flashing. Split image download guide Drivers If you are setting up the chatbot on your own Raspberry Pi OS installation, install the driver for your board first. - <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-pisugar-whisplay-ai-chatbot",
+    "license": "GPL-3.0",
+    "charCount": 337
   }
 ]
