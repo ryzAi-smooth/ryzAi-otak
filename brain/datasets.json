@@ -97576,5 +97576,83 @@
     "source": "gh-auto-sylphxai-anymd",
     "license": "MIT",
     "charCount": 319
+  },
+  {
+    "id": "dat_0bc9d31e3b19_my81swu2",
+    "createdAt": "2026-12-29T01:49:27.482Z",
+    "updatedAt": "2026-12-29T01:49:27.482Z",
+    "hash": "baff6916c46bae9835336fc0887d006817679ba80390ec5005f339fea48b349f",
+    "text": "<|user|> Jelaskan konsep WeftCut (ffmpeg) <|assistant|> WeftCut The video editor your AI agent can drive like you do. Free and open-source. Connect ryzAi, ryzAi, Cursor or any MCP client, and every edit lands on your timeline during playback. Code renders as video, so your agent can write editable motion graphics. <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-weftcut-weftcut",
+    "license": "MIT",
+    "charCount": 323
+  },
+  {
+    "id": "dat_07fdc4a6c62a_my81sx3t",
+    "createdAt": "2026-12-29T01:49:27.833Z",
+    "updatedAt": "2026-12-29T01:49:27.833Z",
+    "hash": "c73bca5544c2f26dd1b312c8dae60a571e3832da24bc121849e91bc9a2614eab",
+    "text": "<|user|> Jelaskan konsep WeftCut (ffmpeg) <|assistant|> > [!NOTE] > WeftCut is still under active development, so some features and UI/UX may change before v1.0.0. Join us to improve the project: start with the contributing guide. Every edit is auditable. Over MCP, the title is restyled, the B roll trimmed, a music <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-weftcut-weftcut",
+    "license": "MIT",
+    "charCount": 324
+  },
+  {
+    "id": "dat_4313ddc6ceac_my81sxdw",
+    "createdAt": "2026-12-29T01:49:28.196Z",
+    "updatedAt": "2026-12-29T01:49:28.196Z",
+    "hash": "a8bb1f7e10201122df1d19e29b487bc64303539fee589f07d01891d409c78ccb",
+    "text": "<|user|> Jelaskan konsep WeftCut (ffmpeg) <|assistant|> bed removed, a closing title added and two Tacks pinned. Yellow is changed, green is new, red is gone. Most editors bolt AI on as a generate button or a sidebar. WeftCut hands your agent the editor itself: a local MCP server exposes every editing tool, from <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-weftcut-weftcut",
+    "license": "MIT",
+    "charCount": 321
+  },
+  {
+    "id": "dat_1f46196ea0e3_my81sxp3",
+    "createdAt": "2026-12-29T01:49:28.599Z",
+    "updatedAt": "2026-12-29T01:49:28.599Z",
+    "hash": "1a018a66e38bef1c73be10bce3e04725c2fdbb484516e473edcba5b1162b8f72",
+    "text": "<|user|> Jelaskan konsep WeftCut (ffmpeg) <|assistant|> trimming and keyframes to captions, mixing and export. No AI model is bundled — use the agent you already have, and edit anything by hand. Quick start 1. **Install.** On macOS: `brew install --cask weftcut`. On Windows, Linux or macOS without Homebrew, grab <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-weftcut-weftcut",
+    "license": "MIT",
+    "charCount": 321
+  },
+  {
+    "id": "dat_5be14f2aaba6_my81sy68",
+    "createdAt": "2026-12-29T01:49:29.216Z",
+    "updatedAt": "2026-12-29T01:49:29.216Z",
+    "hash": "fb96cc51f4797afa7f381dab48af0673639072c0deb91501e3b442cbb204af2a",
+    "text": "<|user|> Jelaskan konsep WeftCut (ffmpeg) <|assistant|> the installer from the latest release. 2. **Connect.** Open **Settings → Agent**, click **Copy setup prompt** and paste it into your agent's chat. It sets up the connection itself. 3. **Ask and enjoy.** Request an edit, watch it land on the timeline, then keep <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-weftcut-weftcut",
+    "license": "MIT",
+    "charCount": 324
+  },
+  {
+    "id": "dat_dc6f896a0384_my81syek",
+    "createdAt": "2026-12-29T01:49:29.516Z",
+    "updatedAt": "2026-12-29T01:49:29.516Z",
+    "hash": "f5e317b3303dd738088956e1245b70534bf1b0c8cd9fcb37d6c42022c399b482",
+    "text": "<|user|> Jelaskan konsep WeftCut (ffmpeg) <|assistant|> it or roll it back. Release builds run on Windows 10 or 11 (x64), macOS 13 or newer on Apple silicon, and x86_64 Linux with glibc 2.28 or newer. If your system isn't listed, build from source. Ask your agent - *\"Cut the dead air out of this interview, but <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-weftcut-weftcut",
+    "license": "MIT",
+    "charCount": 319
   }
 ]
