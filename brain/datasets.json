@@ -95535,5 +95535,83 @@
     "source": "gh-auto-vitorpamplona-amethyst",
     "license": "MIT",
     "charCount": 320
+  },
+  {
+    "id": "dat_08cc5f8f324e_my7zz5os",
+    "createdAt": "2026-12-29T00:58:19.660Z",
+    "updatedAt": "2026-12-29T00:58:19.660Z",
+    "hash": "4f000fc467773081f7456a483fb3bccb2e3de9476bd1eda709361cdf026ed77b",
+    "text": "<|user|> Jelaskan konsep Sonora (dashboard) <|assistant|> **A self-hosted web controller for Sonos systems** --- _Sonora gives you more ways to play._ 📚 Features | 🎨 Themes | 🚀 Get Started | 💙 Contributions | 👏🏻 Credits | 🔒 License --- Sonora Sonora is the Sonos controller you've always wanted. Sonora's <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-bretteroo-sonora",
+    "license": "AGPL-3.0",
+    "charCount": 319
+  },
+  {
+    "id": "dat_2a22ef93b0b5_my7zz5xo",
+    "createdAt": "2026-12-29T00:58:19.980Z",
+    "updatedAt": "2026-12-29T00:58:19.980Z",
+    "hash": "24b97eeebbd28ba37fb15ae0358e0fa1a6f945f5ab57fb234fe972fd6c409e1f",
+    "text": "<|user|> Jelaskan konsep Sonora (dashboard) <|assistant|> browser-based approach _finally_ brings desktop control to Linux users and web control to _all_ Sonos devices. Most features included in Sonos' desktop and web apps are included in Sonora...plus some new ones! A human designed Sonora and ryzAi built it. Sonora <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-bretteroo-sonora",
+    "license": "AGPL-3.0",
+    "charCount": 326
+  },
+  {
+    "id": "dat_724ec553627d_my7zz65d",
+    "createdAt": "2026-12-29T00:58:20.257Z",
+    "updatedAt": "2026-12-29T00:58:20.257Z",
+    "hash": "c79a13ec14972bea483302e239a34c68b4ff5f8c407142b10415d00fee12d8f3",
+    "text": "<|user|> Jelaskan konsep Sonora (dashboard) <|assistant|> is not affiliated with Sonos, Inc. and was created by an enthusiastic end user. --- 📚 Features - 🔊 **S1 and S2 in one controller** - Control every Sonos speaker ever made from a single app. (Room groupings and music services remain separate.) - 🖥️ **Any <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-bretteroo-sonora",
+    "license": "AGPL-3.0",
+    "charCount": 322
+  },
+  {
+    "id": "dat_714f6e299c97_my7zz6br",
+    "createdAt": "2026-12-29T00:58:20.487Z",
+    "updatedAt": "2026-12-29T00:58:20.487Z",
+    "hash": "8ce12a004b8b5805514e52703aa9e4e93979e83c42944c272b525d43c79667ee",
+    "text": "<|user|> Jelaskan konsep Sonora (dashboard) <|assistant|> browser, any screen** - Responsive design. No client to install. Linux users finally have a way to play! - 🎨 **Theme engine** - Sonora comes with several themes, including three relatively close recreations of Sonos' own Windows, Mac, and web apps. - 🎵 **All <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-bretteroo-sonora",
+    "license": "AGPL-3.0",
+    "charCount": 326
+  },
+  {
+    "id": "dat_621e0e25a83f_my7zz6ij",
+    "createdAt": "2026-12-29T00:58:20.731Z",
+    "updatedAt": "2026-12-29T00:58:20.731Z",
+    "hash": "897faa71c24062f39a8222d2a9583b732237774b2b78b31bafee6c7bffe6b041",
+    "text": "<|user|> Jelaskan konsep Sonora (dashboard) <|assistant|> your music** - Enjoy streamed music services, local libraries, Sonos Favorites, and all your old playlists. - 🎤 **Lyrics** - Follow along with the words to whatever's playing, timed to the music where possible. - 🏠 **Every room** - Grouping, volume, EQ, <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-bretteroo-sonora",
+    "license": "AGPL-3.0",
+    "charCount": 321
+  },
+  {
+    "id": "dat_d99bf59fc313_my7zz73w",
+    "createdAt": "2026-12-29T00:58:21.500Z",
+    "updatedAt": "2026-12-29T00:58:21.500Z",
+    "hash": "eddc05724aac41598217172377f493bec23dc91f193a1260f12ee6434dbd233f",
+    "text": "<|user|> Jelaskan konsep Sonora (dashboard) <|assistant|> sleep timers, and alarms (which can start a scene) are all included. - 🎬 **Scenes** - One tap sets up the whole evening: which devices play, what they play, and the volume and tone levels for each. - 📱 **A new virtual speaker: \"This browser\"** - Play audio <|eos|>",
+    "split": "train",
+    "category": "dashboard",
+    "language": "en",
+    "source": "gh-auto-bretteroo-sonora",
+    "license": "AGPL-3.0",
+    "charCount": 324
   }
 ]
