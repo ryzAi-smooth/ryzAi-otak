@@ -94287,5 +94287,83 @@
     "source": "gh-auto-isvalorum-v-agent",
     "license": "Apache-2.0",
     "charCount": 319
+  },
+  {
+    "id": "dat_978c677caf01_my7z32ba",
+    "createdAt": "2026-12-29T00:33:22.294Z",
+    "updatedAt": "2026-12-29T00:33:22.294Z",
+    "hash": "e0456c2fcbac0204bdff7113530a742f012dde7967e84854040c5c66a5bea366",
+    "text": "<|user|> Jelaskan konsep local-skills-mcp (ai-agent) <|assistant|> 🎯 Local Skills MCP **Find local skills, load instructions on demand, and browse their reference files from any MCP client.** [![npm version][npm-version-badge]][npm-package] [![npm downloads][npm-downloads-badge]][npm-package] [![npm <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-kdpa-llc-local-skills-mcp",
+    "license": "MIT",
+    "charCount": 309
+  },
+  {
+    "id": "dat_1b32663f7d3c_my7z32q9",
+    "createdAt": "2026-12-29T00:33:22.833Z",
+    "updatedAt": "2026-12-29T00:33:22.833Z",
+    "hash": "8e41421bb3a67635ea5dccc4fdc97f6a4fbde10a0a5552e09bb4fbee2bff11de",
+    "text": "<|user|> Jelaskan konsep local-skills-mcp (ai-agent) <|assistant|> types][npm-types-badge]][npm-package] [![License: MIT][license-badge]][license] [![Node][node-badge]][nodejs] [![MCP][mcp-badge]][mcp-protocol] [![Release][release-badge]][release-workflow] [![codecov][codecov-badge]][codecov] <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-kdpa-llc-local-skills-mcp",
+    "license": "MIT",
+    "charCount": 301
+  },
+  {
+    "id": "dat_4380964dec4e_my7z32y5",
+    "createdAt": "2026-12-29T00:33:23.117Z",
+    "updatedAt": "2026-12-29T00:33:23.118Z",
+    "hash": "24da52266729d7bd71e7ad44e8dec2b06a7631a822d84e61fa43fa0b99626232",
+    "text": "<|user|> Jelaskan konsep local-skills-mcp (ai-agent) <|assistant|> [![CodeQL][codeql-badge]][codeql-workflow] [![GitHub Stars][stars-badge]][stargazers] [![GitHub Forks][forks-badge]][network] [![GitHub Issues][issues-badge]][repo-issues] [![GitHub Last Commit][commit-badge]][commits] [![PRs Welcome][prs-badge]][contributing] <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-kdpa-llc-local-skills-mcp",
+    "license": "MIT",
+    "charCount": 335
+  },
+  {
+    "id": "dat_b259db07aa65_my7z33g7",
+    "createdAt": "2026-12-29T00:33:23.767Z",
+    "updatedAt": "2026-12-29T00:33:23.767Z",
+    "hash": "a5bc0454da658494b2dbe1c8c51ca174a5bc5218df25e2a6fba7427190170314",
+    "text": "<|user|> Jelaskan konsep local-skills-mcp (ai-agent) <|assistant|> Quick Start • Features • Usage • FAQ • Contributing --- 📑 Table of Contents - What is Local Skills MCP? - ✨ Features - 🚀 Quick Start - 📝 SKILL.md Format - 🎯 Usage - ❓ FAQ - 🤝 Contributing --- What is Local Skills MCP? Local Skills MCP is a [Model Context <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-kdpa-llc-local-skills-mcp",
+    "license": "MIT",
+    "charCount": 334
+  },
+  {
+    "id": "dat_b03a1ae817ad_my7z343g",
+    "createdAt": "2026-12-29T00:33:24.604Z",
+    "updatedAt": "2026-12-29T00:33:24.604Z",
+    "hash": "f90b90f8e5ba72126e59634af17c16dcb4cd59978e85242a6013083c223a4a8a",
+    "text": "<|user|> Jelaskan konsep local-skills-mcp (ai-agent) <|assistant|> Protocol][mcp-protocol] server for folders of `SKILL.md` files. Keep shared instructions in one place and use them from multiple agents. A project can override a shared skill by using the same folder name. The server communicates over standard input and output. <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-kdpa-llc-local-skills-mcp",
+    "license": "MIT",
+    "charCount": 336
+  },
+  {
+    "id": "dat_3ed3b55e219a_my7z34fb",
+    "createdAt": "2026-12-29T00:33:25.031Z",
+    "updatedAt": "2026-12-29T00:33:25.031Z",
+    "hash": "2f107b924354c07720aff77565635b150d8d99bf70703885ddc52e2f76b6f233",
+    "text": "<|user|> Jelaskan konsep local-skills-mcp (ai-agent) <|assistant|> ✨ Features - Search directory names, titles and complete descriptions, including Unicode keywords. - Browse results in pages. A large catalog is shortened to fit the tool list, and `--compact` leaves it out. - Inspect skills from your terminal and read large <|eos|>",
+    "split": "train",
+    "category": "ai_agent",
+    "language": "en",
+    "source": "gh-auto-kdpa-llc-local-skills-mcp",
+    "license": "MIT",
+    "charCount": 333
   }
 ]
