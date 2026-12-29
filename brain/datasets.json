@@ -96211,5 +96211,44 @@
     "source": "gh-auto-jandedobbeleer-oh-my-posh",
     "license": "MIT",
     "charCount": 311
+  },
+  {
+    "id": "dat_aade520a56ba_my80r0jc",
+    "createdAt": "2026-12-29T01:19:59.352Z",
+    "updatedAt": "2026-12-29T01:19:59.352Z",
+    "hash": "3c520ec5a2ea8259cf7a2ad159603c998742c2edc7a8e2c45c0c67357edceba2",
+    "text": "<|user|> Jelaskan konsep frizzante (javascript) <|assistant|> Frizzante is an opinionated web server framework written in Go that uses Svelte to render web pages. Prerequisites Install frizzante. ```sh go install github.com/razshare/frizzante/v2@latest ``` > [!TIP] > Remember to add Go binaries to your path. > > ```sh > <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-razshare-frizzante",
+    "license": "open-source",
+    "charCount": 329
+  },
+  {
+    "id": "dat_77dc4a07b4ae_my80r0pj",
+    "createdAt": "2026-12-29T01:19:59.575Z",
+    "updatedAt": "2026-12-29T01:19:59.575Z",
+    "hash": "cadeeacc2d236ec850d12c33f40a0a463cfcf29ca9a6924cfbea1b3657b75499",
+    "text": "<|user|> Jelaskan konsep frizzante (javascript) <|assistant|> export GOPATH=$HOME/go > export PATH=$PATH:$GOPATH/bin > ``` Get Started Create project. ```sh frizzante create my_project ``` Configure project. ```sh frizzante configure ``` Migrate development. ```sh frizzante migrate ``` Start development. ```sh frizzante <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-razshare-frizzante",
+    "license": "open-source",
+    "charCount": 329
+  },
+  {
+    "id": "dat_bad331bfa084_my80r0th",
+    "createdAt": "2026-12-29T01:19:59.717Z",
+    "updatedAt": "2026-12-29T01:19:59.717Z",
+    "hash": "9d01b20d468709447c821842082e9e0b6d7b2707cfc998a119a59bb281c289d5",
+    "text": "<|user|> Jelaskan konsep frizzante (javascript) <|assistant|> dev ``` Build production. ```sh frizzante build ``` > [!NOTE] > This will create two executables, `.gen/bin/migrate` and `.gen/bin/start`. Migrate production. ```sh .gen/bin/migrate ``` Serve production. ```sh .gen/bin/start ``` > [!NOTE] > `.gen/bin/start` is <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-razshare-frizzante",
+    "license": "open-source",
+    "charCount": 330
   }
 ]
