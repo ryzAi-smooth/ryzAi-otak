@@ -97732,5 +97732,83 @@
     "source": "gh-auto-webdriverio-webdriverio",
     "license": "MIT",
     "charCount": 333
+  },
+  {
+    "id": "dat_c887052228a0_my823stl",
+    "createdAt": "2026-12-29T01:57:55.497Z",
+    "updatedAt": "2026-12-29T01:57:55.497Z",
+    "hash": "5305ad250950c07db2d1b5e54f39feb8cef59be5ad49d08dbc78bc215bffa1bd",
+    "text": "<|user|> Jelaskan konsep immich (javascript) <|assistant|> High performance self-hosted photo and video management solution Català Español Français Italiano 日本語 한국어 Deutsch Nederlands Türkçe 简体中文 正體中文 Українська Русский Български Polski Português Brasileiro Svenska العربية Tiếng Việt ภาษาไทย മലയാളം > [!WARNING] > ⚠️ <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-immich-app-immich",
+    "license": "AGPL-3.0",
+    "charCount": 325
+  },
+  {
+    "id": "dat_8af7e97beb06_my823t0a",
+    "createdAt": "2026-12-29T01:57:55.738Z",
+    "updatedAt": "2026-12-29T01:57:55.738Z",
+    "hash": "9b500d94b328b124f965135e7ed424ef183d5d1319584153e9628dad455ad98f",
+    "text": "<|user|> Jelaskan konsep immich (javascript) <|assistant|> Always follow 3-2-1 backup plan for your precious photos and videos! > > [!NOTE] > You can find the main documentation, including installation guides, at https://immich.app/. Links - Documentation - About - Installation - Roadmap - Demo - Features - <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-immich-app-immich",
+    "license": "AGPL-3.0",
+    "charCount": 316
+  },
+  {
+    "id": "dat_3cb0a9eb7a6e_my823t8w",
+    "createdAt": "2026-12-29T01:57:56.048Z",
+    "updatedAt": "2026-12-29T01:57:56.048Z",
+    "hash": "4504b0feb322f0574da164a9b1677c32520cce2adbf8d4bd67b1de62139052d2",
+    "text": "<|user|> Jelaskan konsep immich (javascript) <|assistant|> Translations - Contributing Demo Access the demo here. For the mobile app, you can use `https://demo.immich.app` for the `Server Endpoint URL`. Login credentials | Email | Password | -------- | | demo@immich.app | demo | Features | Features | Mobile | Web | <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-immich-app-immich",
+    "license": "AGPL-3.0",
+    "charCount": 324
+  },
+  {
+    "id": "dat_393a3c2d4ba2_my823tfq",
+    "createdAt": "2026-12-29T01:57:56.294Z",
+    "updatedAt": "2026-12-29T01:57:56.294Z",
+    "hash": "714f7ae948c2c0ec186338084a96e2ecc62542ff004a5f90ad14d4e738ce70e5",
+    "text": "<|user|> Jelaskan konsep immich (javascript) <|assistant|> ------ | Upload and view videos and photos | Yes | Yes | | Auto backup when the app is opened | Yes | N/A | | Prevent duplication of assets | Yes | Yes | | Selective album(s) for backup | Yes | N/A | | Download photos and videos to local device | Yes | Yes | | <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-immich-app-immich",
+    "license": "AGPL-3.0",
+    "charCount": 327
+  },
+  {
+    "id": "dat_47391b0d41d6_my823tlf",
+    "createdAt": "2026-12-29T01:57:56.499Z",
+    "updatedAt": "2026-12-29T01:57:56.499Z",
+    "hash": "47104fd90c62da99f93477231437191f799aeab893461dac0ff80ad15685fbfc",
+    "text": "<|user|> Jelaskan konsep immich (javascript) <|assistant|> Multi-user support | Yes | Yes | | Album and Shared albums | Yes | Yes | | Scrubbable/draggable scrollbar | Yes | Yes | | Support raw formats | Yes | Yes | | Metadata view (EXIF, map) | Yes | Yes | | Search by metadata, objects, faces, and CLIP | Yes | Yes | | <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-immich-app-immich",
+    "license": "AGPL-3.0",
+    "charCount": 327
+  },
+  {
+    "id": "dat_eb2abf5fd793_my823tw4",
+    "createdAt": "2026-12-29T01:57:56.884Z",
+    "updatedAt": "2026-12-29T01:57:56.884Z",
+    "hash": "26653c656fa05549fd7fe7891b349a7fd97f40e32827869d6e294cb763619440",
+    "text": "<|user|> Jelaskan konsep immich (javascript) <|assistant|> Administrative functions (user management) | No | Yes | | Background backup | Yes | N/A | | Virtual scroll | Yes | Yes | | OAuth support | Yes | Yes | | API Keys | N/A | Yes | | LivePhoto/MotionPhoto backup and playback | Yes | Yes | | Support 360 degree image <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-immich-app-immich",
+    "license": "AGPL-3.0",
+    "charCount": 327
   }
 ]
