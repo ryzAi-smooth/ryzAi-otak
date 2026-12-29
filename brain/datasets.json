@@ -99370,5 +99370,83 @@
     "source": "gh-auto-rockbenben-chatgpt-shortcut",
     "license": "MIT",
     "charCount": 341
+  },
+  {
+    "id": "dat_9112ce944212_my83kv7z",
+    "createdAt": "2026-12-29T02:39:11.375Z",
+    "updatedAt": "2026-12-29T02:39:11.375Z",
+    "hash": "f935c2f745d79595f36207e4f681993a24412d75a69732d1c409d673d9226b65",
+    "text": "<|user|> Jelaskan konsep awesome-astra-3d (prompt-engineering) <|assistant|> Awesome AI 3D · ryzAi-Ada, ryzAi 5.6 & ryzAi-6 Astra 试玩 AI 做的 3D 作品，找到能改的工程和作者的原始提示词。 **打开作品库 · 模型同题对照 · Blender 工程 · Three.js 源码 · 原始提示词** English · 上手路线 · 最新收录 · 提交案例 · 项目文档 更新于 **2026-12-29（Asia/Shanghai）** · **1615** 条记录（**1568** 件三维作品、**32** 件 GIF <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-carpentry-liu-awesome-astra-3d",
+    "license": "NOASSERTION",
+    "charCount": 337
+  },
+  {
+    "id": "dat_9ebffa350c84_my83kvl2",
+    "createdAt": "2026-12-29T02:39:11.846Z",
+    "updatedAt": "2026-12-29T02:39:11.846Z",
+    "hash": "0fbf978fd1f2707c6f38dd61bda9e0cc050d413afc6797c88c188325501452d6",
+    "text": "<|user|> Jelaskan konsep awesome-astra-3d (prompt-engineering) <|assistant|> 动图、**15** 条方法参考） · **447** 个源码或工程入口、**387** 个演示入口、**707** 段完整录像。跨模型作品只计一次。 同一套提示词，两座圣诞小镇 | ▶ 试玩 ryzAi-6.3 Astra | ▶ 试玩 ryzAi 5.6 | --- | | 河流 → 草地 → 积雪 → 树林 → 小镇 **五段原始提示词 · 两版源码** · jayl-dev · 作者给 Astra 版追加过纠错。 先在两版雪地里选 **Walk**，拖出一个 <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-carpentry-liu-awesome-astra-3d",
+    "license": "NOASSERTION",
+    "charCount": 319
+  },
+  {
+    "id": "dat_6fe1287f20c0_my83kw55",
+    "createdAt": "2026-12-29T02:39:12.569Z",
+    "updatedAt": "2026-12-29T02:39:12.569Z",
+    "hash": "0046a2a43855994682569aa0b5f0e553f519d6fe1a1b3686bb394f152d9ae9cf",
+    "text": "<|user|> Jelaskan konsep awesome-astra-3d (prompt-engineering) <|assistant|> V。松开鼠标，看积雪沿着哪一侧隆起。想留着这些实验和源码以后改，可以点右上角 **Star** 收藏。 最新作品与社区精选 **生成模型** · ryzAi-Ada · 10 · ryzAi 5.6 · 243 · ryzAi 5.6 · 21 · ryzAi-6.3 Astra · 590 · ryzAi-6.2 Astra · 207 · ryzAi-6 Astra · 454 · Fable 5.2 · 70 **创作工具** · ryzAi · 74 | 让锦鲤在浮世绘里画出第三十七景 | 把 GitHub <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-carpentry-liu-awesome-astra-3d",
+    "license": "NOASSERTION",
+    "charCount": 345
+  },
+  {
+    "id": "dat_6fa2dc34597a_my83kwof",
+    "createdAt": "2026-12-29T02:39:13.263Z",
+    "updatedAt": "2026-12-29T02:39:13.263Z",
+    "hash": "229e17e9bebe061d1ef11c7ddd414beb8383562fa3ff8e68ca6e0e88c1c2d831",
+    "text": "<|user|> Jelaskan konsep awesome-astra-3d (prompt-engineering) <|assistant|> 仓库种成一棵圣诞树 | 把运河的颜色印到整座城里 | --- | Zkrausman · 试玩 · 源码 | Roberto Montalti / @rhighs_ · Superaligned · 试玩 · 播放原片 | nearbycoder · 试玩 · 源码 | | 拆一枚机械表，跟着齿轮找动力 | 沿着笔锋读完《兰亭集序》 | 济州海女，一口气能潜多远 | --- | ctcrst · 试玩 · 源码 | gyagp · 试玩 · 源码 | lsszz2100 · 试玩 · 源码 · 提示词 | 12 月 <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-carpentry-liu-awesome-astra-3d",
+    "license": "NOASSERTION",
+    "charCount": 345
+  },
+  {
+    "id": "dat_559f18560a1e_my83kxul",
+    "createdAt": "2026-12-29T02:39:14.781Z",
+    "updatedAt": "2026-12-29T02:39:14.781Z",
+    "hash": "ade037a2a9d9a343575306b13006b5910918228128d71137d9da48803a1bbf10",
+    "text": "<|user|> Jelaskan konsep awesome-astra-3d (prompt-engineering) <|assistant|> 29 日新增 69 条 · 33 个 GitHub 项目、25 条 B 站记录和 11 段 X 完整录像。按最新收录查看原始提示词 同题对照可出现在多个模型中，未标明版本的 Astra 作品保留在全系列里。ryzAi 按作者披露的使用方式区分「参与制作」与「同题对照」。 **作者补充** · 亚洲一号 · 圆筒太空城 · Blender 建模源码 · 两段原始提示词 网站实拍 查看模型筛选、手机首页与作品详情 · 2026-12-29 社区贡献与最近收录 优先展示通过本仓库 Issue 投稿或补充了资料的作品。点击 <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-carpentry-liu-awesome-astra-3d",
+    "license": "NOASSERTION",
+    "charCount": 345
+  },
+  {
+    "id": "dat_feb746afb796_my83kyct",
+    "createdAt": "2026-12-29T02:39:15.437Z",
+    "updatedAt": "2026-12-29T02:39:15.437Z",
+    "hash": "d8f9721f7090cdd00ff3cd5ce22cbb891e8dcc92b1e647f3537af6c8120140d7",
+    "text": "<|user|> Jelaskan konsep awesome-astra-3d (prompt-engineering) <|assistant|> Issue 编号查看原始讨论，按日期查找请看更新目录。 | 作品 | 原作者 | 直接入口 | --- | 把 GitHub 仓库种成一棵圣诞树 | Roberto Montalti / @rhighs_ · Superaligned | 演示 · Issue #62 · 原始来源 | | 云上活字局，跟小墨狸印一封信 | Edwin Chen / @cnedwin | 演示 · 源码 · Issue #49 · 原始来源 | | 桥梁压力测试 | Ant Games | 演示 · Issue #34 | | <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-carpentry-liu-awesome-astra-3d",
+    "license": "NOASSERTION",
+    "charCount": 342
   }
 ]
