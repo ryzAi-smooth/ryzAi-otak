@@ -96952,5 +96952,83 @@
     "source": "gh-auto-bn5prs-photon_gallery",
     "license": "NOASSERTION",
     "charCount": 325
+  },
+  {
+    "id": "dat_b6eb1a432213_my814r7d",
+    "createdAt": "2026-12-29T01:30:40.441Z",
+    "updatedAt": "2026-12-29T01:30:40.441Z",
+    "hash": "b31685b958ed5ba68de9caec757869da8e9dde22eeb1e25ed755720e10b616aa",
+    "text": "<|user|> Jelaskan konsep klipino (kotlin) <|assistant|> A truly premium clipboard for Android. 100% free forever. Search and paste without leaving your app. Customise every detail, from folder colours to where Quick copy opens. Completely offline. Ad-free. No telemetry. Your data is never collected or used for <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-saroo98-klipino",
+    "license": "GPL-3.0",
+    "charCount": 319
+  },
+  {
+    "id": "dat_989803f18968_my814rkz",
+    "createdAt": "2026-12-29T01:30:40.931Z",
+    "updatedAt": "2026-12-29T01:30:40.931Z",
+    "hash": "7a77f94ffc4cdfa60e31f26f36cb77854e3b46b4a2e346583acb33b307ad5fce",
+    "text": "<|user|> Jelaskan konsep klipino (kotlin) <|assistant|> training. Set up recording · Release notes · Verify the APK Klipino is an offline clipboard manager for **Android 11 or newer**. It saves text and pictures on your phone and works with any keyboard. Background recording needs Shizuku, a free helper that works <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-saroo98-klipino",
+    "license": "GPL-3.0",
+    "charCount": 323
+  },
+  {
+    "id": "dat_7f339e5a9a82_my814rv6",
+    "createdAt": "2026-12-29T01:30:41.298Z",
+    "updatedAt": "2026-12-29T01:30:41.298Z",
+    "hash": "ae7e6fc16eaa71ff8c9ede770f6283f033c28ed96b860a32e9a467a53982e01a",
+    "text": "<|user|> Jelaskan konsep klipino (kotlin) <|assistant|> without root. 🔎 Find and copy · 🎨 Customise · 🔒 Privacy · 📦 Backups · Updates · FAQ · Build What you can do Find anything you copied Search every line of a saved text, even if only the first is visible. Searching for `79460958` also finds `7946 0958`. Tap <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-saroo98-klipino",
+    "license": "GPL-3.0",
+    "charCount": 323
+  },
+  {
+    "id": "dat_83f7886edd7d_my814scu",
+    "createdAt": "2026-12-29T01:30:41.934Z",
+    "updatedAt": "2026-12-29T01:30:41.934Z",
+    "hash": "a9620f276d93a847d81c628b547dabd8edad9c851e546a50ffabe8fd66a2fdd5",
+    "text": "<|user|> Jelaskan konsep klipino (kotlin) <|assistant|> **Pinned** or a folder to narrow the list. Remember the hotel name but lost the address? Open the matching result and tap **Show in timeline**. You’ll see the texts you copied just before and after it. &nbsp; Keep what matters - **Pin or file a copy** to keep <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-saroo98-klipino",
+    "license": "GPL-3.0",
+    "charCount": 323
+  },
+  {
+    "id": "dat_d8b12da97666_my814sjt",
+    "createdAt": "2026-12-29T01:30:42.185Z",
+    "updatedAt": "2026-12-29T01:30:42.185Z",
+    "hash": "1e33a810bb3af319536d58e5dc92829a936c9d4c8befa16779c0c3e6bea2209b",
+    "text": "<|user|> Jelaskan konsep klipino (kotlin) <|assistant|> it beyond the history, age and storage limits. Sensitive text still follows its privacy timer. - **Write a note** with **+**, give it a title and put it in a folder. You can also share text to Klipino from another app. - **Hold to select**, then tap more <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-saroo98-klipino",
+    "license": "GPL-3.0",
+    "charCount": 318
+  },
+  {
+    "id": "dat_b95433046990_my814st8",
+    "createdAt": "2026-12-29T01:30:42.524Z",
+    "updatedAt": "2026-12-29T01:30:42.524Z",
+    "hash": "6fdf2f0b2ef5f2b25224b9cd0355c9321a91f03680f60ed5078e7fe597616c2e",
+    "text": "<|user|> Jelaskan konsep klipino (kotlin) <|assistant|> entries. Copy or share them in the order you tapped. Turn them into a numbered list with **Settings → Between several items**. **Merge into one** saves a new entry and keeps the originals. Sensitive text can’t be merged. - **Hold and drag** a text up or down <|eos|>",
+    "split": "train",
+    "category": "kotlin",
+    "language": "en",
+    "source": "gh-auto-saroo98-klipino",
+    "license": "GPL-3.0",
+    "charCount": 322
   }
 ]
