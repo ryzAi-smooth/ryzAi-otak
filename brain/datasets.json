@@ -92883,5 +92883,83 @@
     "source": "gh-auto-iceteasa-unifi-fan-control",
     "license": "MIT",
     "charCount": 328
+  },
+  {
+    "id": "dat_af9ec2261fde_my7xvv1c",
+    "createdAt": "2026-12-28T23:59:46.656Z",
+    "updatedAt": "2026-12-28T23:59:46.656Z",
+    "hash": "73235b96ba9f16473ca5e4979f5d46a77943b49442cc089952b91a0cd7ed767d",
+    "text": "<|user|> Jelaskan konsep awesome-ffmpeg (ffmpeg) <|assistant|> Awesome FFmpeg > A curated list of awesome tools, libraries, guides, and resources for FFmpeg, a complete, cross-platform solution to record, convert, and stream audio and video. Contents - Libraries and Wrappers - GUI Tools - Plugins and Extensions - Encoding <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-awelist-awesome-ffmpeg",
+    "license": "open-source",
+    "charCount": 331
+  },
+  {
+    "id": "dat_97261707e4b5_my7xvvba",
+    "createdAt": "2026-12-28T23:59:47.014Z",
+    "updatedAt": "2026-12-28T23:59:47.014Z",
+    "hash": "09f55aa4a853c7b27f375afb1ede47e6c79fb2296c5123ccd747d62331275d61",
+    "text": "<|user|> Jelaskan konsep awesome-ffmpeg (ffmpeg) <|assistant|> and Conversion - Streaming and Live Broadcasting - Optimization and Performance - Learning Resources - Books - Community - Contribute - License Libraries and Wrappers - PyFFmpeg - A Python wrapper for FFmpeg, providing a fluent interface for composing FFmpeg <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-awelist-awesome-ffmpeg",
+    "license": "open-source",
+    "charCount": 329
+  },
+  {
+    "id": "dat_ad8b2c05978a_my7xvviz",
+    "createdAt": "2026-12-28T23:59:47.291Z",
+    "updatedAt": "2026-12-28T23:59:47.291Z",
+    "hash": "d0bccfa72fb9e3a21e5c7c393a6fa531f46043e3e71e51fd9dfc157421be3571",
+    "text": "<|user|> Jelaskan konsep awesome-ffmpeg (ffmpeg) <|assistant|> command lines. - FFmpeg.js - FFmpeg compiled to JavaScript using Emscripten, allowing it to run in the browser. - FFmpegKit - A complete, cross-platform wrapper around FFmpeg for Android, iOS, and other platforms. - ffmpeg-go - A Go wrapper for FFmpeg, <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-awelist-awesome-ffmpeg",
+    "license": "open-source",
+    "charCount": 323
+  },
+  {
+    "id": "dat_16e39ed4bcec_my7xvvpu",
+    "createdAt": "2026-12-28T23:59:47.538Z",
+    "updatedAt": "2026-12-28T23:59:47.538Z",
+    "hash": "12e9a60a6e9d964451b3ac878431674e70cc68c34d819fdf79164e87416a4de1",
+    "text": "<|user|> Jelaskan konsep awesome-ffmpeg (ffmpeg) <|assistant|> enabling fluent API calls. - node-fluent-ffmpeg - A Node.js module for programmatically generating FFmpeg command lines. GUI Tools - Avidemux - A video editor designed for simple cutting, filtering, and encoding tasks. - FFmpeg Batch AV Converter - A GUI for <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-awelist-awesome-ffmpeg",
+    "license": "open-source",
+    "charCount": 329
+  },
+  {
+    "id": "dat_0c8fcb6f2518_my7xvvwb",
+    "createdAt": "2026-12-28T23:59:47.771Z",
+    "updatedAt": "2026-12-28T23:59:47.771Z",
+    "hash": "f3ed6902502c5e44b282a42bafba9ac720554dd3805391edaf84423d5d4b1c1c",
+    "text": "<|user|> Jelaskan konsep awesome-ffmpeg (ffmpeg) <|assistant|> FFmpeg focused on batch processing of video files. - FrameShift - Windows GUI for FFmpeg with Explorer integration for converting, compressing, trimming, and processing media files. - HandBrake - A popular open-source video transcoder with FFmpeg as its core <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-awelist-awesome-ffmpeg",
+    "license": "open-source",
+    "charCount": 329
+  },
+  {
+    "id": "dat_54c21b966f0f_my7xvw3o",
+    "createdAt": "2026-12-28T23:59:48.036Z",
+    "updatedAt": "2026-12-28T23:59:48.036Z",
+    "hash": "e7db3f8a31a2a351c032e7258c1f5ff1f49941e82ab9d800a88c07cc706c1609",
+    "text": "<|user|> Jelaskan konsep awesome-ffmpeg (ffmpeg) <|assistant|> engine. - LosslessCut - A simple, cross-platform tool for lossless trimming and cutting of video and audio files using FFmpeg. - Shotcut - A free, open-source, cross-platform video editor that uses FFmpeg for video processing. Plugins and Extensions - FFmpeg <|eos|>",
+    "split": "train",
+    "category": "ffmpeg",
+    "language": "en",
+    "source": "gh-auto-awelist-awesome-ffmpeg",
+    "license": "open-source",
+    "charCount": 329
   }
 ]
