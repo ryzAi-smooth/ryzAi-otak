@@ -93195,5 +93195,83 @@
     "source": "gh-auto-discourse-discourse",
     "license": "GPL-2.0",
     "charCount": 329
+  },
+  {
+    "id": "dat_00bbd11c9aaa_my7y8gtv",
+    "createdAt": "2026-12-29T00:09:34.771Z",
+    "updatedAt": "2026-12-29T00:09:34.771Z",
+    "hash": "5cbcb7aae2c09f18a23a3c5cdbd289b80c31d7f1c308e12e294e7ee2f5d3b38a",
+    "text": "<|user|> Jelaskan konsep character-dna-addon (python) <|assistant|> Character DNA Addon The Character DNA Addon allows you to import DNA files into Blender with a seamless 1-to-1 integration of the MetaHuman face board and body correctives via OpenRigLogic. Now, you can work in Blender and push changes back to your Unreal <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-poly-hammer-character-dna-addon",
+    "license": "GPL-3.0",
+    "charCount": 331
+  },
+  {
+    "id": "dat_25c5ac8cbae2_my7y8hc1",
+    "createdAt": "2026-12-29T00:09:35.425Z",
+    "updatedAt": "2026-12-29T00:09:35.425Z",
+    "hash": "e299700d09576f161057486abe427e422c9bf413f6185762e6aa255adf81eae4",
+    "text": "<|user|> Jelaskan konsep character-dna-addon (python) <|assistant|> project through your MetaHuman's DNA. Get Now. Overview Welcome to the project! We are working hard to make this the best solution for customizing MetaHumans for Unreal Engine. Code contributions and suggestions are welcome, and we are excited to work with the <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-poly-hammer-character-dna-addon",
+    "license": "GPL-3.0",
+    "charCount": 336
+  },
+  {
+    "id": "dat_fc8e15b84a5b_my7y8hn5",
+    "createdAt": "2026-12-29T00:09:35.825Z",
+    "updatedAt": "2026-12-29T00:09:35.825Z",
+    "hash": "96ae810df396f933ee84e2aa05093d245c9cd9c95c01dce410247387fb0af30e",
+    "text": "<|user|> Jelaskan konsep character-dna-addon (python) <|assistant|> community to make this even better! The base version of the addon is **FREE** and fully supports Blender import and export of `.dna` files. It also fully integrates Epic's OpenRigLogic evaluation system, providing a fast 1-to-1 integration of both the <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-poly-hammer-character-dna-addon",
+    "license": "GPL-3.0",
+    "charCount": 327
+  },
+  {
+    "id": "dat_04ba7b8b2c6c_my7y8i8s",
+    "createdAt": "2026-12-29T00:09:36.604Z",
+    "updatedAt": "2026-12-29T00:09:36.604Z",
+    "hash": "f6fa8a2ffe5bbce65bbcfc6f83a4f419e4ea5f2a458bda0cfb981ae91550545f",
+    "text": "<|user|> Jelaskan konsep character-dna-addon (python) <|assistant|> MetaHuman head and body components (just like Unreal Engine). This allows users to use powerful tools like MetaHuman Animator to drive facial animation directly on their rigs in Blender. This is totally free, and you can install it from our extension server <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-poly-hammer-character-dna-addon",
+    "license": "GPL-3.0",
+    "charCount": 333
+  },
+  {
+    "id": "dat_5513474bd765_my7y8j73",
+    "createdAt": "2026-12-29T00:09:37.839Z",
+    "updatedAt": "2026-12-29T00:09:37.840Z",
+    "hash": "c9efdfa68794c86e9b4613c38c032452d6147adae31585154f474048fcdfe8ee",
+    "text": "<|user|> Jelaskan konsep character-dna-addon (python) <|assistant|> when you create an account here. However, please consider financially supporting the project by purchasing the pro version. The pro version contains advanced DNA editors which allow individuals and studios to replace their entire custom MetaHuman pipeline with <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-poly-hammer-character-dna-addon",
+    "license": "GPL-3.0",
+    "charCount": 336
+  },
+  {
+    "id": "dat_0b8fc772ac56_my7y8jk7",
+    "createdAt": "2026-12-29T00:09:38.312Z",
+    "updatedAt": "2026-12-29T00:09:38.312Z",
+    "hash": "bdff7d9b05f11f386a3d944ef6a663378c85a0c9b20ff0c1809e74152f3d6fcc",
+    "text": "<|user|> Jelaskan konsep character-dna-addon (python) <|assistant|> just Blender. We heavily rely on your support to keep this project going! Thank you! > [!NOTE] > The addon is in the final stages of the open beta. The pro version is discounted while in beta; however, purchasing it now still gets you access to lifetime <|eos|>",
+    "split": "train",
+    "category": "python",
+    "language": "en",
+    "source": "gh-auto-poly-hammer-character-dna-addon",
+    "license": "GPL-3.0",
+    "charCount": 329
   }
 ]
