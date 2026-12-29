@@ -94599,5 +94599,83 @@
     "source": "gh-auto-ashishsinha1602-schemagate",
     "license": "Apache-2.0",
     "charCount": 323
+  },
+  {
+    "id": "dat_75cb7873a638_my7z9nuf",
+    "createdAt": "2026-12-29T00:38:30.135Z",
+    "updatedAt": "2026-12-29T00:38:30.135Z",
+    "hash": "92be5c6c06a8b564ad21e62b7de78e4540b15f5a88395e848f3e2db553f19760",
+    "text": "<|user|> Jelaskan konsep openmed (javascript) <|assistant|> Your Data. Your Model. Your Hardware. Turn clinical text into structured, de-identified insight on hardware you control. OpenMed's core local runtime performs extraction and de-identification after required model artifacts are available. Model downloads, <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-maziyarpanahi-openmed",
+    "license": "Apache-2.0",
+    "charCount": 322
+  },
+  {
+    "id": "dat_146c3e619cf4_my7z9o7n",
+    "createdAt": "2026-12-29T00:38:30.611Z",
+    "updatedAt": "2026-12-29T00:38:30.611Z",
+    "hash": "cb1db3aa56afcc0508110f3275d273160d350d8199e94b0b5e67c5bcb982d0ae",
+    "text": "<|user|> Jelaskan konsep openmed (javascript) <|assistant|> remote-provider adapters, telemetry-enabled paths, and user-configured integrations may use a network; review each model and dataset's terms. PyPI package · Python 3.11+ · Model catalog · Research paper · Apache-2.0 SDK source OpenMedKit · Apple Silicon / MLX <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-maziyarpanahi-openmed",
+    "license": "Apache-2.0",
+    "charCount": 327
+  },
+  {
+    "id": "dat_3403eb596354_my7z9oad",
+    "createdAt": "2026-12-29T00:38:30.709Z",
+    "updatedAt": "2026-12-29T00:38:30.709Z",
+    "hash": "ac889aa56fa1dc03d0b0b3c3c2da678571128ff3cc54b02f6682a0f3c138c1e3",
+    "text": "<|user|> Jelaskan konsep openmed (javascript) <|assistant|> · Android / ONNX Runtime Mobile · Browser / Transformers.js · Documentation 2,266 manifest entries &nbsp;·&nbsp; 35 model-backed PII languages &nbsp;·&nbsp; Apache-2.0 SDK English · 简体中文 · Español · Français · Deutsch · Italiano · Português · Nederlands · <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-maziyarpanahi-openmed",
+    "license": "Apache-2.0",
+    "charCount": 323
+  },
+  {
+    "id": "dat_2f1c68cac0dd_my7z9ohf",
+    "createdAt": "2026-12-29T00:38:30.963Z",
+    "updatedAt": "2026-12-29T00:38:30.963Z",
+    "hash": "81a06a11df39ca2c7c581c3b4694e70b51f68195ab5fb9f5f9b5a320d39107ec",
+    "text": "<|user|> Jelaskan konsep openmed (javascript) <|assistant|> العربية · हिन्दी · తెలుగు · 日本語 · Türkçe · فارسی · Kiswahili --- See it in action This iPhone example uses OpenMed's local runtime after the required model artifacts are available: On iPhone via OpenMedKit : scan a clinical note, de-identify it, and extract <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-maziyarpanahi-openmed",
+    "license": "Apache-2.0",
+    "charCount": 325
+  },
+  {
+    "id": "dat_cb31ba47ef59_my7z9on4",
+    "createdAt": "2026-12-29T00:38:31.168Z",
+    "updatedAt": "2026-12-29T00:38:31.168Z",
+    "hash": "d76097f6a354db66adf022aa15f4050abfe3fbb309027574a4aa53b7776c623c",
+    "text": "<|user|> Jelaskan konsep openmed (javascript) <|assistant|> clinical signals with Apple MLX processing locally in this configuration. Real-time PII de-identification : in this configured local workflow, the Nemotron Privacy Filter redacts names, addresses, IDs, and billing data from a synthetic clinical discharge <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-maziyarpanahi-openmed",
+    "license": "Apache-2.0",
+    "charCount": 322
+  },
+  {
+    "id": "dat_4343748a5363_my7z9orx",
+    "createdAt": "2026-12-29T00:38:31.341Z",
+    "updatedAt": "2026-12-29T00:38:31.341Z",
+    "hash": "a0ccd6c46a0a48064e4b45cf10a5e0186831b4c6c3afadefe53541e50578952d",
+    "text": "<|user|> Jelaskan konsep openmed (javascript) <|assistant|> packet. (All values shown are synthetic.) --- 30-second example ```python from openmed import analyze_text result = analyze_text( \"Patient started on imatinib for chronic myeloid leukemia.\", model_name=\"disease_detection_superclinical\", ) for entity in <|eos|>",
+    "split": "train",
+    "category": "javascript",
+    "language": "en",
+    "source": "gh-auto-maziyarpanahi-openmed",
+    "license": "Apache-2.0",
+    "charCount": 320
   }
 ]
