@@ -99136,5 +99136,83 @@
     "source": "gh-auto-shuxiachai-academic-commercialization-agent",
     "license": "MIT",
     "charCount": 350
+  },
+  {
+    "id": "dat_ed53e4ed47b1_my82szp8",
+    "createdAt": "2026-12-29T02:17:30.812Z",
+    "updatedAt": "2026-12-29T02:17:30.812Z",
+    "hash": "b8b01c6138febaa4ab5332b35bc5a6392c0a84bfc3c8c06c9d8fabd88c016c72",
+    "text": "<|user|> Jelaskan konsep HyScribe (rest-api) <|assistant|> HyScribe WordPress in Rust: a drop-in replacement for WordPress, written in Rust. Website · Docs · Install · Latest release · Porting help HyScribe is a Rust WordPress: the WordPress you know, served by a Rust runtime instead of PHP. Point the `hyscribe` <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-hyscaler-hyscribe",
+    "license": "AGPL-3.0",
+    "charCount": 321
+  },
+  {
+    "id": "dat_fdc58084f7ac_my82t02z",
+    "createdAt": "2026-12-29T02:17:31.307Z",
+    "updatedAt": "2026-12-29T02:17:31.307Z",
+    "hash": "69c8f4ce77afd077e1e1a8e48a6f2a901b7ab4712ea68347ab6db05d46107a91",
+    "text": "<|user|> Jelaskan konsep HyScribe (rest-api) <|assistant|> binary at an existing WordPress database and `wp-content` folder, answer a short setup wizard, and the site is served by a single native process. No PHP runtime, no schema migration, and the database stays readable by PHP WordPress, so you can switch back at <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-hyscaler-hyscribe",
+    "license": "AGPL-3.0",
+    "charCount": 325
+  },
+  {
+    "id": "dat_3aaab846ddd0_my82t0b8",
+    "createdAt": "2026-12-29T02:17:31.604Z",
+    "updatedAt": "2026-12-29T02:17:31.604Z",
+    "hash": "5ddbc682fd00a9c1a733aefd2a8c5b0a361ec931995a8abd96ce3a2ec55d523f",
+    "text": "<|user|> Jelaskan konsep HyScribe (rest-api) <|assistant|> any time. PHP2Shell (October 2026) showed that every WordPress site can be compromised through the PHP runtime itself, with no plugin at fault. HyScribe keeps WordPress's data, URLs and ecosystem, and replaces the runtime with memory-safe Rust and sandboxed <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-hyscaler-hyscribe",
+    "license": "AGPL-3.0",
+    "charCount": 324
+  },
+  {
+    "id": "dat_5cbcc675efde_my82t0hj",
+    "createdAt": "2026-12-29T02:17:31.831Z",
+    "updatedAt": "2026-12-29T02:17:31.831Z",
+    "hash": "8a458554edd994ebcbd8e8525fce52ac38a70e5356d92cdb2996470ba51c87f3",
+    "text": "<|user|> Jelaskan konsep HyScribe (rest-api) <|assistant|> plugins. See docs/VISION.md. Why HyScribe | --- | | **Your site, unchanged** | The same database, the same URLs, the same content and users. Nothing is migrated and no table is altered | | **No PHP to attack** | A memory-safe Rust core with secure defaults. No <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-hyscaler-hyscribe",
+    "license": "AGPL-3.0",
+    "charCount": 327
+  },
+  {
+    "id": "dat_47a1d4807b18_my82t0ob",
+    "createdAt": "2026-12-29T02:17:32.075Z",
+    "updatedAt": "2026-12-29T02:17:32.075Z",
+    "hash": "a6521eeb4b323ce36401e7fb314903d597d67c01d385287758bc67b934edc5e5",
+    "text": "<|user|> Jelaskan konsep HyScribe (rest-api) <|assistant|> PHP file is ever run, and every parser of untrusted input is fuzzed (docs/SECURITY_MODEL.md) | | **Plugins in a sandbox** | Extensions run as WebAssembly packages with declared permissions, time and memory limits, instead of code with the run of the server | | <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-hyscaler-hyscribe",
+    "license": "AGPL-3.0",
+    "charCount": 327
+  },
+  {
+    "id": "dat_aa97a30abc75_my82t0x4",
+    "createdAt": "2026-12-29T02:17:32.392Z",
+    "updatedAt": "2026-12-29T02:17:32.392Z",
+    "hash": "270a34fe6bee873f360004e30251f1152aeaf8a3c71bda367afc716967315424",
+    "text": "<|user|> Jelaskan konsep HyScribe (rest-api) <|assistant|> **One binary** | A static build with no runtime dependency but the database. Unpack, start, finish setup in the browser | | **Checked against WordPress** | PHP WordPress is the test oracle: pages, REST answers and database writes are compared with what PHP <|eos|>",
+    "split": "train",
+    "category": "rest_api",
+    "language": "en",
+    "source": "gh-auto-hyscaler-hyscribe",
+    "license": "AGPL-3.0",
+    "charCount": 323
   }
 ]
