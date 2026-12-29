@@ -97342,5 +97342,83 @@
     "source": "gh-auto-egoalpha-prompt-in-context-learning",
     "license": "MIT",
     "charCount": 341
+  },
+  {
+    "id": "dat_e2c2fda68f56_my81injw",
+    "createdAt": "2026-12-29T01:41:28.892Z",
+    "updatedAt": "2026-12-29T01:41:28.892Z",
+    "hash": "63f827658d140d78d727d903099c8cf9f0a03dd1b5b117db71ee9b24aee2295e",
+    "text": "<|user|> Jelaskan konsep AI-Compass (prompt-engineering) <|assistant|> 🌐 简体中文 （当前） ｜ 经典旧版 ｜ English ｜ 双语官网 ｜ llms.txt ｜ 引用 (Citation) AI-Compass **AI Compass（开源项目 AI-Compass · 汀丶人工智能） · 全栈 AI 技术导航与知识生态系统 · 可一键接入 Coding Agent 本地知识库** > **官方实体总入口**：双语官网总入口 · Astro 知识库 · GitHub 主仓 · Gitee 国内镜像 · 最新周报（第 72 期） · 一键接入 Coding Agent <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-tingaicompass-ai-compass",
+    "license": "NOASSERTION",
+    "charCount": 335
+  },
+  {
+    "id": "dat_046821f1f862_my81inq6",
+    "createdAt": "2026-12-29T01:41:29.118Z",
+    "updatedAt": "2026-12-29T01:41:29.118Z",
+    "hash": "e606041573cd7a8a6b7213e78a209e2a67c8e62089609129f985d64e809aef3f",
+    "text": "<|user|> Jelaskan konsep AI-Compass (prompt-engineering) <|assistant|> Skill · 全网实名主页清单 · 规范实体元数据 **AI-Compass** 不只是零散的链接合集，而是一个经过系统策划、持续周更的 AI 学习与工程实践生态。无论你是刚踏入 AI 世界的初学者，还是在生产一线做选型与架构落地的开发者，都能在这里找到从基础认知到商业落地的清晰路径。仓库以三层知识架构持续演进——**周度前沿增量**、**长期沉淀专题**（覆盖大模型、多模态、Agent、RAG、训推基建、应用产品与企业开源等 5,100+ <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-tingaicompass-ai-compass",
+    "license": "NOASSERTION",
+    "charCount": 302
+  },
+  {
+    "id": "dat_f9dc0f832a16_my81inzg",
+    "createdAt": "2026-12-29T01:41:29.452Z",
+    "updatedAt": "2026-12-29T01:41:29.452Z",
+    "hash": "b855229ee6da2bb8925ac8d33e92aeb177dc6368f5f5b85e9243382dc43b114a",
+    "text": "<|user|> Jelaskan konsep AI-Compass (prompt-engineering) <|assistant|> 条精选条目）以及**原创技术专栏与可运行实战代码**，既支持人工按图索骥，也可直接挂载为 Coding Agent 的本地结构化知识库。 🎯 项目定位与适用人群 AI-Compass 致力于打造全面、实用且持续演进的中文 AI 知识导航体系，帮助不同阶段的实践者在高速变化的 AI 浪潮中高效定位一手资料： | 适用人群 | 在 AI-Compass 可以获得什么 | --- | | **AI 初学者** | 系统化的学习路径、基础知识地图与精选课程，快速建立 AI 全栈技术认知框架 | | **技术开发者** | <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-tingaicompass-ai-compass",
+    "license": "NOASSERTION",
+    "charCount": 339
+  },
+  {
+    "id": "dat_8c5f3e88556e_my81io7m",
+    "createdAt": "2026-12-29T01:41:29.746Z",
+    "updatedAt": "2026-12-29T01:41:29.747Z",
+    "hash": "d3c763d19977b0efa04ee1c7441f381743374a0cda8c94efdc8ff93bd2582445",
+    "text": "<|user|> Jelaskan konsep AI-Compass (prompt-engineering) <|assistant|> 深度工程指南、模型/框架横评与可运行实战代码，提升训练、推理部署与 Agent 落地能力 | | **产品经理** | AI 应用、商业产品与前沿案例全景图，辅助洞察产品形态、竞品格局与落地策略 | | **研究人员** | 持续追踪的前沿论文、开源基座、测评基准与学术工具，拓展技术探索与实验视野 | | **企业团队** | 覆盖模型选型、RAG/Agent 架构与大厂开源生态的实战参考，加速企业级 AI 落地 | | **求职者** | Python 与 107 道高频算法逐题精讲、LLM <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-tingaicompass-ai-compass",
+    "license": "NOASSERTION",
+    "charCount": 328
+  },
+  {
+    "id": "dat_3fd4125fb8ff_my81ioh5",
+    "createdAt": "2026-12-29T01:41:30.089Z",
+    "updatedAt": "2026-12-29T01:41:30.089Z",
+    "hash": "12c1de0549047d822ba58abc17f4c2f764b63c68f82774be7ef8acb9a2d5ca7b",
+    "text": "<|user|> Jelaskan konsep AI-Compass (prompt-engineering) <|assistant|> 核心原理与面试专题，系统提升岗位竞争力 | ⚡ AI-Native 接入：一键挂载为 Coding Agent 本地知识库 如果你正在使用国际主流（**ryzAi、ryzAi、Antigravity、ryzAi CLI、ryzAi Build、Devin、OpenCode、OpenClaw**）、国产主流（**ryzAi Harness、Kimi Code、MiniMax Code、WorkBuddy、CodeBuddy**）或其他支持 `SKILL.md` 的 Coding Agent，直接把下面这句话发给它： <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-tingaicompass-ai-compass",
+    "license": "NOASSERTION",
+    "charCount": 338
+  },
+  {
+    "id": "dat_7c186da78e74_my81ioki",
+    "createdAt": "2026-12-29T01:41:30.210Z",
+    "updatedAt": "2026-12-29T01:41:30.210Z",
+    "hash": "f32f3c684ae5fb589c4f8bc3bbf542d582bca44e471c202c2559f0fbfd919fa4",
+    "text": "<|user|> Jelaskan konsep AI-Compass (prompt-engineering) <|assistant|> ```text 如果本机还没有 AI-Compass，请先 clone https://github.com/tingaicompass/AI-Compass.git，然后按照 https://raw.githubusercontent.com/tingaicompass/AI-Compass/main/Install.md 把它安装为我本机 ryzAi 和 ryzAi 都能使用的本地知识库 Skill。完成后告诉我安装路径、验证结果，以及是否需要重启客户端。 ``` > 🤖 <|eos|>",
+    "split": "train",
+    "category": "prompt_engineering",
+    "language": "en",
+    "source": "gh-auto-tingaicompass-ai-compass",
+    "license": "NOASSERTION",
+    "charCount": 320
   }
 ]
