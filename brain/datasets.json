@@ -97264,5 +97264,83 @@
     "source": "gh-auto-yuri-os-yurios",
     "license": "Apache-2.0",
     "charCount": 318
+  },
+  {
+    "id": "dat_ad2212f6fc90_my81h1c3",
+    "createdAt": "2026-12-29T01:40:13.443Z",
+    "updatedAt": "2026-12-29T01:40:13.443Z",
+    "hash": "f7e8a3a5b3172fbc661289fb03b0677090ecfa77c69ebb44ee0a81524095163f",
+    "text": "<|user|> Jelaskan konsep prompt-in-context-learning (chatbot) <|assistant|> [ ]() **An Open-Source Engineering Guide for Prompt-in-context-learning from EgoAlpha Lab.** 📝 Papers | ⚡️ Playground | 🛠 Prompt Engineering | 🌍 ryzAi Prompt ｜ ⛳ LLMs Usage Guide > **⭐️ Shining ⭐️:** This is fresh, daily-updated resources for in-context <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-egoalpha-prompt-in-context-learning",
+    "license": "MIT",
+    "charCount": 340
+  },
+  {
+    "id": "dat_8d69c12a0cfc_my81h1u2",
+    "createdAt": "2026-12-29T01:40:14.090Z",
+    "updatedAt": "2026-12-29T01:40:14.090Z",
+    "hash": "96c3675a1b403ed2ec610a0374b786a1837cc319f6b05b157f286453f8e70dd0",
+    "text": "<|user|> Jelaskan konsep prompt-in-context-learning (chatbot) <|assistant|> learning and prompt engineering. As Artificial General Intelligence (AGI) is approaching, let's take action and become a super learner so as to position ourselves at the forefront of this exciting era and strive for personal and professional greatness. The <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-egoalpha-prompt-in-context-learning",
+    "license": "MIT",
+    "charCount": 340
+  },
+  {
+    "id": "dat_b7538de64fde_my81h27u",
+    "createdAt": "2026-12-29T01:40:14.586Z",
+    "updatedAt": "2026-12-29T01:40:14.586Z",
+    "hash": "47e5b11b6747b98bad07250f8dac84bf1665e1f07c712ee33ef07fad6268c141",
+    "text": "<|user|> Jelaskan konsep prompt-in-context-learning (chatbot) <|assistant|> resources include: *🎉Papers🎉*: The latest papers about *In-Context Learning*, *Prompt Engineering*, *Agent*, and *Foundation Models*. *🎉Playground🎉*: Large language models（LLMs）that enable prompt experimentation. *🎉Prompt Engineering🎉*: Prompt techniques <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-egoalpha-prompt-in-context-learning",
+    "license": "MIT",
+    "charCount": 344
+  },
+  {
+    "id": "dat_358329da28d5_my81h2is",
+    "createdAt": "2026-12-29T01:40:14.980Z",
+    "updatedAt": "2026-12-29T01:40:14.980Z",
+    "hash": "5abbc144d6803f045ddaed9ce9fdd9173adab342065b4b8994a4570989e5518e",
+    "text": "<|user|> Jelaskan konsep prompt-in-context-learning (chatbot) <|assistant|> for leveraging large language models. *🎉ryzAi Prompt🎉*: Prompt examples that can be applied in our work and daily lives. *🎉LLMs Usage Guide🎉*: The method for quickly getting started with large language models by using LangChain. In the future, there will <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-egoalpha-prompt-in-context-learning",
+    "license": "MIT",
+    "charCount": 342
+  },
+  {
+    "id": "dat_3b33ef3f03ae_my81h2u6",
+    "createdAt": "2026-12-29T01:40:15.390Z",
+    "updatedAt": "2026-12-29T01:40:15.390Z",
+    "hash": "9950012cfdb74d9d88aee8762b58685e4fe57996a390e904a02ce2fa412b21d0",
+    "text": "<|user|> Jelaskan konsep prompt-in-context-learning (chatbot) <|assistant|> likely be two types of people on Earth (perhaps even on Mars, but that's a question for Musk): - Those who enhance their abilities through the use of AIGC; - Those whose jobs are replaced by AI automation. ``` 💎EgoAlpha: Hello! human👤, are you ready? ``` <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-egoalpha-prompt-in-context-learning",
+    "license": "MIT",
+    "charCount": 340
+  },
+  {
+    "id": "dat_101e0d0940d3_my81h2zb",
+    "createdAt": "2026-12-29T01:40:15.575Z",
+    "updatedAt": "2026-12-29T01:40:15.575Z",
+    "hash": "897bca3544dc3472b4b26e8af45dbc34f89d19cfa324a2827c8c315a71543618",
+    "text": "<|user|> Jelaskan konsep prompt-in-context-learning (chatbot) <|assistant|> Table of Contents - 🔥 AI Spotlight - 📜 Papers - Survey - Prompt Engineering - Prompt Design - Chain of Thought - In-context Learning - Retrieval Augmented Generation - Evaluation \\& Reliability - Agent - Multimodal Prompt - Prompt Application - Foundation <|eos|>",
+    "split": "train",
+    "category": "chatbot",
+    "language": "en",
+    "source": "gh-auto-egoalpha-prompt-in-context-learning",
+    "license": "MIT",
+    "charCount": 341
   }
 ]
