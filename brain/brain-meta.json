@@ -6,6 +6,6 @@
   "vocabSize": 361,
   "trainingLoss": 0.9381,
   "validationLoss": 6.8706,
-  "syncedAt": "2026-12-30T14:32:50.636Z",
+  "syncedAt": "2026-12-30T14:34:03.802Z",
   "externalLlmUsed": false
 }
