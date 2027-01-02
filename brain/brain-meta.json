@@ -5,7 +5,7 @@
   "paramCount": 116905,
   "vocabSize": 361,
   "trainingLoss": 0.9502,
-  "validationLoss": 6.6536,
-  "syncedAt": "2027-01-02T12:45:08.624Z",
+  "validationLoss": 6.6633,
+  "syncedAt": "2027-01-02T12:49:52.222Z",
   "externalLlmUsed": false
 }
